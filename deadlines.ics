@@ -13,18 +13,20 @@ X-WR-CALDESC:Контрольные даты санкционных ме
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ae83da5b8014524958af@cm2-deadlines
-DTSTAMP:20261201T002855Z
+UID:e2005800b13cc1370312@cm2-deadlines
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:≈ Россия: Получить первичный расчё
- т декабрьских вывозных пошлин до декла
- рации: на 01.12 источник A недоступен\, ноя
- брьские ставки истекли
-DESCRIPTION:Получить первичный расчёт декабр
- ьских вывозных пошлин до декларации: на
-  01.12 источник A недоступен\, ноябрьские с
- тавки истекли\n\nКарточка: Вывозные пошл
+SUMMARY:≈ Россия: Контроль выполнен 01.12.2026: 
+ официальный декабрьский расчёт не полу
+ чен\; пробел не закрыт\, ноябрьские став
+ ки не применять. Первоначальная контро
+ льная дата сохранена.
+DESCRIPTION:Контроль выполнен 01.12.2026: официал
+ ьный декабрьский расчёт не получен\; пр
+ обел не закрыт\, ноябрьские ставки не пр
+ именять. Первоначальная контрольная да
+ та сохранена.\n\nКарточка: Вывозные пошл
  ины на ноябрь 2026 г.: нефть и нефтепродук
  ты — 0\; СУГ — $61\,5/т\, этан\, бутан и изобу
  тан — $55\,3/т\nДата ориентировочная.\n\nКом
@@ -35,24 +37,26 @@ TRANSP:TRANSPARENT
 CATEGORIES:Россия
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Через 3 дня: ≈ Россия: Получить пе
- рвичный расчёт декабрьских вывозных по
- шлин до декларации: на 01.12 источник A нед
- оступен\, ноябрьские ставки истекли
+DESCRIPTION:Через 3 дня: ≈ Россия: Контроль вы
+ полнен 01.12.2026: официальный декабрьский 
+ расчёт не получен\; пробел не закрыт\, но
+ ябрьские ставки не применять. Первонач
+ альная ко
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Сегодня: ≈ Россия: Получить перви
- чный расчёт декабрьских вывозных пошли
- н до декларации: на 01.12 источник A недост
- упен\, ноябрьские ставки истекли
+DESCRIPTION:Сегодня: ≈ Россия: Контроль выпол
+ нен 01.12.2026: официальный декабрьский рас
+ чёт не получен\; пробел не закрыт\, ноябр
+ ьские ставки не применять. Первоначаль
+ ная ко
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:45ff542bb18809ebe5ec@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Россия: Установленный ПП № 1457 срок 
@@ -96,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf3096bfe44cc9ded17@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Великобритания: Лицензия OFSI на свор
@@ -131,47 +135,53 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:18c165539c6df83b7654@cm2-deadlines
-DTSTAMP:20261201T002855Z
+UID:c25896d9af4e0e071cbe@cm2-deadlines
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:≈ ЕС: Контрольная дата повторной пр
- оверки 22-го пакета: на 30.11 окончательные
-  акты не установлены\; это не дата вступ
- ления пакета в силу
-DESCRIPTION:Контрольная дата повторной прове
- рки 22-го пакета: на 30.11 окончательные ак
- ты не установлены\; это не дата вступлен
- ия пакета в силу\n\nКарточка: 22-й пакет са
- нкций ЕС: Еврокомиссия представила про
- ект — около 60 банков\, крипто- и платёжн
- ые сети\, энергетические услуги\, танкер
- ы и теневой флот\nДата ориентировочная.\
- n\nКомплаенс-карта 2.1\, срез 01.12.2026: https://luxt
- endebant-ux.github.io/Sanctions_map_v.2.1/
+SUMMARY:≈ ЕС: Контроль выполнен 01.12.2026: прин
+ ятие полного 22-го пакета по проверенным
+  первичным материалам не подтверждено\;
+  исходная контрольная дата сохранена\, 
+ она не является вступлением пакета в си
+ лу.
+DESCRIPTION:Контроль выполнен 01.12.2026: приняти
+ е полного 22-го пакета по проверенным пе
+ рвичным материалам не подтверждено\; ис
+ ходная контрольная дата сохранена\, она
+  не является вступлением пакета в силу.\
+ n\nКарточка: 22-й пакет санкций ЕС: Евроко
+ миссия представила проект — около 60 ба
+ нков\, крипто- и платёжные сети\, энергет
+ ические услуги\, танкеры и теневой флот\
+ nДата ориентировочная.\n\nКомплаенс-карт
+ а 2.1\, срез 01.12.2026: https://luxtendebant-ux.github.io/Sanction
+ s_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:ЕС
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Через 3 дня: ≈ ЕС: Контрольная дат
- а повторной проверки 22-го пакета: на 30.11 
- окончательные акты не установлены\; это
-  не дата вступления пакета в силу
+DESCRIPTION:Через 3 дня: ≈ ЕС: Контроль выполн
+ ен 01.12.2026: принятие полного 22-го пакета п
+ о проверенным первичным материалам не 
+ подтверждено\; исходная контрольная да
+ та сохра
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Сегодня: ≈ ЕС: Контрольная дата п
- овторной проверки 22-го пакета: на 30.11 ок
- ончательные акты не установлены\; это н
- е дата вступления пакета в силу
+DESCRIPTION:Сегодня: ≈ ЕС: Контроль выполнен 0
+ 1.12.2026: принятие полного 22-го пакета по п
+ роверенным первичным материалам не под
+ тверждено\; исходная контрольная дата с
+ охра
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c247930e4981cd4289c@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Россия: Завершение прежнего период
@@ -206,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5bf1a59c15d28b3f908e@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Россия: Окончание периода действия 
@@ -239,7 +249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315f3be32aabc07a06e3@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало действия квот на выв
@@ -274,7 +284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baa7f2c26d90b2618b97@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:США: Вступает в силу приказ FinCEN о за
@@ -315,7 +325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44d243ec48ff86c82d85@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:США: Истекают сообщавшиеся специал
@@ -358,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da46611ccb46f27e69fd@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:США: Истекают GL 55F («Сахалин-2»: перев
@@ -397,7 +407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:470560b6e78a32177b0e@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:США: Истекает разрешение GL 131L на пер
@@ -432,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:41ac5c5099d369d86cbe@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Великобритания: Истекает британско
@@ -464,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:554ac39a08b254604b33@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Россия: Окончание особого режима эк
@@ -507,7 +517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00c833b376b8b33d9da0@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Россия: Окончание нулевых вывозных 
@@ -549,7 +559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:848536ddafec1a2f3da2@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Великобритания: Вступают в силу ген
@@ -593,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3de0d313b9134b45d732@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:≈ США: Начало работы нового состава
@@ -638,7 +648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0e49329356ea0f36c915@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:США: Истекает GL 13S (административные
@@ -667,7 +677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3484f9dd1015ec7099f2@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:США: Окончание продлённой приостан
@@ -705,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee3d16bb761c25191e4@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:КНР: Окончание продлённой приостан
@@ -748,7 +758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff582b219af894a99667@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:США: Окончание срока замечаний по п
@@ -785,7 +795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fc8deea808d9f9143a@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Россия: Окончание запрета экспорта 
@@ -828,7 +838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b7c0f171881cde6c050@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:≈ Россия: Расчётно — окончание 3-ме
@@ -866,7 +876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:512c4e641d07862ddae8@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:США: Истекает разрешение GL 131L на тек
@@ -904,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f404b178f372486adeb9@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Великобритания: Истекают генеральн
@@ -941,7 +951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2d8c700dd8c896ff1e2@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:США: Истекает лицензия OFAC для MOL на п
@@ -982,7 +992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eabc5e20b81fd3dcd8c9@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:США: Истекает продлённое руководст
@@ -1022,7 +1032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8474fc33af14f73d2978@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:США: Истекает GL 135 (операции с россий
@@ -1052,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99b0f16507797c8133d3@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:США: Истекают GL 128D (АЗС Lukoil за рубежо
@@ -1084,7 +1094,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:50fed81f8590844b585a@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Великобритания: Истекает генеральн
@@ -1119,7 +1129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6fd12832eda635fe21@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:≈ Россия: Ориентировочно — окончан
@@ -1162,7 +1172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36b1a3becaf03935166f@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Окончание квот на вывоз мин
@@ -1193,7 +1203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2cec21cccbc8325dbc19@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:ЕС: Окончание срока действия сектор
@@ -1228,7 +1238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76daf79aa20311fe9b0c@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:США: Истекают временные запреты экс
@@ -1264,7 +1274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c31b5d18c3e21925abad@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:США: Истекает временный запрет эксп
@@ -1300,7 +1310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3783ccf5893bb0a6c315@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Великобритания: Истекает лицензия O
@@ -1332,7 +1342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed6d750ec5de027b7f61@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:ЕС: Истекает режим санкций ЕС за гиб
@@ -1369,7 +1379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ae6cf3632f4db4b3dd4@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Россия: Окончание срока повышенных 
@@ -1412,7 +1422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c33936f72c33f6db2b20@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
 SUMMARY:Великобритания: Истекают генеральн
@@ -1450,7 +1460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f34cfec254371983346@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Срок представления организ
@@ -1487,7 +1497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:12c8dcbd5beabe39ec21@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:США: Huawei: запланировано назначение 
@@ -1522,7 +1532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c7b129e6c2f2e0bbddf@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало нового запрета вывоз
@@ -1554,7 +1564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c86a2768cedfabfad12@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Россия: Последний день нового запре
@@ -1586,7 +1596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25f33386e80a89245119@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало нулевой вывозной пош
@@ -1618,7 +1628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed6918699f9eb849dfba@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Россия: Последний день ставки 0% по П
@@ -1650,7 +1660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3415006397ab50ac34d4@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:≈ Россия: Контроль окончания шести
@@ -1687,7 +1697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca5bc5b4d5f0d831f71@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:США: Предельный срок отдельных BSA/BOI 
@@ -1720,7 +1730,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d14d675954d4bf4c068e@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало запрета вывоза лома 
@@ -1752,7 +1762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4826050e7b63a768ee1@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Последний день запрета выво
@@ -1785,7 +1795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c86c6ad2b3cc9756dc@cm2-deadlines
-DTSTAMP:20261201T002855Z
+DTSTAMP:20261201T005335Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало шестимесячного огра
@@ -1817,6 +1827,77 @@ DESCRIPTION:Сегодня: Россия: Начало шестимеся
  чного ограничения цифровых операций не
  дружественных нерезидентов\; контроль 
  применимого решения ЦБ
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c62fbfcf14e8a9e352c@cm2-deadlines
+DTSTAMP:20261201T005335Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Россия: Начало применения ставки 35% 
+ на дивиденды на счета типа «С» по № 363-Ф
+ З\; проверить вид выплаты\, получателя и 
+ разрешения
+DESCRIPTION:Начало применения ставки 35% на ди
+ виденды на счета типа «С» по № 363-ФЗ\; пр
+ оверить вид выплаты\, получателя и разр
+ ешения\n\nКарточка: Закон № 363-ФЗ: ставка 
+ 35% на дивиденды на счета типа «С» — с 01.01
+ .2027\n\nКомплаенс-карта 2.1\, срез 01.12.2026: https:
+ //luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+TRANSP:TRANSPARENT
+CATEGORIES:Россия
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня: Россия: Начало примен
+ ения ставки 35% на дивиденды на счета тип
+ а «С» по № 363-ФЗ\; проверить вид выплаты\,
+  получателя и разрешения
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня: Россия: Начало применени
+ я ставки 35% на дивиденды на счета типа «
+ С» по № 363-ФЗ\; проверить вид выплаты\, по
+ лучателя и разрешения
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cab33a5e0432f7cb240c@cm2-deadlines
+DTSTAMP:20261201T005335Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Великобритания: Срок Annual Frozen Asset Review
+  OFSI 2026 прошёл\; факт подачи держателем н
+ е установлен\, требуется подтверждение
+DESCRIPTION:Срок Annual Frozen Asset Review OFSI 2026 прошёл\; 
+ факт подачи держателем не установлен\, 
+ требуется подтверждение\n\nКарточка: OFSI:
+  срок Annual Frozen Asset Review 2026 прошёл 30.11 — про
+ верить фактическую подачу\n\nКомплаенс-
+ карта 2.1\, срез 01.12.2026: https://luxtendebant-ux.github.io/
+ Sanctions_map_v.2.1/
+URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+TRANSP:TRANSPARENT
+CATEGORIES:Великобритания
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня: Великобритания: Срок A
+ nnual Frozen Asset Review OFSI 2026 прошёл\; факт подачи
+  держателем не установлен\, требуется п
+ одтверждение
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня: Великобритания: Срок Annual
+  Frozen Asset Review OFSI 2026 прошёл\; факт подачи де
+ ржателем не установлен\, требуется подт
+ верждение
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
