@@ -111,7 +111,10 @@ async function run() {
     }
     await tab('events');
     await gate('#evPassInput','#evPassSubmit','#evPassError','cm-events-key.txt','#evApp');
-    if(keyDir) await shot('desktop-events-unlocked');
+    if(keyDir){
+      assert.equal(await loc('#viewEvents .ev-root').evaluate(el=>Math.round(el.getBoundingClientRect().width)),1320,'events panel must share the main text width');
+      await shot('desktop-events-unlocked');
+    }
     if (keyDir) {
       for(let i=0; i<8; i++) await loc('#evApp .ev-nav button').nth(i).click();
       await page.getByRole('button',{name:'Администратор',exact:true}).click();
@@ -121,7 +124,10 @@ async function run() {
     }
     await tab('workplace');
     await gate('#wsPassInput','#wsPassSubmit','#wsPassError','cm-key.txt','#wsApp');
-    if(keyDir) await shot('desktop-workplace-unlocked');
+    if(keyDir){
+      assert.equal(await loc('#viewWorkplace .ws-root').evaluate(el=>Math.round(el.getBoundingClientRect().width)),1320,'workplace must share the main text width');
+      await shot('desktop-workplace-unlocked');
+    }
     if (keyDir) {
       for(const name of ['queue','party','mail','ai','ask']) {
         await loc('#wsNav button[data-t="' + name + '"]').click();
