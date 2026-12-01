@@ -18,13 +18,17 @@ def esc(s):
 
 
 def fold(line):
+    line = line.rstrip(" \t")
     b = line.encode("utf-8")
     out, cur = [], b""
     for ch in line:
         c = ch.encode("utf-8")
         if len(cur) + len(c) > 73:
-            out.append(cur)
-            cur = b" " + c
+            # Move separator whitespace onto the continuation line. Unfolding
+            # preserves the exact text without trailing spaces in Git diffs.
+            tail = cur[len(cur.rstrip(b" \t")):]
+            out.append(cur[:-len(tail)] if tail else cur)
+            cur = b" " + tail + c
         else:
             cur += c
     out.append(cur)
@@ -40,7 +44,7 @@ def main():
     items = (d.get("deadlines") or {}).get("items") or []
     now = datetime.datetime.fromisoformat(d["generated"].replace("Z", "+00:00")).astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Komplaens-karta 2.1//Kontrolnye daty//RU", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-         "X-WR-CALNAME:Комплаенс-карта 2.1 — контрольные даты", "X-WR-TIMEZONE:Asia/Irkutsk",
+         "X-WR-CALNAME:Комплаенс-карта 2.1 — контрольные даты", "X-WR-TIMEZONE:Europe/Amsterdam",
          "X-WR-CALDESC:" + esc("Контрольные даты санкционных мер из Комплаенс-карты 2.1 (срез %s). Аналитический материал; первоисточник — в карточке." % cut),
          "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     n = 0
@@ -52,7 +56,8 @@ def main():
         text = re.sub(r"<[^>]+>", "", str(x.get("text", ""))).strip()
         uid = hashlib.sha1((x.get("date", "") + "|" + text[:120]).encode("utf-8")).hexdigest()[:20] + "@cm2-deadlines"
         summ = ("≈ " if x.get("approx") else "") + (x.get("jur") + ": " if x.get("jur") else "") + text
-        desc = text + ("\n\nКарточка: " + re.sub(r"<[^>]+>", "", x.get("title", "")) if x.get("title") else "") + \
+        state = "Подтверждено исполнение / закрыто" if x.get("resolved") else "Контрольная дата; исполнение требует подтверждения"
+        desc = state + "\n" + text + ("\n\nКарточка: " + re.sub(r"<[^>]+>", "", x.get("title", "")) if x.get("title") else "") + \
             ("\nДата ориентировочная." if x.get("approx") else "") + "\n\nКомплаенс-карта 2.1, срез %s: %s" % (cut, SITE)
         L += ["BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + now, "DTSTART;VALUE=DATE:" + day.strftime("%Y%m%d"),
               "DTEND;VALUE=DATE:" + (day + datetime.timedelta(days=1)).strftime("%Y%m%d"),

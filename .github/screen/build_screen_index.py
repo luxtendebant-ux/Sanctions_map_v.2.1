@@ -318,11 +318,13 @@ def main():
         prev = {}
     prev_src = {s["id"]: s for s in prev.get("sources", [])}
     prev_first = {}
+    prev_entries = {}
     prev_by_src = {}
     cols = prev.get("cols") or []
     for row in prev.get("e", []):
         e = dict(zip(cols, row))
         prev_first[key(e)] = e.get("f", "")
+        prev_entries[key(e)] = e
         prev_by_src.setdefault(e["s"], []).append(e)
 
     entries, sources, errors = [], [], []
@@ -353,18 +355,30 @@ def main():
             errors.append("%s: %s" % (sid, ex))
         sources.append(info)
 
+    # Freshness is independent of changes in list membership. Never keep a green
+    # week-old timestamp merely because today's download had the same content.
+    health = {"checked_at": now.isoformat(timespec="seconds"),
+              "unavailable": [s["id"] for s in sources if s["status"] != "ok"],
+              "sources": [{k:s.get(k) for k in ("id", "status", "count", "fetched")} for s in sources]}
+    temporary = os.path.join(out_dir, "screen-fetch-status.tmp")
+    with open(temporary, "w", encoding="utf-8") as fh:
+        json.dump(health, fh, ensure_ascii=False, indent=1)
+    os.replace(temporary, os.path.join(out_dir, "screen-fetch-status.json"))
     if not any(s["status"] == "ok" for s in sources):
         print("ОШИБКА: ни один список не обновлён — " + "; ".join(errors))
         sys.exit(1)
 
     seen = set()
-    added, removed = [], []
+    added, removed, amended = [], [], []
     fresh_src = {s["id"] for s in sources if s["status"] == "ok"}
     for e in entries:
         k = key(e)
         seen.add(k)
         if k in prev_first:
             e["f"] = prev_first[k] or e.get("f", "")
+            old = prev_entries[k]
+            if e['s'] in fresh_src and any(e.get(field, '') != old.get(field, '') for field in ('p', 'l', 'n')):
+                amended.append(e)
         else:
             e["f"] = e.get("f") or (today if prev else "")
             if prev and e["s"] in fresh_src and e["s"] in prev_src:
@@ -379,7 +393,7 @@ def main():
            "e": [[e.get(c, "" if c not in ("a", "x") else []) for c in COLS] for e in entries]}
     idx["hash"] = hashlib.sha256(json.dumps([idx["e"], [(x["id"], x["status"], x.get("fileDate", ""), x["count"]) for x in sources]],
                                             ensure_ascii=False).encode("utf-8")).hexdigest()[:24]
-    if prev.get("hash") == idx["hash"] and not added and not removed:
+    if prev.get("hash") == idx["hash"] and not added and not removed and not amended:
         # содержание списков не изменилось — файлы не переписываем (не растёт история репозитория)
         print(json.dumps({"built": prev.get("built"), "unchanged": True, "entries": len(entries),
                           "sources": [{k: s.get(k) for k in ("id", "status", "count", "fileDate", "error") if s.get(k) is not None} for s in sources]}, ensure_ascii=False))
@@ -396,9 +410,10 @@ def main():
         delta = {"schema": "cm2-screen-delta/1", "items": []}
     keep_from = (now - datetime.timedelta(days=45)).strftime("%Y-%m-%d")
     items = [x for x in delta.get("items", []) if x.get("d", "") >= keep_from]
-    small = lambda e: {"s": e["s"], "i": e["i"], "t": e["t"], "n": e["n"], "a": e["a"][:8], "b": e["b"], "p": e["p"], "x": e["x"][:6]}
+    small = lambda e: {"s": e["s"], "i": e["i"], "t": e["t"], "n": e["n"], "a": e["a"][:8], "b": e["b"], "p": e["p"], "x": e["x"][:6], "c": e.get("c", ""), "l": e.get("l", "")}
     items += [dict(small(e), d=today, op="add") for e in added]
     items += [dict(small(e), d=today, op="del") for e in removed]
+    items += [dict(small(e), d=today, op="amend") for e in amended]
     delta = {"schema": "cm2-screen-delta/1", "built": idx["built"], "items": items}
     with open(dpath, "w", encoding="utf-8") as fh:
         json.dump(delta, fh, ensure_ascii=False, separators=(",", ":"))
