@@ -1,6 +1,8 @@
 name: Контроль пропусков без ИИ
 on:
   schedule:
+    - cron: '3 8 * * *'
+      timezone: Europe/Amsterdam
     - cron: '43 * * * *'
       timezone: Europe/Amsterdam
   workflow_dispatch:
