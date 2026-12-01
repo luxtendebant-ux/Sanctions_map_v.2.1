@@ -1,36 +1,41 @@
 name: Публикация GitHub Pages
-
 on:
-  push:
+  workflow_run:
+    workflows: ['Индекс, календарь и проверка источников']
+    types: [completed]
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
 concurrency:
   group: github-pages
   cancel-in-progress: false
-
 jobs:
   build:
-    permissions:
-      contents: read
-      pages: write
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - name: Получить файлы карты
-        uses: actions/checkout@v4
-      - name: Настроить Pages
-        uses: actions/configure-pages@v5
+      - uses: actions/checkout@v4
         with:
-          enablement: true
-      - name: Подготовить статический сайт
-        uses: actions/upload-pages-artifact@v3
+          ref: main
+      - uses: actions/setup-python@v5
         with:
-          path: .
-
+          python-version: '3.12'
+      - name: Повторить контракт перед публикацией
+        run: |
+          python3 -I .github/screen/map_quality.py validate
+          python3 -I .github/screen/validate_index.py
+          python3 -I .github/screen/check_package.py
+      - uses: actions/configure-pages@v5
+      - name: Упаковать только публичные файлы
+        run: |
+          mkdir _site
+          cp index.html map-data-open.json screen-index.json screen-delta.json deadlines.ics status.json _site/
+          cp -r assets _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
   deploy:
     needs: build
     permissions:
@@ -42,7 +47,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Опубликовать
+      - name: Опубликовать проверенный пакет
         id: deployment
         uses: actions/deploy-pages@v4
-
+      - name: Проверить публичные файлы
+        run: |
+          for file in index.html map-data-open.json screen-index.json screen-delta.json deadlines.ics status.json; do
+            curl --fail --retry 5 --retry-delay 10 --max-time 60 "https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/$file" -o /dev/null
+          done

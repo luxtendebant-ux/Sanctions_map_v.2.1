@@ -2,8 +2,7 @@
   "_comment": "Настройки автоматического выпуска санкционного дайджеста. Меняются без правки кода.",
   "map_url": "https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/",
   "map_version": "V.2.1",
-  "city": "Иркутск",
-  "timezone_offset_hours": 8,
+  "city": "Амстердам",
   "header_text": "Автоматическая сборка на базе Комплаенс-карты {version} (автоматизировано)",
   "confidential_text": "Строго конфиденциально. Распространение/пересылка запрещены.",
   "unit_name": "Санкционный комплаенс",
@@ -107,5 +106,11 @@
     "include_officer_conclusion": false,
     "include_upcoming": true,
     "include_other_changes": true
+  },
+  "timezone": "Europe/Amsterdam",
+  "review": {
+    "name": null,
+    "date": null,
+    "status": "not_reviewed"
   }
 }

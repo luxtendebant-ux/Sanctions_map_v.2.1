@@ -8,6 +8,7 @@ const { chromium } = require('playwright');
 const documentPath = path.resolve(process.argv[2] || path.join(__dirname, '..', 'index.html'));
 const keyDir = process.env.CM_KEY_DIR;
 const channel = process.env.CM_BROWSER_CHANNEL;
+const screenshotDir = process.env.CM_SCREENSHOT_DIR;
 const wrongPassword = 'smoke-test-invalid-input';
 
 async function run() {
@@ -18,7 +19,7 @@ async function run() {
       res.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'}).end(html);
     } else if (pathname === '/favicon.ico') {
       res.writeHead(204).end();
-    } else if (/^\/(?:assets\/[\w.\/-]+\.(?:webp|jpg|png|css|js)|screen-index\.json)$/.test(pathname) && !pathname.includes('..')) {
+    } else if (/^\/(?:assets\/[\w.\/-]+\.(?:webp|jpg|png|css|js)|(?:screen-index|status|map-data-open)\.json)$/.test(pathname) && !pathname.includes('..')) {
       try {
         const file = await fs.readFile(path.join(path.dirname(documentPath), pathname));
         const type = {webp:'image/webp',jpg:'image/jpeg',png:'image/png',css:'text/css',js:'text/javascript',json:'application/json'}[path.extname(pathname).slice(1)];
@@ -42,6 +43,9 @@ async function run() {
     page.setDefaultTimeout(12000);
     const loc = selector => page.locator(selector);
     const visible = selector => loc(selector).first().waitFor({state:'visible'});
+    async function shot(name) {
+      if(screenshotDir){await fs.mkdir(screenshotDir,{recursive:true});await page.screenshot({path:path.join(screenshotDir,name+'.png')});}
+    }
     async function tab(name) {
       await page.waitForTimeout(60);
       const button = loc('.tabbtn[data-view="' + name + '"]');
@@ -55,6 +59,8 @@ async function run() {
     await page.goto(origin);
     const cards = loc('#sectionsContainer .card[data-sec]');
     await cards.first().waitFor();
+    assert.equal(await loc('#officerConclusionText').textContent(),await page.evaluate(()=>OFFICER_CONCLUSION.text));
+    await shot('desktop-map');
     const total = await cards.count();
     await loc('#searchInput').fill('zzzzzz-test-no-results');
     assert.equal(await cards.count(), 0);
@@ -71,6 +77,7 @@ async function run() {
     await loc('#modalClose').click();
     for (const [name, selector] of [['guide','#viewGuide'],['export','#viewExport'],['ru','#viewRu'],['justice','#viewJustice'],['fatca','#viewFatca'],['workplace','#wsLock'],['events','#evLock']]) {
       await tab(name); await visible(selector);
+      await shot('desktop-'+name);
     }
     await tab('justice');
     const justiceCards = loc('#justiceContainer .card[data-justicesec]');
@@ -104,6 +111,7 @@ async function run() {
     }
     await tab('events');
     await gate('#evPassInput','#evPassSubmit','#evPassError','cm-events-key.txt','#evApp');
+    if(keyDir) await shot('desktop-events-unlocked');
     if (keyDir) {
       for(let i=0; i<8; i++) await loc('#evApp .ev-nav button').nth(i).click();
       await page.getByRole('button',{name:'Администратор',exact:true}).click();
@@ -113,6 +121,7 @@ async function run() {
     }
     await tab('workplace');
     await gate('#wsPassInput','#wsPassSubmit','#wsPassError','cm-key.txt','#wsApp');
+    if(keyDir) await shot('desktop-workplace-unlocked');
     if (keyDir) {
       for(const name of ['queue','party','mail','ai','ask']) {
         await loc('#wsNav button[data-t="' + name + '"]').click();
@@ -123,6 +132,13 @@ async function run() {
     }
     await tab('restricted');
     await gate('#restrictedAuthPasswordInput','#restrictedAuthSubmit','#restrictedAuthError','cm-key.txt','#viewRestricted .card');
+    if(keyDir){
+      await shot('desktop-restricted-unlocked');
+      await page.setViewportSize({width:390,height:844});
+      await shot('mobile-restricted-unlocked');
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'restricted mobile overflow');
+      await page.setViewportSize({width:1440,height:960});
+    }
     if (!keyDir) await loc('#restrictedAuthClose').click();
     await tab('map');
     await loc('#btnAuth').click();
@@ -151,8 +167,12 @@ async function run() {
     assert.notEqual(iceMotion[0], 'none'); assert.equal(iceMotion[1], 'running');
     assert.notEqual(iceMotion[2], 'none'); assert.equal(iceMotion[3], 'running');
     await page.setViewportSize({width:390,height:844});
-    await tab('guide'); await visible('#viewGuide');
-    await tab('map'); await visible('#viewMap');
+    for(const name of ['guide','export','ru','justice','fatca','workplace','events','map']){
+      await tab(name);await shot('mobile-'+name);
+      const dimensions=await page.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);
+      assert.ok(dimensions[0]<=dimensions[1]+1,name+' mobile overflow: '+dimensions);
+    }
+    await visible('#viewMap');
     const sizes = await page.evaluate(() => [document.documentElement.scrollWidth,window.innerWidth]);
     assert.ok(sizes[0] <= sizes[1] + 1, 'mobile document overflows horizontally: ' + sizes);
     assert.deepEqual(errors, [], 'unhandled page errors');

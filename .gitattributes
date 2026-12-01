@@ -1,0 +1,7 @@
+index.html text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.cjs text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.ics text eol=crlf whitespace=trailing-space,space-before-tab,cr-at-eol

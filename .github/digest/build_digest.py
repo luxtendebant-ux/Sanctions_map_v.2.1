@@ -25,6 +25,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -788,7 +789,7 @@ def build_model(data, cfg, key_events, upcoming, others, now):
         "meta": {
             "header": header, "map_url": cfg["map_url"].replace("https://", "").replace("http://", ""),
             "map_href": cfg["map_url"], "capsule": f"{fmt(now.date())}, {cfg['city']}",
-            "confidential": cfg["confidential_text"], "unit": cfg["unit_name"],
+            "confidential": cfg["confidential_text"] + " Проверено: " + ((cfg["review"]["name"] + ", " + cfg["review"]["date"]) if cfg.get("review", {}).get("status")=="reviewed" and cfg["review"].get("name") and cfg["review"].get("date") else "не проверено оператором"), "unit": cfg["unit_name"],
             "digest_title": cfg["digest_title"], "contact_text": cfg["contact_text"],
             "contact_email": cfg["contact_email"],
         },
@@ -1033,7 +1034,7 @@ def main(argv=None):
     key_events, upcoming, others, log = collect_events(data, cfg, rules, ledger, force=a.force)
     meta = data["MAP_META"]
     cut = parse_ru_date(meta["cut"])
-    tz = dt.timezone(dt.timedelta(hours=cfg.get("timezone_offset_hours", 0)))
+    tz = ZoneInfo(cfg.get("timezone", "Europe/Amsterdam"))
     now = dt.datetime.fromisoformat(a.now) if a.now else dt.datetime.now(tz)
     report = a.report or str(Path(a.out) / "last-run.md")
     Path(a.out).mkdir(parents=True, exist_ok=True)
