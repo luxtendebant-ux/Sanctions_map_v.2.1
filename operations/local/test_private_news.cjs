@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const {matches}=require('./private_news_screen.cjs');
+const entities=[{name:'ООО «Тестовая Нефтяная Компания»',aliases:['Test Oil Company'],brand:true}];
+const article=(title,id='a')=>({title,article_id:id,summary:'',url:'https://example.test/a',source_id:'test'});
+const sign=s=>require('node:crypto').createHash('sha256').update(s).digest('hex');
+assert.equal(matches(entities,[article('Sanctions imposed on Test Oil Company')],sign).length,1);
+assert.equal(matches(entities,[article('Тестовая Нефтяная Компания включена в санкционный список')],sign).length,1);
+assert.equal(matches(entities,[article('ИНК включена в санкционный список')],sign).length,1);
+assert.equal(matches(entities,[article('Линкор участвовал в санкционной операции')],sign).length,0);
+assert.equal(matches(entities,[article('Test Oil Company открыла новый завод')],sign).length,0);
+assert.equal(matches(entities,[article('Sanctions imposed on Test Oil')],sign).length,0);
+const hit=matches(entities,[article('Sanctions imposed on Test Oil Company')],sign)[0];
+assert(!JSON.stringify(hit).includes('Test Oil Company'));
+assert.equal(hit.classification,'unverified_news_signal');
+console.log('PASS news aliases, exact names, short brand boundaries, non-sanctions noise, opaque output');
