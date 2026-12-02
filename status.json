@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-02T04:09:50+00:00",
+ "checked_at": "2026-12-02T07:07:11+00:00",
  "map": {
   "cut": "02.12.2026",
   "updated_at": "02.12.2026, 01:16 (CET, Амстердам)",
@@ -10,44 +10,44 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-02T00:29:25+00:00",
+  "checked_at": "2026-12-02T07:02:41+00:00",
   "unavailable": [],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19629,
-    "fetched": "2026-12-02T00:29Z"
+    "fetched": "2026-12-02T07:02Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-02T00:29Z"
+    "fetched": "2026-12-02T07:02Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 6303,
-    "fetched": "2026-12-02T00:29Z"
+    "fetched": "2026-12-02T07:02Z"
    },
    {
     "id": "UK",
     "status": "ok",
-    "count": 6458,
-    "fetched": "2026-12-02T00:29Z"
+    "count": 6475,
+    "fetched": "2026-12-02T07:02Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5823,
-    "fetched": "2026-12-02T00:29Z"
+    "fetched": "2026-12-02T07:02Z"
    },
    {
     "id": "CH",
     "status": "ok",
     "count": 7525,
-    "fetched": "2026-12-02T00:29Z"
+    "fetched": "2026-12-02T07:02Z"
    }
   ]
  },
@@ -1077,11 +1077,94 @@
     "event_id": "586c42014927caecbc20b3d8",
     "observed_at": "2026-12-01T08:14Z",
     "status": "sent"
+   },
+   {
+    "event_id": "294fbe2563dcd6d1dfbb83d2",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "dc585fcf37b7c46512359e82",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "61da02c20000bce64c2e0551",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "0adf6ffa2f43c4cfaef7f707",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "5c9f82fba9ce41eac206e9f2",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "f072b78b92d02ed1ef4d714d",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "77d5b6b138f0feed28234091",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "d917c12707c05bc61b4a7b3f",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "a10a9db20ddbdad61bcd66fb",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "8e1412ce203a710a1a456d6c",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "a5f7221ad51e3573e1ab7237",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "998efbbb4af361a2fc3f2b89",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e1ddddba9aebb56a4028257d",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "077568ba82ed93b92ad311f6",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "37de5b6588aa6c0e1f4b4b99",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "5507541cdcf868e74207143b",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "2440dd34cb5d56adb4a04137",
+    "observed_at": "2026-12-02T07:02Z",
+    "status": "needs_primary_review"
    }
   ]
  },
- "issues": [
-  "Проверка официальных списков старше трёх часов"
- ],
- "health": "attention"
+ "issues": [],
+ "health": "ok"
 }

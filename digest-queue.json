@@ -5049,6 +5049,473 @@
     "op": "add",
     "f": "2026-12-01"
    }
+  },
+  {
+   "event_id": "294fbe2563dcd6d1dfbb83d2",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3812",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY CNC PLUS",
+    "a": [
+     "Общество с ограниченной ответственностью 'СИЭНСИ ПЛЮС'",
+     "CNCPLUS LIMITED LIABILITY COMPANY",
+     "LLC CNC PLUS"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN6671270119"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "dc585fcf37b7c46512359e82",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3813",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY ENGINEERING COMPANY WISE-TECH",
+    "a": [
+     "ООО 'ИНЖИНИРИНГОВАЯ КОМПАНИЯ 'ВАЙЗ-ТЕХ'",
+     "IC WISE-TECH LLC",
+     "Limited Liability Company ELCOM Engineering Company",
+     "Limited Liability Company Engineering Company Elkom",
+     "LLC ELCOM Engineering Company",
+     "LLC IK ELKOM",
+     "LLC IK VAIZ-TECH"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN7733336533"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "61da02c20000bce64c2e0551",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3814",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+    "a": [
+     "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ 'УНИВЕРСАЛ ПРИБОР'",
+     "LIMITED LIABILITY COMPANY SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+     "LLC NPP UNIVERSAL PRIBOR",
+     "NPP UNIVERSAL PRIBOR LLC",
+     "SCIENTIFIC AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR",
+     "UNIVERSAL PRIBOR, OOO NPP"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN7801063703"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "0adf6ffa2f43c4cfaef7f707",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3815",
+    "t": "i",
+    "n": "Maksim Vladimirovich FILCHENKOV",
+    "a": [
+     "Максим Владимирович ФИЛЬЧЕНКОВ"
+    ],
+    "b": "17/10/1976",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN673007530451",
+     "4521587774",
+     "530534812",
+     "5539996602",
+     "6602553999"
+    ],
+    "c": "",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "5c9f82fba9ce41eac206e9f2",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3816",
+    "t": "e",
+    "n": "JOINT STOCK COMPANY URALREDMET",
+    "a": [
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО УРАЛРЕДМЕТ"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "RussiaINN-6606002529RussiaOGRN-1026600726701"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "f072b78b92d02ed1ef4d714d",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3817",
+    "t": "e",
+    "n": "JOINT STOCK COMPANY GEOFIZIKA COSMOS",
+    "a": [
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО 'НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ 'ГЕОФИЗИКА-КОСМОС'",
+     "AKTSIONERNOE OBSHCHESTVO NAUCHNO PROIZVODSTVENNOE PREDPRIIATIE GEOFIZIKA KOSMOS",
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО НАУЧНО-ПРОИЗВОДСТВЕННОЕ ПРЕДПРИЯТИЕ ГЕОФИЗИКА КОСМОС",
+     "AO NPP GEOFIZIKA KOSMOS",
+     "АО НПП ГЕОФИЗИКА КОСМОС",
+     "GEOFIZIKA",
+     "ГЕОФИЗИКА",
+     "JOINT STOCK COMPANY 'GEOFISIKA KOSMOS'",
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО 'ГЕОФИЗИКА КОСМОС'",
+     "NPP GEOPHYSICS-COSMOS",
+     "НПО ГЕОФИЗИКА-КОСМОС"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "RussiaINN-7718649612"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "77d5b6b138f0feed28234091",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3818",
+    "t": "e",
+    "n": "MAISON DU COMMERCE DU TOGO",
+    "a": [
+     "AMANI AI",
+     "MCT",
+     "TOGO TRADE HOUSE"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "CFEnumber-00944PM2026",
+     "Registrationnumber-TG-LFW-01-2026-B14-00001"
+    ],
+    "c": "Togo",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "d917c12707c05bc61b4a7b3f",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3819",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY ERSTVAK",
+    "a": [
+     "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ 'ЭРСТВАК'",
+     "ERSTEVAK LIMITED COMPANY",
+     "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ ERSTEVAK",
+     "ERSTVAK",
+     "ЭРСТВАК",
+     "ERSTVAK LIMITED LIABILITY COMPANY",
+     "ООО 'ЭРСТВАК'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "RussiaINN7717740996"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "a10a9db20ddbdad61bcd66fb",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3820",
+    "t": "e",
+    "n": "MAUNDER MASCHINEN LIMITED LIABILITY COMPANY",
+    "a": [
+     "МАУНДЕР МАШИНЕН ООО"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "RussiaINN-9721137470",
+     "RussiaOGRN-1217700353991"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "8e1412ce203a710a1a456d6c",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3821",
+    "t": "e",
+    "n": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
+    "a": [
+     "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ 'ЭРСТВАК ЛОГИСТИК'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "1157746057853"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "a5f7221ad51e3573e1ab7237",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3822",
+    "t": "e",
+    "n": "BUREAU 1440 LIMITED LIABILITY COMPANY",
+    "a": [
+     "ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ 'БЮРО 1440'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "1207700466588"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "998efbbb4af361a2fc3f2b89",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3823",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY 5S GROUP",
+    "a": [
+     "ООО '5С ГРУПП'",
+     "Limited Liability Company '5c Group'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN7722784854"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "e1ddddba9aebb56a4028257d",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3824",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS",
+    "a": [
+     "Общество С Ограниченной Ответственностью Холдинг Интеллектуальные Компьютерные Системы",
+     "ICS Holding",
+     "Limited Liability Company 'IKS Holding'",
+     "Limited Liability Company 'IX Holding'",
+     "X Holding"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN-9701124836"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "077568ba82ed93b92ad311f6",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3825",
+    "t": "e",
+    "n": "JOINT STOCK COMPANY FAB RASSVET",
+    "a": [
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО 'ФАБ РАССВЕТ'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN-5010061227"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "37de5b6588aa6c0e1f4b4b99",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3826",
+    "t": "e",
+    "n": "JOINT STOCK COMPANY 'VREMYA-CH'",
+    "a": [
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО 'ВРЕМЯ-Ч'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "1025203723478"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "5507541cdcf868e74207143b",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3827",
+    "t": "e",
+    "n": "LIMITED LIABILITY COMPANY ENTERPRISE ELTEX",
+    "a": [
+     "ООО 'ПРЕДПРИЯТИЕ 'ЭЛТЕКС'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "INN-5410108110"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
+  },
+  {
+   "event_id": "2440dd34cb5d56adb4a04137",
+   "observed_at": "2026-12-02T07:02Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3828",
+    "t": "e",
+    "n": "JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS",
+    "a": [
+     "АКЦИОНЕРНОЕ ОБЩЕСТВО 'ГАЗПРОМ КОСМИЧЕСКИЕ СИСТЕМЫ'"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "1025002045177"
+    ],
+    "c": "Russia",
+    "l": "2026-12-02",
+    "d": "2026-12-02",
+    "op": "add",
+    "f": "2026-12-02"
+   }
   }
  ]
 }
