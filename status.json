@@ -1,12 +1,12 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-01T08:56:14+00:00",
+ "checked_at": "2026-12-02T00:24:39+00:00",
  "map": {
-  "cut": "01.12.2026",
-  "updated_at": "01.12.2026, 01:37 (CET, Амстердам)",
-  "html_sha256": "1b82d19dfa5ce63bb2aaff47c716d4c0885c220637eb343640e73181f817af6b",
-  "last_successful_run": "2026-12-01T08:52:59.7398558+00:00",
+  "cut": "02.12.2026",
+  "updated_at": "02.12.2026, 01:16 (CET, Амстердам)",
+  "html_sha256": "f8a79070dc6d915979a2a4485efe240b2d1b0c9657569883975355ca593f0866",
+  "last_successful_run": "2026-12-02T00:23:25.1626534+00:00",
   "validation": "passed"
  },
  "lists": {
@@ -1080,6 +1080,8 @@
    }
   ]
  },
- "issues": [],
- "health": "ok"
+ "issues": [
+  "Проверка официальных списков старше трёх часов"
+ ],
+ "health": "attention"
 }

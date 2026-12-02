@@ -1,16 +1,14 @@
 {
  "schema": "compliance-map-open/1",
- "generated": "2026-12-01T08:31:04Z",
+ "generated": "2026-12-02T00:24:38Z",
  "meta": {
   "version": 6,
-  "cut": "01.12.2026",
-  "prev": "30.11.2026",
-  "updatedAt": "01.12.2026, 01:37 (CET, Амстердам)",
+  "cut": "02.12.2026",
+  "prev": "01.12.2026",
+  "updatedAt": "02.12.2026, 01:16 (CET, Амстердам)",
   "staleDays": 30,
   "release": "2.1",
-  "fatcaChecked": "01.12.2026",
-  "supplementedAt": "2026-12-01T09:28:12+01:00",
-  "supplementNote": "Точечное дополнение по Канаде; полный исходный срез 01.12.2026 01:37 CET сохранён."
+  "fatcaChecked": "02.12.2026"
  },
  "sections": [
   {
@@ -205,7 +203,7 @@
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions",
       "level": "A"
      },
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a2420444795",
      "history": 1,
      "originalTags": [
@@ -258,7 +256,7 @@
       "url": "https://democrats-rules.house.gov/bill/119/hr-5334-sa",
       "level": "A/C"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a0481b91e7b",
      "history": 1,
      "originalTags": [
@@ -284,7 +282,7 @@
       "url": "https://ofac.treasury.gov/recent-actions/20260903",
       "level": "A"
      },
-     "verified": "11.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "SDN",
       "делистинг",
@@ -406,7 +404,7 @@
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions",
       "level": "A"
      },
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a35c7bb7b75",
      "history": 1,
      "originalTags": [
@@ -429,7 +427,7 @@
       "url": "https://www.bis.gov/licensing/country-guidance/russia-belarus",
       "level": "A"
      },
-     "verified": "13.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a46ba537ed7",
      "history": 1,
      "originalTags": [
@@ -556,7 +554,7 @@
       "url": "https://home.treasury.gov/news/press-releases/sb0629",
       "level": "A"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "SDN",
       "вторичные санкции",
@@ -580,7 +578,7 @@
       "url": "https://ofac.treasury.gov/recent-actions/20260929",
       "level": "A"
      },
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "SDN",
       "Иран",
@@ -783,7 +781,7 @@
       "level": "A"
      },
      "digest": false,
-     "verified": "20.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "США",
       "OFAC",
@@ -833,7 +831,7 @@
       "url": "https://www.cnn.com/2026/10/29/europe/russia-us-sanctions-investment-fund-intl-hnk",
       "level": "C"
      },
-     "verified": "20.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "США",
       "слух",
@@ -885,7 +883,7 @@
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-02/html/2026-22248.htm",
       "level": "A"
      },
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "США",
       "PAIPA",
@@ -1038,7 +1036,7 @@
       "level": "A"
      },
      "expires": "2027-02-20",
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "OFAC",
       "GL",
@@ -1074,7 +1072,7 @@
       "url": "https://finance.ec.europa.eu/publications/asset-freeze-and-prohibition-provide-funds-or-economic-resources_en",
       "level": "A"
      },
-     "verified": "30.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ЕС",
       "заморозка активов",
@@ -1710,7 +1708,7 @@
       "url": "https://www.eeas.europa.eu/eeas/eu-adopts-its-largest-ever-package-sanctions-listings-targeting-industry-behind-russias-war_en",
       "level": "A"
      },
-     "verified": "17.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ЕС",
       "КНДР",
@@ -1815,7 +1813,7 @@
       "url": "https://finance.ec.europa.eu/publications/export-energy-products-russia_en",
       "level": "A"
      },
-     "verified": "30.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ЕС",
       "FAQ",
@@ -1840,7 +1838,7 @@
       "url": "https://www.zigram.tech/resources/sanctions-watch-weekly-vol-176",
       "level": "B"
      },
-     "verified": "13.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Норвегия",
       "21-й пакет",
@@ -1866,7 +1864,7 @@
       "url": "https://agenceurope.eu/en/bulletin/article/13975/26/general-court-upholds-majority-of-eu-sanctions-against-russian-maritime-register-of-shipping",
       "level": "B"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ЕС",
       "Суд ЕС",
@@ -1891,7 +1889,7 @@
       "url": "https://www.eurointegration.com.ua/rus/news/2026/11/5/7249348/",
       "level": "C"
      },
-     "verified": "10.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ЕС",
       "обход санкций",
@@ -1915,7 +1913,7 @@
       "level": "C"
      },
      "digest": false,
-     "verified": "11.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Молдова",
       "ЕС",
@@ -2051,6 +2049,27 @@
     "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices"
    },
    "items": [
+    {
+     "title": "UK: административное исправление по BEBEK-E (IMO 7808401), без нового включения",
+     "status": "active",
+     "date": "01.12.2026 — correction; исходная specification от 02.10.2026",
+     "desc": "FCDO исправил запись RUS3752 по судну BEBEK-E. Указанные shipping и trade sanctions продолжают применяться; дата обновления не заменяет дату specification.",
+     "detail": "Официальное уведомление прямо квалифицирует изменение как correction (administrative amendment). В записи указаны regulations 57ZA, 57A–57E, 46AA и 46AB; исходная дата — 02.10.2026. Сведения о текущем операторе/владельце отображаются в уведомлении; исправление не означает новое блокирующее включение компании-оператора. Общий шаблон уведомления об asset freeze не меняет указанный для судна набор мер. Для скрининга использовать IMO и действующую запись UK Sanctions List. Целевого нового designation для дайджеста нет.",
+     "tags": [
+      "Суда и перевозки",
+      "Скрининг"
+     ],
+     "source": {
+      "url": "https://assets.publishing.service.gov.uk/media/6b0e9b787d0626d474c3111d/Sanctions_Notice__Russia__1_December_2026.pdf",
+      "label": "FCDO — Sanctions Notice, Russia, 1 December 2026",
+      "level": "A"
+     },
+     "verified": "02.12.2026",
+     "originalTags": [
+      "Суда и перевозки",
+      "Скрининг"
+     ]
+    },
     {
      "status": "active",
      "date": "OFSI notice 30.09.2026; срок ежегодной подачи — 30.11.2026; выявлено при сверке 01.12.2026",
@@ -2306,7 +2325,7 @@
       "url": "https://www.gov.uk/guidance/current-arms-embargoes-and-other-restrictions",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "archiveId": "afdfe9574fc",
      "history": 1,
      "originalTags": [
@@ -2381,7 +2400,7 @@
       "url": "https://www.gov.uk/government/news/new-uk-sanctions-target-kremlin-war-chest-propagandists-and-torturers",
       "level": "A"
      },
-     "verified": "10.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a79c62a48ce",
      "history": 2,
      "originalTags": [
@@ -2433,7 +2452,7 @@
       "url": "https://www.gov.uk/government/publications/businesses-agreeing-to-a-compound-settlement-for-strategic-export-and-sanction-offences/agreed-compound-settlements-for-strategic-export-and-sanction-offences",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "правоприменение",
       "экспортный контроль",
@@ -2459,7 +2478,7 @@
       "url": "https://www.gov.uk/government/news/new-uk-sanctions-hit-the-money-oil-and-supply-chains-fuelling-russias-war",
       "level": "A"
      },
-     "verified": "11.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a25ad6dadb6",
      "history": 1,
      "originalTags": [
@@ -2489,7 +2508,7 @@
       "level": "A"
      },
      "expires": "2028-03-31",
-     "verified": "19.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "GL",
       "СПГ",
@@ -2709,7 +2728,7 @@
       "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-03-11/html/sor-dors30-eng.html",
       "level": "A"
      },
-     "verified": "11.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "aba8618c990",
      "history": 1,
      "originalTags": [
@@ -2906,7 +2925,7 @@
       "url": "https://www.seco.admin.ch/de/massnahmen-im-zusammenhang-situation-ukraine",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "archiveId": "a24000b675e",
      "history": 1,
      "originalTags": [
@@ -2931,7 +2950,7 @@
       "url": "https://www.seco.admin.ch/en/newnsb/XuqpJCrrV3oZ6ho1bqUuo",
       "level": "A"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a1d16ff58fb",
      "history": 1,
      "originalTags": [
@@ -3006,7 +3025,7 @@
       "url": "https://www.seco.admin.ch/en/newnsb/KsmEWk4E-bHM",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Швейцария",
       "21-й пакет",
@@ -3127,7 +3146,7 @@
       "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/latest-updates",
       "level": "A"
      },
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a035e299b04",
      "history": 2,
      "originalTags": [
@@ -3150,7 +3169,7 @@
       "url": "https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/latest-updates",
       "level": "A"
      },
-     "verified": "17.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a65065f5521",
      "history": 1,
      "originalTags": [
@@ -3485,7 +3504,7 @@
       "url": "https://www.gov.uk/government/news/joint-declaration-following-the-g7-foreign-ministers-meeting-in-paris",
       "level": "A"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "G7",
       "теневой флот",
@@ -3539,7 +3558,7 @@
       "url": "https://www.bis.gov/licensing/country-guidance/russia-belarus",
       "level": "A"
      },
-     "verified": "10.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "экспортный контроль",
       "EAR"
@@ -3661,7 +3680,7 @@
       "level": "A"
      },
      "expires": "2027-09-11",
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "BIS",
       "TDO",
@@ -3687,7 +3706,7 @@
       "level": "A"
      },
      "digest": false,
-     "verified": "12.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "США",
       "экспортный контроль",
@@ -3736,7 +3755,7 @@
       "level": "A"
      },
      "digest": false,
-     "verified": "20.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "США",
       "BIS",
@@ -3904,6 +3923,29 @@
    "subtitle": "UK Strategic Export Control Lists — эмбарго на вооружения и связанные ограничения",
    "items": [
     {
+     "title": "SI 2026/1150: обновлён стратегический экспортный контроль UK с 01.12.2026",
+     "status": "active",
+     "date": "29.10.2026 — принят; 03.11.2026 — внесён в Парламент; действует с 01.12.2026",
+     "desc": "Обновлены военные и dual-use списки, country listings Schedule 4 и режим GEA001. Переходный период для уже зарегистрированных пользователей GEA001 заканчивается 01.04.2027.",
+     "detail": "Regulation 1(2): вступление 01.12.2026. Part 2 изменяет Export Control Order 2008 (военный список Schedule 2; Haiti/ЦАР в Schedule 4); Part 3 — assimilated Regulation (EC) 428/2009, включая технические позиции Annex I. Regulation 18 исключает Annex IIa (GEA001); regulation 19 сохраняет переходный режим для зарегистрированных до вступления пользователей по 01.04.2027. Part 3 действует в Great Britain; положение Северной Ирландии проверяется отдельно по применимому EU dual-use framework. Это изменение общих контрольных правил, не новый именованный Russia designation. Наличие общей лицензии не снимает ограничений назначения/конечного пользователя по России.",
+     "tags": [
+      "Экспортный контроль",
+      "Двойное назначение",
+      "Лицензии"
+     ],
+     "source": {
+      "url": "https://www.legislation.gov.uk/uksi/2026/1150/made/data.html",
+      "label": "legislation.gov.uk — SI 2026/1150, regs 1, 18–19; ECJU NTE 2026/24",
+      "level": "A"
+     },
+     "verified": "02.12.2026",
+     "originalTags": [
+      "Экспортный контроль",
+      "Двойное назначение",
+      "Лицензии"
+     ]
+    },
+    {
      "status": "active",
      "date": "действует с 2022 г., периодически обновляется",
      "title": "Эмбарго на вооружения и товары двойного назначения в отношении РФ",
@@ -3918,7 +3960,7 @@
       "url": "https://www.gov.uk/guidance/current-arms-embargoes-and-other-restrictions",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "archiveId": "a008f734a0b",
      "history": 1,
      "originalTags": [
@@ -4028,7 +4070,7 @@
       "url": "https://www.seco.admin.ch/en/newnsb/XuqpJCrrV3oZ6ho1bqUuo",
       "level": "A"
      },
-     "verified": "18.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a420a2bc7b2",
      "history": 1,
      "originalTags": [
@@ -4331,7 +4373,7 @@
       "level": "A"
      },
      "digest": false,
-     "verified": "17.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Китай",
       "Контрмеры",
@@ -4347,6 +4389,50 @@
    "title": "Ответные меры против недружественных государств",
    "subtitle": "Указы Президента РФ и постановления/распоряжения Правительства РФ — специальные экономические меры и контрмеры",
    "items": [
+    {
+     "title": "ПП № 1652: изменения временного разрешительного режима ПП № 353",
+     "status": "active",
+     "date": "ПП от 30.11.2026 № 1652; опубликовано 01.12.2026; сроки отдельных положений различаются",
+     "desc": "Обновлены специальные правила лицензирования и разрешительной деятельности; ряд положений продлён на 2027 год. Единого автоматического продления всех лицензий постановление не устанавливает.",
+     "detail": "Изменён п. 4 и отраслевые приложения ПП № 353. Общий порядок действует со дня официального опубликования; п. 4 изменений — по истечении месяца, отдельные положения п. 15 — с 01.03.2027 (п. 4 постановления). Текст содержит отдельные правила по недропользованию, включая геологическое изучение и производственное использование добытого сырья; предмет, территория и условия проверяются по соответствующему приложению, общего разрешения на вывоз из РФ нет. Сверены все 15 страниц официального опубликования 0001202612010032. Это разрешительная мера, не изменение перечней 311/312/313 либо 1285/1286/1288/1299. Лицензия или исполнение обязанности не признаются продлёнными/завершёнными одним ходом времени.",
+     "tags": [
+      "Российские меры",
+      "Лицензии"
+     ],
+     "source": {
+      "url": "http://publication.pravo.gov.ru/document/0001202612010032",
+      "label": "Официальное опубликование — ПП № 1652 от 30.11.2026",
+      "level": "A"
+     },
+     "verified": "02.12.2026",
+     "originalTags": [
+      "Российские меры",
+      "Лицензии"
+     ]
+    },
+    {
+     "title": "ПП № 1648: порядок заключений и разрешений по обратному выкупу иностранных инвестиций",
+     "status": "active",
+     "date": "ПП от 30.11.2026 № 1648; опубликовано и вступило в силу 01.12.2026",
+     "desc": "Установлены правила выдачи Правкомиссией заключения для обращения в суд о прекращении права иностранного инвестора на обратный выкуп и разрешения отраслевому ФОИВ по п. 4 ст. 20¹ Закона об иностранных инвестициях.",
+     "detail": "Пункты 1–3 постановления и Правила: приобретатель подаёт заявление в профильный ФОИВ; требуются сведения об инвесторе, приобретателе и объекте, договоре отчуждения/опционе после 22.02.2022, его исполнении и предусмотренных законом действиях и обстоятельствах. Порядок предусматривает мотивированную позицию ФОИВ и решение Правкомиссии. Это процессуальный механизм применения ст. 20¹, а не автоматическое прекращение опциона по дате или общий запрет любой сделки с иностранным участием. Полный текст 11 страниц официального опубликования 0001202612010024 просмотрен. Для конкретного дела проверить все критерии закона, договор и соответствующий путь заключения/разрешения.",
+     "tags": [
+      "Российские меры",
+      "Инвестиции",
+      "Владение и контроль"
+     ],
+     "source": {
+      "url": "http://publication.pravo.gov.ru/document/0001202612010024",
+      "label": "Официальное опубликование — ПП № 1648 от 30.11.2026",
+      "level": "A"
+     },
+     "verified": "02.12.2026",
+     "originalTags": [
+      "Российские меры",
+      "Инвестиции",
+      "Владение и контроль"
+     ]
+    },
     {
      "status": "active",
      "date": "Распоряжение Правительства от 28.11.2026 № 3586-р; опубликовано 30.11.2026",
@@ -4439,7 +4525,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611200023",
       "level": "A"
      },
-     "verified": "25.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ответные меры",
       "продэмбарго",
@@ -4485,7 +4571,7 @@
       "url": "http://www.kremlin.ru/acts/bank/47594",
       "level": "A"
      },
-     "verified": "10.11.2026",
+     "verified": "02.12.2026",
      "archiveId": "a1adab45526",
      "history": 1,
      "originalTags": [
@@ -4577,7 +4663,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_476920/",
       "level": "A/C"
      },
-     "verified": "13.11.2026",
+     "verified": "02.12.2026",
      "verifiedApprox": true,
      "originalTags": [
       "конфискация",
@@ -5205,7 +5291,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611050002",
       "level": "A"
      },
-     "verified": "16.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "Указ 302",
@@ -5282,7 +5368,7 @@
       "level": "C"
      },
      "expires": "2026-12-31",
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "контрмеры",
@@ -5386,7 +5472,7 @@
       "level": "A"
      },
      "expires": "2027-03-31",
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "экспорт",
@@ -5410,7 +5496,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611270041",
       "level": "A"
      },
-     "verified": "30.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "экспорт",
@@ -5435,7 +5521,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611270036",
       "level": "A"
      },
-     "verified": "30.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "экспортный контроль",
@@ -5460,7 +5546,7 @@
       "level": "A"
      },
      "expires": "2027-03-31",
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Россия",
       "авиакеросин",
@@ -5485,7 +5571,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611200024",
       "level": "A"
      },
-     "verified": "25.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "кукуруза",
       "соя",
@@ -5510,7 +5596,7 @@
       "url": "http://publication.pravo.gov.ru/document/0001202611200022",
       "level": "A"
      },
-     "verified": "25.11.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "титан",
       "ВСМПО-АВИСМА",
@@ -5533,7 +5619,7 @@
       "url": "https://www.alta.ru/tamdoc/22ps0311/",
       "level": "B"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "archiveId": "a89d03fd1d1",
      "history": 1,
      "originalTags": [
@@ -5557,7 +5643,7 @@
       "url": "http://publication.pravo.gov.ru",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "archiveId": "abc0d39f10c",
      "history": 1,
      "originalTags": [
@@ -6319,7 +6405,7 @@
       "url": "https://www.gov.uk/government/publications/businesses-agreeing-to-a-compound-settlement-for-strategic-export-and-sanction-offences/agreed-compound-settlements-for-strategic-export-and-sanction-offences",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "UK",
       "HMRC",
@@ -6417,7 +6503,7 @@
       "url": "https://www.gov.uk/government/publications/businesses-agreeing-to-a-compound-settlement-for-strategic-export-and-sanction-offences/agreed-compound-settlements-for-strategic-export-and-sanction-offences",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "HMRC",
       "Россия",
@@ -6443,7 +6529,7 @@
       "url": "https://www.gov.uk/government/publications/businesses-agreeing-to-a-compound-settlement-for-strategic-export-and-sanction-offences/agreed-compound-settlements-for-strategic-export-and-sanction-offences",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "HMRC",
       "Россия",
@@ -6586,7 +6672,7 @@
       "url": "https://fintrac-canafe.canada.ca/pen/4-eng",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "Канада",
       "FINTRAC",
@@ -6618,7 +6704,7 @@
       "url": "https://www.nalog.gov.ru/rn77/news/activities_fts/16660904/",
       "level": "A"
      },
-     "verified": "01.12.2026",
+     "verified": "02.12.2026",
      "originalTags": [
       "ФНС",
       "CRS 3.0",
@@ -6630,6 +6716,13 @@
   }
  ],
  "rumors": [
+  {
+   "date": "01.12.2026 — официальное сообщение Совета ЕС",
+   "title": "ЕС: сообщено продление глобального режима по правам человека; реквизиты нового OJ-акта н/с",
+   "desc": "Совет ЕС сообщил о продлении рамочного режима до 08.12.2031 и сохранении существующих включений до 08.12.2027. Сообщение не означает новые включения; российская связь существующих записей сохраняет значение.",
+   "level": "A",
+   "plausibility": "Официальный пресс-релиз Совета ЕС от 01.12.2026. Полный новый нормативный акт, реквизиты и дата вступления в OJ при этом обращении не получены; не подменять им действующий консолидированный текст. Статус: заявлено официально, нормативная верификация не завершена. Источник: https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
+  },
   {
    "date": "обсуждалось до дек. 2025; отдельные голоса продолжают звучать на 20–22.07.2026",
    "title": "Полная конфискация замороженных активов ЦБ РФ (вместо схемы займа) — ЕС уже отклонил этот вариант",
@@ -6754,9 +6847,9 @@
   "lastPackage": {
    "us": "19.11.2026 — GL 131L (Lukoil International GmbH): переговоры о продаже — до 19.12.2026, текущая деятельность и сворачивание — до 20.02.2027 (A); назначений по России нет. 16–17.11.2026 — новых действий OFAC по России нет (Recent Actions: последняя запись 13.11.2026; Federal Register 13–16.11.2026, A). 13–16.11.2026 — новых действий OFAC по России нет (Recent Actions: 13.11.2026 — наркокартели Гватемалы; Federal Register 16.11.2026 — уведомление OFAC по Ирану, A). 12–13.11.2026 — новых действий OFAC по России нет (Recent Actions — последняя запись 09.11.2026, A); 13.11.2026 в Federal Register опубликованы GL 55F («Сахалин-2») и GL 115D (атомная энергетика), выданные 11.06.2026, срок — 18.12.2026 (A). 11–12.11.2026 — новых действий OFAC по России нет (Recent Actions — последняя запись 09.11.2026; SDN от 09.11.2026 — A); Federal Register 12.11.2026 — уведомления OFAC по Ирану и исправление (A); 10.11.2026 — приказ FinCEN по MEXC Global опубликован в Federal Register (2026-22962; в силе с 10.12.2026 — A); новых действий OFAC по России за 10.11.2026 нет (A); 06.11.2026 — FinCEN: приказ против криптобиржи MEXC Global по разд. 9714 (запрет переводов с 10.12.2026; основание — Garantex, Grinex, A7, A7A5 — A); 09.11.2026 — OFAC: только изменение записи по иранской программе (A); назначений по России нет; 09.11.2026 — вступило в силу правило BIS о продлении до 10.01.2027 приостановки «правила об аффилированных лицах» (A); Указ № 14436 (16.10.2026): отказ от мер закона H.R. 5334; GL 131K (до 21.11.2026), GL 128D и 130B (до 24.04.2027), GL 135 (до 07.04.2027; поставки дизтоплива в США не осуществлены — B/C)",
    "eu": "Регламент 2026/2632 от 25.11.2026, OJ 26.11, действует с 27.11: +15 организаций и −1 запись в Annex IV (экспортный контроль). 22-й пакет остаётся отдельным предложением; принятие всего пакета не подтверждено (A). FAQ Еврокомиссии от 27.11 уточняет транспорт/страхование нефтепродуктов и содержание замороженных активов; это guidance, не новый пакет.",
-   "uk": "20.11.2026 — variation Avet Mirakyan и revocation LNG SOARS; GL INT/2026/11080040 истекла 21.11.2026 в 23:59. На 27.11 отдельное продление не найдено (A).",
-   "ca": "09.11.2026 — 38 организаций и 24 физических лица (дата включения 05.11.2026): ВПК и ракетная отрасль, кибердеятельность, криптобиржи EXMO, Rapira, Aifory, банки Ozon, «Яндекс», Wildberries, НРД (МИД Канады и XML-файл списка — A); Streit Group (06/10.08.2026); делистинг А. Чубайса (13.08.2026)",
-   "jp": "Новых мер нет (поиск — C; сайты МИД Японии — 403). Пакет 02.10.2026 — 33 организации и 9 физлиц, 4 компании Турции и ОАЭ, 35 судов; с 16.10.2026 — расширение запрета экспорта промышленных товаров (METI — A). Ответ России: указы № 817 (05.11.2026) и № 832 (06.11.2026) — все основные российские активы JTI переданы во временное управление (A)"
+   "uk": "01.12.2026: административная correction BEBEK-E, исходная specification 02.10.2026; SI 2026/1150 вступил в силу 01.12, переходный период GEA001 по 01.04.2027. Нового designation эти факты не создают.",
+   "ca": "SOR/2026-262: +41 организация и 1 физлицо с 30.11.2026; сообщение GAC 01.12.2026. Ранее отражены и доставлены в дайджесте. Свежий полный список повторно сопоставлен 02.12.",
+   "jp": "Полный официальный список MOF от 20.11.2026 повторно получен 02.12; новых первично подтверждённых включений после прошлого среза в проверенном охвате не установлено. Иные недоступные источники — н/с."
   },
   "shadowFleet": {
    "us": "входит в общий SDN-периметр, отдельного реестра не ведёт",
@@ -7189,108 +7282,52 @@
     "sec": "uk",
     "title": "OFSI: срок Annual Frozen Asset Review 2026 прошёл 30.11 — проверить фактическую подачу",
     "text": "Срок Annual Frozen Asset Review OFSI 2026 прошёл; факт подачи держателем не установлен, требуется подтверждение"
+   },
+   {
+    "date": "2027-04-01",
+    "jur": "Великобритания",
+    "group": "EXPORT_CONTROL",
+    "sec": "ec-uk",
+    "title": "SI 2026/1150: окончание переходного периода GEA001",
+    "text": "Regulation 19: переходный период для ранее зарегистрированных пользователей GEA001 заканчивается 01.04.2027; проверить переход на применимую OGEL, её условия и ограничения назначения."
    }
   ],
-  "checked": "01.12.2026"
+  "checked": "02.12.2026"
  },
  "changelog": {
-  "from": "30.11.2026",
-  "to": "01.12.2026",
+  "from": "01.12.2026",
+  "to": "02.12.2026",
   "items": [
-   {
-    "group": "SECTIONS",
-    "sec": "ca",
-    "secLabel": "Канада",
-    "title": "Канада — SOR/2026-262: 41 организация и одно физлицо включены в Schedule 1 с 30.11.2026",
-    "status": "active",
-    "kind": "new"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-export",
-    "secLabel": "Экспортные ограничения РФ",
-    "title": "ПП № 1613: запрет вывоза лома драгоценных металлов с 01.12.2026 по 31.05.2027",
-    "status": "active",
-    "kind": "new"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-response",
-    "secLabel": "Ответные меры против недружественных государств",
-    "title": "Банк России: ограничения цифровых валют и цифровых прав для недружественных нерезидентов с 01.12.2026",
-    "status": "active",
-    "kind": "new"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-response",
-    "secLabel": "Ответные меры против недружественных государств",
-    "title": "Распоряжение № 3586-р: получатели сведений Росфинмониторинга о подозрительных криптоадресах",
-    "status": "active",
-    "kind": "new"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-export",
-    "secLabel": "Экспортные ограничения РФ",
-    "title": "ПП № 1585: нулевая вывозная пошлина на отдельные бобовые по 31.03.2027",
-    "status": "active",
-    "kind": "upd"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-export",
-    "secLabel": "Экспортные ограничения РФ",
-    "title": "ПП № 1586: новый запрет вывоза авиакеросина с 01.12.2026 по 31.03.2027",
-    "status": "active",
-    "kind": "upd"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-export",
-    "secLabel": "Экспортные ограничения РФ",
-    "title": "Вывозные пошлины на ноябрь 2026 г.: нефть и нефтепродукты — 0; СУГ — $61,5/т, этан, бутан и изобутан — $55,3/т",
-    "status": "expired",
-    "kind": "upd"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-export",
-    "secLabel": "Экспортные ограничения РФ",
-    "title": "ПП № 1457 от 05.11.2026: количественное ограничение на вывоз минеральных удобрений за пределы ЕАЭС с 01.12.2026 по 31.05.2027 — 18 897 098 т",
-    "status": "active",
-    "kind": "upd"
-   },
-   {
-    "group": "RUSSIAN_MEASURES",
-    "sec": "ru-response",
-    "secLabel": "Ответные меры против недружественных государств",
-    "title": "Закон № 363-ФЗ: ставка 35% на дивиденды на счета типа «С» — с 01.01.2027",
-    "status": "drafting",
-    "kind": "upd"
-   },
    {
     "group": "SECTIONS",
     "sec": "uk",
     "secLabel": "Великобритания",
-    "title": "OFSI: срок Annual Frozen Asset Review 2026 прошёл 30.11 — проверить фактическую подачу",
+    "title": "UK: административное исправление по BEBEK-E (IMO 7808401), без нового включения",
     "status": "active",
     "kind": "new"
    },
    {
     "group": "EXPORT_CONTROL",
-    "sec": "ec-us",
-    "secLabel": "США",
-    "title": "BIS продлил приостановку «правила об аффилированных лицах» (50% для Entity List, MEU List и отдельных SDN) до 10.01.2027 — прежний срок истекал 09.11.2026",
+    "sec": "ec-uk",
+    "secLabel": "Великобритания",
+    "title": "SI 2026/1150: обновлён стратегический экспортный контроль UK с 01.12.2026",
     "status": "active",
-    "kind": "fix"
+    "kind": "new"
    },
    {
-    "group": "SECTIONS",
-    "sec": "g7",
-    "secLabel": "Координация G7 / REPO — замороженные активы ЦБ РФ",
-    "title": "ЕС: предложен дополнительный заём Украине до €45 млрд на 2027 год — отдельный инструмент",
-    "status": "pending",
+    "group": "RUSSIAN_MEASURES",
+    "sec": "ru-response",
+    "secLabel": "Ответные меры против недружественных государств",
+    "title": "ПП № 1648: порядок заключений и разрешений по обратному выкупу иностранных инвестиций",
+    "status": "active",
+    "kind": "new"
+   },
+   {
+    "group": "RUSSIAN_MEASURES",
+    "sec": "ru-response",
+    "secLabel": "Ответные меры против недружественных государств",
+    "title": "ПП № 1652: изменения временного разрешительного режима ПП № 353",
+    "status": "active",
     "kind": "new"
    }
   ]
@@ -7299,54 +7336,134 @@
   "title": "Санкции против России: сводка для руководства",
   "points": [
    {
-    "h": "Россия — экспорт с 1 декабря",
-    "t": "Начались периоды запрета авиакеросина, нулевой ставки на отдельные бобовые и квот удобрений; ПП № 1613 вводит запрет лома драгметаллов по 31.05.2027."
+    "h": "UK — два разных события",
+    "t": "Correction BEBEK-E сохраняет прежнюю specification; SI 2026/1150 меняет экспортные списки и GEA001. Нового designation нет."
    },
    {
-    "h": "Россия — цифровые активы",
-    "t": "ЦБ сообщил о шестимесячных ограничениях для недружественных нерезидентов с 01.12; распоряжение № 3586-р утвердило получателей сведений Росфинмониторинга."
+    "h": "Россия — инвестиции и разрешения",
+    "t": "ПП № 1648 установило порядок Правкомиссии по обратному выкупу; ПП № 1652 изменило специальные правила разрешительной деятельности. Сроки и индивидуальные условия различаются."
    },
    {
-    "h": "Санкционные юрисдикции",
-    "t": "Повторно проверены США, ЕС, UK, Канада, Швейцария, Австралия, Япония и НЗ. Новых целевых включений в проверенных первоисточниках после прошлого среза не подтверждено. 22-й пакет ЕС сохраняет статус проекта."
-   },
-   {
-    "h": "FATCA / CRS / ORS и дела",
-    "t": "Проверены профильные источники отчётности и Bringing to justice. Перенос FIN-2026-R002 по BSA/BOI не переносит ORS, FATCA или CRS; неподтверждённые процессуальные изменения не добавлены."
+    "h": "Официальные перечни",
+    "t": "Шесть финансовых наборов загружены заново: 46 224 записи; добавлений/удалений нет. Австралия, Япония, НЗ и CSL США получены отдельно для локальной сверки. Полный Annex IV н/с; изменение 2026/2632 проверено."
    },
    {
     "h": "Пробелы верификации",
-    "t": "Официальный расчёт декабрьских пошлин и полные текущие редакции российских экспортных перечней по A не получены. Ноябрьские ставки истекли; до операции требуется первичная проверка."
+    "t": "Первичный расчёт декабрьских пошлин и полные текущие редакции экспортных перечней РФ не получены. Свежие доли владения/контроль закрытого периметра не подтверждены. Отрицательного вывода по н/с нет."
    },
    {
-    "h": "Закрытые контуры и автоматизация",
-    "t": "Рабочее место, мероприятия, watchlist и закрытые данные проверяются в зашифрованном контуре. После успешной публикации сразу отбираются целевые события для дайджеста; решения остаются за оператором."
+    "h": "Закрытая ежедневная сверка",
+    "t": "Рассмотрены 71 карточка и 38 объектов watchlist; часть источников и индивидуальных оснований остаётся н/с. Новых первично подтверждённых включений не установлено в проверенном охвате; решения оператора сохранены."
    },
    {
-    "h": "Счета типа «С» — закон принят",
-    "t": "№ 363-ФЗ опубликован 30.11: ставка 35% для соответствующих дивидендов с 01.01.2027; прежний статус проекта исправлен."
-   },
-   {
-    "h": "OFSI — проверить подачу",
-    "t": "Срок ежегодной frozen asset review 2026 прошёл 30.11. Требуется подтверждение фактической подачи; новые блокировки сообщаются отдельно незамедлительно."
-   },
-   {
-    "h": "Закрытая предметная сверка",
-    "t": "По каждому субъекту сопоставлены имена/алиасы и доступные ID с девятью полными наборами. Свежие цепочки владения/контроля и часть тождества не подтверждены; операционного разрешения нет."
+    "h": "ЕС — права человека",
+    "t": "Совет сообщил о продлении глобального режима; реквизиты нового нормативного акта в OJ и его вступление ещё требуют подтверждения. Продление не равно новому включению."
    }
   ],
   "actions": [
-   "Подтвердить первичный расчёт декабрьской пошлины до декларации.",
-   "Применять с 01.12 действующие запреты, квоты и исключения по конкретному товару.",
-   "Повторить ownership/control и лицензионную проверку перед операцией; контролировать декабрьские сроки.",
-   "Проверить подтверждение подачи Annual Frozen Asset Review OFSI за 2026 год.",
-   "Подготовить применение № 363-ФЗ с 01.01.2027 к соответствующим дивидендам на счета типа «С».",
-   "Закрыть индивидуальные пробелы тождества, свежих долей и контроля; отсутствие имени в списке не разрешает операцию."
+   "До операции подтвердить первичный расчёт декабрьских пошлин и актуальную редакцию применимого российского перечня.",
+   "Проверить техническую классификацию по обновлённым UK-спискам и переход с GEA001 до 01.04.2027.",
+   "Для обратного выкупа иностранного актива проверить ст. 20¹ и процедуру ПП № 1648.",
+   "Подтвердить просроченную подачу Annual Frozen Asset Review OFSI; неподтверждённое исполнение не закрывать.",
+   "Перед операцией закрыть индивидуальные пробелы тождества и свежего ownership/control."
   ]
  },
  "sourceRegistry": {
-  "checked": "01.12.2026",
+  "checked": "02.12.2026",
   "groups": [
+   {
+    "section": "Срез 02.12.2026",
+    "items": [
+     {
+      "name": "FCDO — Sanctions Notice, Russia, 1 December 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0e9b787d0626d474c3111d/Sanctions_Notice__Russia__1_December_2026.pdf",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Проверены официальный текст, правовой предмет и дата; новое санкционное включение не следует."
+     },
+     {
+      "name": "legislation.gov.uk — SI 2026/1150, regs 1, 18–19; ECJU NTE 2026/24",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1150/made/data.html",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Проверены официальный текст, правовой предмет и дата; новое санкционное включение не следует."
+     },
+     {
+      "name": "Официальное опубликование — ПП № 1648 от 30.11.2026",
+      "url": "http://publication.pravo.gov.ru/document/0001202612010024",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Проверены официальный текст, правовой предмет и дата; новое санкционное включение не следует."
+     },
+     {
+      "name": "Официальное опубликование — ПП № 1652 от 30.11.2026",
+      "url": "http://publication.pravo.gov.ru/document/0001202612010032",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Проверены официальный текст, правовой предмет и дата; новое санкционное включение не следует."
+     },
+     {
+      "name": "Свежая загрузка шести финансовых наборов",
+      "url": "https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/screen-index.json",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "partial",
+      "note": "Полные первичные наборы получены локально заново 02.12; публичный индекс может сохранять более раннюю дату состава."
+     },
+     {
+      "name": "Annex IV — изменение 2026/2632",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602632",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "partial",
+      "note": "15 добавлений и 1 исключение ранее отражены; полный текущий Annex IV н/с."
+     },
+     {
+      "name": "Полный набор AU",
+      "url": "https://www.dfat.gov.au/sites/default/files/Australian_Sanctions_Consolidated_List.xlsx",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Полный официальный файл получен; локальное сопоставление имён/aliases/ID без внешней передачи закрытого периметра."
+     },
+     {
+      "name": "Полный набор JP",
+      "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/shisantouketsu20261120.csv",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Полный официальный файл получен; локальное сопоставление имён/aliases/ID без внешней передачи закрытого периметра."
+     },
+     {
+      "name": "Полный набор NZ",
+      "url": "https://www.mfat.govt.nz/assets/Countries-and-Regions/Europe/Ukraine/Russia-Sanctions-Register.xlsx",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Полный официальный файл получен; локальное сопоставление имён/aliases/ID без внешней передачи закрытого периметра."
+     },
+     {
+      "name": "Полный набор BIS",
+      "url": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.csv",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "ok",
+      "note": "Полный официальный файл получен; локальное сопоставление имён/aliases/ID без внешней передачи закрытого периметра."
+     },
+     {
+      "name": "Полный набор EU833",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127",
+      "level": "A",
+      "checked": "02.12.2026",
+      "result": "fail",
+      "note": "н/с — полный актуальный текст не получен; отрицательный вывод не делался."
+     }
+    ]
+   },
    {
     "section": "Срез 01.12.2026",
     "items": [
@@ -7356,7 +7473,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Первичный текст и официальная лента подтверждают 41 организацию и 1 физлицо с 30.11.2026; проверено при настройке событийной очереди."
+      "note": "Первичный текст и официальная лента подтверждают 41 организацию и 1 физлицо с 30.11.2026; проверено при настройке событийной очереди.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "EUR-Lex — Regulation 2026/2632",
@@ -7364,7 +7482,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Совет ЕС — санкционная лента",
@@ -7372,7 +7491,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником."
+      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFAC — Recent Actions",
@@ -7380,7 +7500,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFAC — GL 131L и FAQ",
@@ -7388,7 +7509,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "FCDO — Russia notices",
@@ -7396,7 +7518,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFSI — General Licences",
@@ -7404,7 +7527,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Канада — Global Affairs",
@@ -7412,7 +7536,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Швейцария — SECO",
@@ -7420,7 +7545,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Австралия — DFAT Russia framework",
@@ -7428,7 +7554,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником."
+      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Япония — MOFA",
@@ -7436,7 +7563,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Новая Зеландия — MFAT Latest updates",
@@ -7444,7 +7572,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "G7 — заявление министров 09–10.11",
@@ -7452,7 +7581,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "BIS — удалённый доступ",
@@ -7460,7 +7590,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "КНР — MOFCOM 2026/58",
@@ -7468,7 +7599,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "DOJ — Huawei, вердикт 24.11",
@@ -7476,7 +7608,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "DOJ — Суворов",
@@ -7484,7 +7617,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником."
+      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "HMRC — compound settlements",
@@ -7492,7 +7626,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFSI — enforcement decisions",
@@ -7500,7 +7635,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "BIS — enforcement",
@@ -7508,7 +7644,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Корея — KCS",
@@ -7516,7 +7653,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "FINTRAC — AML/CFT",
@@ -7524,7 +7662,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "IRS — FATCA Current Alerts",
@@ -7532,7 +7671,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "ФНС — формат 5.07",
@@ -7540,7 +7680,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFAC — ORS",
@@ -7548,7 +7689,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Правительство РФ — недельная публикация",
@@ -7556,7 +7698,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Правительство РФ — документы",
@@ -7564,7 +7707,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Минэкономразвития — ставки пошлин",
@@ -7572,7 +7716,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "fail",
-      "note": "⛔ НЕ ПРОВЕРЕНО: первичный расчёт на декабрь не получен; ноябрьские ставки истекли и на декабрь не переносятся."
+      "note": "⛔ НЕ ПРОВЕРЕНО: первичный расчёт на декабрь не получен; ноябрьские ставки истекли и на декабрь не переносятся.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Редакции ПП 311/312/313 — навигация",
@@ -7580,7 +7725,8 @@
       "level": "B",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Текст B доступен для навигации; полная цепочка редакций по A повторно не восстановлена."
+      "note": "Текст B доступен для навигации; полная цепочка редакций по A повторно не восстановлена.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Pravo president",
@@ -7588,7 +7734,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Kremlin acts news",
@@ -7596,7 +7743,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "EEC measures",
@@ -7604,7 +7752,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "METI Russia",
@@ -7612,7 +7761,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником."
+      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "SECO Ukraine current",
@@ -7620,7 +7770,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "DFAT news",
@@ -7628,7 +7779,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником."
+      "note": "Прямой ответ неполный либо недоступен; действующая карточка не пересмотрена без подтверждения первоисточником.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "FINTRAC penalties",
@@ -7636,7 +7788,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "EC 22 proposal",
@@ -7644,7 +7797,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "ЕС — FAQ energy, 27.11",
@@ -7652,7 +7806,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "ЕС — FAQ asset freeze, 27.11",
@@ -7660,7 +7815,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "FinCEN — FIN-2026-R002",
@@ -7668,7 +7824,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — охват ленты 30.11",
@@ -7676,7 +7833,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "47 актов Правительства и 27 из президентского блока за 30.11; просмотрены первые страницы доступных 73 PDF и дополнительные страницы нераскрывающих актов. № 363-ФЗ (287 стр.) и № 357-ФЗ (411 стр.) обработаны OCR; это не чтение всех 7160 страниц бюджетных приложений. № 1592 повторно получено после тайм-аута. Полные цепочки базовых экспортных редакций остаются пробелом."
+      "note": "47 актов Правительства и 27 из президентского блока за 30.11; просмотрены первые страницы доступных 73 PDF и дополнительные страницы нераскрывающих актов. № 363-ФЗ (287 стр.) и № 357-ФЗ (411 стр.) обработаны OCR; это не чтение всех 7160 страниц бюджетных приложений. № 1592 повторно получено после тайм-аута. Полные цепочки базовых экспортных редакций остаются пробелом.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — ПП № 1586",
@@ -7684,7 +7842,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — ПП № 1554",
@@ -7692,7 +7851,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — ПП № 1584",
@@ -7700,7 +7860,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — ПП № 1585",
@@ -7708,7 +7869,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Методика среза",
@@ -7716,7 +7878,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Декабрьские пошлины — навигация B",
@@ -7724,7 +7887,8 @@
       "level": "B",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием."
+      "note": "Повторное обращение выполнено; сопоставлено с прошлым срезом. Изменение страницы без нового акта не признано событием.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Официальное опубликование — ПП № 1613 от 28.11.2026",
@@ -7732,7 +7896,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке."
+      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Банк России — сообщение от 30.11.2026",
@@ -7740,7 +7905,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке."
+      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Официальное опубликование — распоряжение № 3586-р",
@@ -7748,7 +7914,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке."
+      "note": "Официальный текст проверен: фактическая дата, предмет, срок и изъятия отражены в карточке.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Россия — № 363-ФЗ, полная публикация",
@@ -7756,7 +7923,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Полный PDF 287 страниц локально OCR; визуально сверены нормы ст. 224/284/310 НК и ст. 14 о вступлении. 35% для дивидендов на счета типа «С» с 01.01.2027."
+      "note": "Полный PDF 287 страниц локально OCR; визуально сверены нормы ст. 224/284/310 НК и ст. 14 о вступлении. 35% для дивидендов на счета типа «С» с 01.01.2027.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFSI — годовая отчётность 2026",
@@ -7764,7 +7932,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Полный notice, 6 страниц: срез активов 30.09, срок 30.11. Факт конкретной подачи не установлен; срок не перенесён."
+      "note": "Полный notice, 6 страниц: срез активов 30.09, срок 30.11. Факт конкретной подачи не установлен; срок не перенесён.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "BIS — FR 2026-22793, опубликованный текст",
@@ -7772,7 +7941,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Приостановка Affiliates Rule до 10.01.2027 не отменяет прочие EAR/OFAC ограничения; исправлено широкое описание только прямо включённых лиц."
+      "note": "Приостановка Affiliates Rule до 10.01.2027 не отменяет прочие EAR/OFAC ограничения; исправлено широкое описание только прямо включённых лиц.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "ЕС — дополнительный заём, проект 18.11",
@@ -7780,7 +7950,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Новый дополнительный инструмент до €45 млрд отделён от распределения в рамках действующего займа €90 млрд и от конфискации основной суммы."
+      "note": "Новый дополнительный инструмент до €45 млрд отделён от распределения в рамках действующего займа €90 млрд и от конфискации основной суммы.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "ЕС — полный FAQ asset freeze",
@@ -7788,7 +7959,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Полный PDF 26 страниц, as of 27.11.2026: aggregate ownership и control проверены отдельно от исключений по содержанию активов."
+      "note": "Полный PDF 26 страниц, as of 27.11.2026: aggregate ownership и control проверены отдельно от исключений по содержанию активов.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Австралия — полный Consolidated List",
@@ -7796,7 +7968,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Загружен полный файл с именами/алиасами, датами рождения, основаниями и ограничениями; индивидуальные результаты только в защищённом контуре."
+      "note": "Загружен полный файл с именами/алиасами, датами рождения, основаниями и ограничениями; индивидуальные результаты только в защищённом контуре.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Япония — полный перечень 20.11",
@@ -7804,7 +7977,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Полный CSV загружен и разобран с именами/алиасами и идентификаторами; дата списка не подменена датой обращения."
+      "note": "Полный CSV загружен и разобран с именами/алиасами и идентификаторами; дата списка не подменена датой обращения.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "НЗ — полный Russia Sanctions Register",
@@ -7812,7 +7986,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Полная книга получена; имена/алиасы, ID, DOB и поле Sanction Status проверяются отдельно; листы торговых мер не заменяют персональные ограничения."
+      "note": "Полная книга получена; имена/алиасы, ID, DOB и поле Sanction Status проверяются отдельно; листы торговых мер не заменяют персональные ограничения.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFAC — aggregate ownership, FAQ 399",
@@ -7820,7 +7995,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "50% и более в совокупности; отдельно проверены косвенные цепочки и пределы именного скрининга."
+      "note": "50% и более в совокупности; отдельно проверены косвенные цепочки и пределы именного скрининга.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "OFSI — ownership/control FAQ",
@@ -7828,7 +8004,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Разные designated holdings не складываются автоматически без соответствующего основания; владение и контроль проверяются раздельно."
+      "note": "Разные designated holdings не складываются автоматически без соответствующего основания; владение и контроль проверяются раздельно.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Канада — SEMA 2.1",
@@ -7836,7 +8013,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "ok",
-      "note": "Три самостоятельных критерия deemed ownership: доля/голоса, влияние на совет, направление деятельности."
+      "note": "Три самостоятельных критерия deemed ownership: доля/голоса, влияние на совет, направление деятельности.",
+      "carriedFrom": "01.12.2026"
      },
      {
       "name": "Навка — официальное извещение о подаче иска",
@@ -7844,7 +8022,8 @@
       "level": "A",
       "checked": "01.12.2026",
       "result": "partial",
-      "note": "Официальная выдача подтверждает T-324/26 и подачу 26.05; полный текст/актуальное досье не получены. Итог и прочие иски не подтверждены."
+      "note": "Официальная выдача подтверждает T-324/26 и подачу 26.05; полный текст/актуальное досье не получены. Итог и прочие иски не подтверждены.",
+      "carriedFrom": "01.12.2026"
      }
     ]
    },
@@ -10612,9 +10791,14 @@
   ]
  },
  "officerConclusion": {
-  "text": "Заключение на 01.12.2026. Время среза: 01.12.2026, 01:37 (CET, Амстердам).\n\nПРОБЕЛЫ. Декабрьский первичный расчёт нефтяных/СУГ-пошлин, полные текущие редакции 311/312/313 и 1285/1286/1288/1299 не подтверждены. Ноябрьские ставки не применяются в декабре. Квоту удобрений и лицензию подтверждает экспортёр.\n\nФАКТЫ. Действуют новые периоды авиакеросина, бобовых, удобрений и запрет лома драгметаллов по ПП 1613. Отражены цифровые меры ЦБ и № 3586-р. Закон № 363-ФЗ опубликован 30.11; ставка 35% на дивиденды на счета типа «С» применяется с 01.01.2027. Пропущенный срок Annual Frozen Asset Review OFSI 30.11 восстановлен: факт подачи требует подтверждения. Дополнительный заём ЕС до €45 млрд остаётся отдельным предложением; 22-й пакет не подтверждён как принятый.\n\nОЦЕНКА. Повторная событийная загрузка шести списков выявила 42 новых канадских записи; первичный акт SOR/2026-262 подтверждён. Дополнительно получены AU/JP/NZ; закрытая индивидуальная сверка не завершает проверку тождества и свежих цепочек владения/контроля. Разрешающего вывода нет. Прежние процессуальные стадии дел сохранены.\n\nДЕЙСТВИЯ. Подтвердить первичные экспортные основания, отчёт OFSI, тождество и контроль до операции. Приостановка BIS Affiliates Rule не отменяет OFAC и end-use/end-user ограничения. Контролировать MEXC 10.12, NIS/JANAF 11.12, GL 55F/115D 18.12 и GL 131L 19.12. Решения об отказе, раскрытии и сотрудничестве принимает оператор.\n\nДОПОЛНЕНИЕ 01.12.2026. При независимой загрузке списков выявлены и первично подтверждены SOR/2026-262: 41 организация и одно физлицо по Schedule 1, действует с 30.11.2026. Канадский индекс обновлён; требуется повторный скрининг контрагентов. Закрытая шкала риска и решения оператора не изменены.",
-  "footnote": "Дата проверки отделена от даты события. Индивидуальные результаты и пробелы защищённой проверки находятся только в закрытом контуре; прежнее заключение архивировано.",
+  "text": "Заключение на 02.12.2026. Время среза: 02.12.2026, 01:16 (CET, Амстердам).\n\nПРОБЕЛЫ. Официальный расчёт декабрьских нефтяных/СУГ-пошлин, полные текущие редакции 311/312/313 и 1285/1286/1288/1299 по A не получены. Полный Annex IV ЕС и новый OJ-акт о продлении глобального режима по правам человека н/с; изменение 2026/2632 проверено. Недоступные источники не считаются проверенными. Свежие доли владения/контроль закрытого периметра не подтверждены.\n\nФАКТЫ. UK 01.12 исправил прежнюю запись BEBEK-E; specification от 02.10.2026 сохраняется. SI 2026/1150 действует с 01.12 и обновляет стратегический экспортный контроль; переходный период GEA001 заканчивается 01.04.2027. В России вступили в силу ПП № 1648 о порядке заключений/разрешений Правкомиссии по обратному выкупу иностранных инвестиций и основные положения ПП № 1652 об изменениях специального разрешительного режима. Отдельные положения имеют иные даты действия.\n\nОЦЕНКА. Шесть финансовых списков сопоставлены заново: 46 224 записи, добавлений и удалений нет. Закрытый периметр проверен также по полным AU/JP/NZ/US CSL; исторические совпадения не объявлены новыми санкциями. Новых первично подтверждённых целевых включений после предыдущего среза в проверенном охвате не установлено. Это не отрицательный вывод по н/с и не разрешение операции. FATCA/CRS/ORS и процессуальные стадии сохранены без неподтверждённых изменений.\n\nДЕЙСТВИЯ. До сделки проверить тождество, ownership/control и применимую лицензию; до декларации — пошлину и российский перечень. Для UK-поставки повторить техническую классификацию; для обратного выкупа — критерии ст. 20¹ и ПП № 1648. Не закрывать неподтверждённую подачу OFSI по прошедшему сроку. Контролировать MEXC 10.12, NIS/JANAF 11.12, GL 55F/115D 18.12 и GL 131L 19.12 с исходным временем регулятора. Решения об отказе, раскрытии и сотрудничестве принимает оператор.",
+  "footnote": "Проверено: не проверено оператором. Первичные пробелы и индивидуальные условия требуют проверки перед операцией; исторические даты и часовые пояса сохранены.",
   "archive": [
+   {
+    "date": "01.12.2026",
+    "text": "Заключение на 01.12.2026. Время среза: 01.12.2026, 01:37 (CET, Амстердам).\n\nПРОБЕЛЫ. Декабрьский первичный расчёт нефтяных/СУГ-пошлин, полные текущие редакции 311/312/313 и 1285/1286/1288/1299 не подтверждены. Ноябрьские ставки не применяются в декабре. Квоту удобрений и лицензию подтверждает экспортёр.\n\nФАКТЫ. Действуют новые периоды авиакеросина, бобовых, удобрений и запрет лома драгметаллов по ПП 1613. Отражены цифровые меры ЦБ и № 3586-р. Закон № 363-ФЗ опубликован 30.11; ставка 35% на дивиденды на счета типа «С» применяется с 01.01.2027. Пропущенный срок Annual Frozen Asset Review OFSI 30.11 восстановлен: факт подачи требует подтверждения. Дополнительный заём ЕС до €45 млрд остаётся отдельным предложением; 22-й пакет не подтверждён как принятый.\n\nОЦЕНКА. Повторная событийная загрузка шести списков выявила 42 новых канадских записи; первичный акт SOR/2026-262 подтверждён. Дополнительно получены AU/JP/NZ; закрытая индивидуальная сверка не завершает проверку тождества и свежих цепочек владения/контроля. Разрешающего вывода нет. Прежние процессуальные стадии дел сохранены.\n\nДЕЙСТВИЯ. Подтвердить первичные экспортные основания, отчёт OFSI, тождество и контроль до операции. Приостановка BIS Affiliates Rule не отменяет OFAC и end-use/end-user ограничения. Контролировать MEXC 10.12, NIS/JANAF 11.12, GL 55F/115D 18.12 и GL 131L 19.12. Решения об отказе, раскрытии и сотрудничестве принимает оператор.\n\nДОПОЛНЕНИЕ 01.12.2026. При независимой загрузке списков выявлены и первично подтверждены SOR/2026-262: 41 организация и одно физлицо по Schedule 1, действует с 30.11.2026. Канадский индекс обновлён; требуется повторный скрининг контрагентов. Закрытая шкала риска и решения оператора не изменены.",
+    "footnote": "Дата проверки отделена от даты события. Индивидуальные результаты и пробелы защищённой проверки находятся только в закрытом контуре; прежнее заключение архивировано."
+   },
    {
     "date": "01.12.2026, 01:23 CET",
     "text": "Заключение на 01.12.2026. Время среза: 01.12.2026, 01:23 (CET, Амстердам).\n\nПРОБЕЛЫ. Официальный расчёт декабрьских нефтяных/СУГ-пошлин и полные текущие редакции 311/312/313, списков 1285/1286/1288/1299 по A повторно не подтверждены. Ноябрьский период ставок завершён; значения B не заменяют первичный расчёт. Индивидуальные квоты удобрений подтверждает экспортёр.\n\nФАКТЫ. С 01.12 действуют ПП № 1586 (авиакеросин), № 1585 (отдельные бобовые) и период квот ПП № 1457 (удобрения). Новое ПП № 1613 запрещает вывоз лома драгметаллов до 31.05.2027 с установленными изъятиями. Банк России сообщил о шестимесячных ограничениях цифровых операций недружественных нерезидентов с 01.12. Распоряжение № 3586-р утвердило получателей криптоадресных сведений Росфинмониторинга. Нового принятого 22-го пакета ЕС в проверенных первоисточниках не установлено.\n\nОЦЕНКА. Новые российские меры не являются иностранными санкционными включениями. В повторно проверенных ключевых санкционных лентах новых целевых включений после прошлого среза не подтверждено; дата изменения страницы сама по себе событием не признаётся. Процессуальные стадии Bringing to justice сохранены без неподтверждённых изменений. Закрытые контуры и watchlist сверены отдельно, индивидуальные решения сохранены.\n\nДЕЙСТВИЯ. До декларации подтвердить декабрьскую пошлину, исключение, квоту и лицензию. Для цифровой операции проверить нерезидентство и условия регулятора. Контролировать MEXC 10.12, NIS/JANAF 11.12, GL 55F/115D 18.12 и GL 131L 19.12. Решения об отказе, раскрытии информации и сотрудничестве принимает оператор.",
