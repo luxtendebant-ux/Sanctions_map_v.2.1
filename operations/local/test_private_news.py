@@ -47,4 +47,11 @@ class NewsTests(unittest.TestCase):
             with patch.object(hourly,'ROOT',root),patch.object(hourly,'signal',side_effect=AssertionError('network repeated')),patch.object(hourly,'check_news',side_effect=AssertionError('news repeated')):
                 self.assertFalse(hourly.check_hourly()['private_changed'])
 
+        import io
+        with patch.object(hourly.urllib.request,'urlopen',return_value=io.BytesIO(b'<html><script>challenge()</script></html>')):
+            source,result=hourly.signal(('TEST','https://example.test/'))
+        self.assertEqual(source,'TEST')
+        self.assertFalse(result['ok'])
+        self.assertNotIn('sha256',result)
+
 if __name__=='__main__':unittest.main()

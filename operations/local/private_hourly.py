@@ -48,6 +48,7 @@ def signal(item):
         text=' '.join(parser.parts)
         text=re.sub(r'Current from the\s+eCFR\s+as of.*?(?:EST|EDT)','',text,flags=re.I)
         text=re.sub(r'\s+',' ',text).strip()
+        if len(text)<80:raise ValueError('Empty or incomplete source page')
         return key,{'ok':True,'sha256':hashlib.sha256(text.encode()).hexdigest()}
     except Exception as error:return key,{'ok':False,'error_type':type(error).__name__}
 
