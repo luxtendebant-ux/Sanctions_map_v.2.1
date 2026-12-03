@@ -5516,6 +5516,31 @@
     "op": "add",
     "f": "2026-12-02"
    }
+  },
+  {
+   "event_id": "a75f15eb0ad45401e6cb20ca",
+   "observed_at": "2026-12-03T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59177",
+    "t": "i",
+    "n": "BUTT, Omer Farooq",
+    "a": [
+     "BUTT, Umar Farooq"
+    ],
+    "b": "1977-03-17",
+    "p": "IRAN-EO13902",
+    "x": [
+     "3493624"
+    ],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-03",
+    "op": "add",
+    "f": "2026-12-03"
+   }
   }
  ]
 }
