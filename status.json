@@ -1,12 +1,12 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-04T01:48:52+00:00",
+ "checked_at": "2026-12-04T02:09:46+00:00",
  "map": {
-  "cut": "02.12.2026",
-  "updated_at": "02.12.2026, 01:16 (CET, Амстердам)",
-  "html_sha256": "07caa6101296bb2ee8e85acdcb57c60f2fdb47c7f8b734664f2553b26eaece52",
-  "last_successful_run": "2026-12-02T04:09:05.0348308+00:00",
+  "cut": "04.12.2026",
+  "updated_at": "04.12.2026, 02:58 (CET, Амстердам)",
+  "html_sha256": "ae574a6e6c3a098ba8131b8f8fbca2ae5bc9891509cd7434f8b6b6f410a03e15",
+  "last_successful_run": "2026-12-04T02:07:36.1584493+00:00",
   "validation": "passed"
  },
  "lists": {
@@ -1081,97 +1081,95 @@
    {
     "event_id": "294fbe2563dcd6d1dfbb83d2",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "dc585fcf37b7c46512359e82",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "61da02c20000bce64c2e0551",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "0adf6ffa2f43c4cfaef7f707",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "5c9f82fba9ce41eac206e9f2",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "f072b78b92d02ed1ef4d714d",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "77d5b6b138f0feed28234091",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "d917c12707c05bc61b4a7b3f",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "a10a9db20ddbdad61bcd66fb",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "8e1412ce203a710a1a456d6c",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "a5f7221ad51e3573e1ab7237",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "998efbbb4af361a2fc3f2b89",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "e1ddddba9aebb56a4028257d",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "077568ba82ed93b92ad311f6",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "37de5b6588aa6c0e1f4b4b99",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "5507541cdcf868e74207143b",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "2440dd34cb5d56adb4a04137",
     "observed_at": "2026-12-02T07:02Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "a75f15eb0ad45401e6cb20ca",
     "observed_at": "2026-12-03T09:10Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    }
   ]
  },
- "issues": [
-  "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
- ],
- "health": "attention"
+ "issues": [],
+ "health": "ok"
 }

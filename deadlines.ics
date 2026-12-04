@@ -7,14 +7,14 @@ X-WR-CALNAME:Комплаенс-карта 2.1 — контрольные
   даты
 X-WR-TIMEZONE:Europe/Amsterdam
 X-WR-CALDESC:Контрольные даты санкционных ме
- р из Комплаенс-карты 2.1 (срез 02.12.2026). Ана
+ р из Комплаенс-карты 2.1 (срез 04.12.2026). Ана
  литический материал\; первоисточник —
   в карточке.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e2005800b13cc1370312@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:≈ Россия: Контроль выполнен 01.12.2026:
@@ -31,7 +31,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   Вывозные пошлины на ноябрь 2026 г.: нефть
   и нефтепродукты — 0\; СУГ — $61\,5/т\, этан\,
   бутан и изобутан — $55\,3/т\nДата ориентир
- овочная.\n\nКомплаенс-карта 2.1\, срез 02.12.20
+ овочная.\n\nКомплаенс-карта 2.1\, срез 04.12.20
  26: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:45ff542bb18809ebe5ec@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Россия: Установленный ПП № 1457 срок
@@ -76,7 +76,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  точка: ПП № 1457 от 05.11.2026: количественное
   ограничение на вывоз минеральных удоб
  рений за пределы ЕАЭС с 01.12.2026 по 31.05.2027
-  — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 02.12
+  — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 04.12
  .2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -102,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf3096bfe44cc9ded17@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Великобритания: Лицензия OFSI на свор
@@ -115,7 +115,7 @@ DESCRIPTION:Подтверждено исполнение / закрыт
   по коллекции OFSI на 30.11 продление не опу
  бликовано\n\nКарточка: ИСТЕКЛА: OFSI GL INT/2026
  /11080040 — сворачивание операций с «Заруб
- ежнефтью»\n\nКомплаенс-карта 2.1\, срез 02.12
+ ежнефтью»\n\nКомплаенс-карта 2.1\, срез 04.12
  .2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c25896d9af4e0e071cbe@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:≈ ЕС: Контроль выполнен 01.12.2026: прин
@@ -159,7 +159,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  кт — около 60 банков\, крипто- и платёжны
  е сети\, энергетические услуги\, танкеры
   и теневой флот\nДата ориентировочная.\n\
- nКомплаенс-карта 2.1\, срез 02.12.2026: https://luxten
+ nКомплаенс-карта 2.1\, срез 04.12.2026: https://luxten
  debant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -185,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c247930e4981cd4289c@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Россия: Завершение прежнего период
@@ -197,7 +197,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ачинается новый запрет по ПП № 1586 до 31.03
  .2027\n\nКарточка: ПП № 1586: новый запрет выв
  оза авиакеросина с 01.12.2026 по 31.03.2027\n\nКом
- плаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-
+ плаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-
  ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -221,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5bf1a59c15d28b3f908e@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Россия: Окончание периода действия
@@ -234,7 +234,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ые пошлины на ноябрь 2026 г.: нефть и нефте
  продукты — 0\; СУГ — $61\,5/т\, этан\, бутан и
   изобутан — $55\,3/т\n\nКомплаенс-карта 2.1\,
-  срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
+  срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
  2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -256,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315f3be32aabc07a06e3@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало действия квот на выв
@@ -269,7 +269,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  Карточка: ПП № 1457 от 05.11.2026: количествен
  ное ограничение на вывоз минеральных у
  добрений за пределы ЕАЭС с 01.12.2026 по 31.05.2
- 027 — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 02
+ 027 — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 04
  .12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -292,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:baa7f2c26d90b2618b97@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:США: Вступает в силу приказ FinCEN о за
@@ -309,7 +309,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   по Закону о противодействии отмыванию
   российских денег (разд. 9714): запрет пере
  водов с участием MEXC Global — с 10.12.2026\n\nКомп
- лаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux
+ лаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux
  .github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -334,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44d243ec48ff86c82d85@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:США: Истекают сообщавшиеся специал
@@ -353,7 +353,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  еятельность NIS и транспортировка JANAF —
   до 11.12.2026\; подготовительные операции MOL
   по покупке доли — до 28.02.2027\n\nКомплаенс-
- карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io/
+ карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io/
  Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -379,7 +379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:da46611ccb46f27e69fd@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:США: Истекают GL 55F («Сахалин-2»: перев
@@ -396,7 +396,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  Сахалин-2») и GL 115D (гражданская атомная э
  нергетика): действуют до 18.12.2026 — воспол
  нение пропуска\n\nКомплаенс-карта 2.1\, ср
- ез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ ез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:США
@@ -419,7 +419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:470560b6e78a32177b0e@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:США: Истекает разрешение GL 131L на пер
@@ -433,7 +433,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ереговоров о продаже — до 19.12.2026\, текущ
  ей деятельности и сворачивания — до 20.02
  .2027 (сроки впервые разделены)\n\nКомплаен
- с-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.
+ с-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.
  io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -456,7 +456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:41ac5c5099d369d86cbe@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Великобритания: Истекает британско
@@ -467,7 +467,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  очка: OFSI продлил до 31.12.2026 изъятие для пр
  оекта «Сахалин-2» в двух генеральных ли
  цензиях (ценовой потолок и «исключённы
- е проекты»)\n\nКомплаенс-карта 2.1\, срез 02.
+ е проекты»)\n\nКомплаенс-карта 2.1\, срез 04.
  12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -489,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:554ac39a08b254604b33@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Россия: Окончание особого режима эк
@@ -507,7 +507,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   особый режим эксплуатации иностранных
   воздушных судов и двигателей\, получен
  ных в лизинг до 2022 г. (изменения в ПП № 412
- ) — проект\n\nКомплаенс-карта 2.1\, срез 02.12
+ ) — проект\n\nКомплаенс-карта 2.1\, срез 04.12
  .2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -533,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00c833b376b8b33d9da0@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Россия: Окончание нулевых вывозных
@@ -550,7 +550,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  Карточка: Экспорт зерна: пошлины на пше
  ницу\, ячмень и кукурузу обнулены до 31.12.
  2026\; тарифная квота — только в период 15.0
- 2–30.06\n\nКомплаенс-карта 2.1\, срез 02.12.2026: ht
+ 2–30.06\n\nКомплаенс-карта 2.1\, срез 04.12.2026: ht
  tps://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -576,7 +576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:848536ddafec1a2f3da2@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Великобритания: Вступают в силу ген
@@ -595,7 +595,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ве генеральные торговые лицензии на мо
  рскую перевозку СПГ «Сахалина-2» в Япон
  ию и Республику Корея — с 01.01.2027 по 31.03.202
- 8\n\nКомплаенс-карта 2.1\, срез 02.12.2026: https://lu
+ 8\n\nКомплаенс-карта 2.1\, срез 04.12.2026: https://lu
  xtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -621,7 +621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3de0d313b9134b45d732@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:≈ США: Начало работы нового состава
@@ -642,7 +642,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  инство в Палате представителей и Сенат
  е — новый состав Конгресса с 03.01.2027\nДат
  а ориентировочная.\n\nКомплаенс-карта 2.1\
- , срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
+ , срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
  .2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -668,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0e49329356ea0f36c915@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:США: Истекает GL 13S (административные
@@ -679,7 +679,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  чка: GL 13S — административные операции п
  о Directive 4 EO 14024: выпущена 08.10.2026\, действуе
  т до 09.01.2027 (заменила GL 13R)\n\nКомплаенс-ка
- рта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io/Sanc
+ рта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io/Sanc
  tions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -699,7 +699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3484f9dd1015ec7099f2@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:США: Окончание продлённой приостан
@@ -715,7 +715,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  правила об аффилированных лицах» (50% дл
  я Entity List\, MEU List и отдельных SDN) до 10.01.2027 —
   прежний срок истекал 09.11.2026\n\nКомплаенс
- -карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io
+ -карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io
  /Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -739,7 +739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee3d16bb761c25191e4@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:КНР: Окончание продлённой приостан
@@ -757,7 +757,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  удет продлена (Минкоммерции КНР\, 09.11.2026
   — B)\n\nКарточка: Литий — контроли на бат
  ареи/аноды приостановлены\, не РФ-специ
- фичны\n\nКомплаенс-карта 2.1\, срез 02.12.2026: h
+ фичны\n\nКомплаенс-карта 2.1\, срез 04.12.2026: h
  ttps://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -783,7 +783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff582b219af894a99667@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:США: Окончание срока замечаний по п
@@ -797,7 +797,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  алённый доступ к передовым ИИ-чипам чер
  ез зарубежные дата-центры для компаний
   из стран группы D:5 (включая Россию) — по
-  лицензии\n\nКомплаенс-карта 2.1\, срез 02.12.
+  лицензии\n\nКомплаенс-карта 2.1\, срез 04.12.
  2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -821,7 +821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fc8deea808d9f9143a@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Россия: Окончание запрета экспорта
@@ -839,7 +839,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   дизельного и судового топлива и газойл
  ей непосредственными производителями
   продлён по 31.01.2027\; режим «n = 0» с 01.11.2026 о
- тменён\n\nКомплаенс-карта 2.1\, срез 02.12.2026:
+ тменён\n\nКомплаенс-карта 2.1\, срез 04.12.2026:
   https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -865,7 +865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b7c0f171881cde6c050@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:≈ Россия: Расчётно — окончание 3-ме
@@ -881,7 +881,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   бензола\, толуола\, о-ксилола\, п-ксилола
   и фенола — на 3 месяца со дня вступлени
  я в силу\nДата ориентировочная.\n\nКомпла
- енс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.git
+ енс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.git
  hub.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -905,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:512c4e641d07862ddae8@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:США: Истекает разрешение GL 131L на тек
@@ -920,7 +920,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  national GmbH: срок переговоров о продаже — д
  о 19.12.2026\, текущей деятельности и сворач
  ивания — до 20.02.2027 (сроки впервые раздел
- ены)\n\nКомплаенс-карта 2.1\, срез 02.12.2026: http
+ ены)\n\nКомплаенс-карта 2.1\, срез 04.12.2026: http
  s://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -944,7 +944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f404b178f372486adeb9@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Великобритания: Истекают генеральн
@@ -958,7 +958,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  25/7895596)\n\nКарточка: OFSI продлил генеральн
  ые лицензии по структурам «Лукойла»: Luko
  il International и болгарские структуры — до 26.
- 02.2027\n\nКомплаенс-карта 2.1\, срез 02.12.2026: http
+ 02.2027\n\nКомплаенс-карта 2.1\, срез 04.12.2026: http
  s://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -982,7 +982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2d8c700dd8c896ff1e2@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:США: Истекает лицензия OFAC для MOL на п
@@ -999,7 +999,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ость NIS и транспортировка JANAF — до 11.12.2026
  \; подготовительные операции MOL по покуп
  ке доли — до 28.02.2027\n\nКомплаенс-карта 2.1\,
-  срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
+  срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
  2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1025,7 +1025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eabc5e20b81fd3dcd8c9@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:США: Истекает продлённое руководст
@@ -1043,7 +1043,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  лючение для закупок Венгрией российски
  х нефти и газа (по сообщению МИД Венгрии
   от 17.11.2026\; OFAC не публиковал)\n\nКомплаенс
- -карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io
+ -карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io
  /Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1067,7 +1067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8474fc33af14f73d2978@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:США: Истекает GL 135 (операции с россий
@@ -1079,7 +1079,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ым топливом российского происхождения
   (продажа\, доставка\, выгрузка\, ввоз\, в
   т.ч. в США) до 07.04.2027\n\nКомплаенс-карта 2.1\
- , срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
+ , срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
  .2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1099,7 +1099,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99b0f16507797c8133d3@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:США: Истекают GL 128D (АЗС Lukoil за рубежо
@@ -1111,7 +1111,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  уры Lukoil) — выпущены 15.10.2026\n\nКарточка: GL 1
  28C — сворачивание розничных АЗС Lukoil за
   пределами РФ\n\nКомплаенс-карта 2.1\, срез
-  02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+  04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:США
@@ -1132,7 +1132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:50fed81f8590844b585a@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Великобритания: Истекает генеральн
@@ -1145,7 +1145,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  очка: OFSI GL INT/2026/11112108 — оплата юридическ
  их услуг назначенными лицами (замена INT/
  2026/9512597\, истекающей 28.10.2026)\n\nКомплаенс-к
- арта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io/Sa
+ арта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io/Sa
  nctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1169,7 +1169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6fd12832eda635fe21@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:≈ Россия: Ориентировочно — окончан
@@ -1187,7 +1187,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  нных средств для связи с иностранными с
  путниками без решения ГКРЧ — с 01.11.2026 на
   6 месяцев\nДата ориентировочная.\n\nКомп
- лаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux
+ лаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux
  .github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1213,7 +1213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36b1a3becaf03935166f@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Окончание квот на вывоз мин
@@ -1224,7 +1224,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  арточка: ПП № 1457 от 05.11.2026: количественн
  ое ограничение на вывоз минеральных уд
  обрений за пределы ЕАЭС с 01.12.2026 по 31.05.202
- 7 — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 02.1
+ 7 — 18 897 098 т\n\nКомплаенс-карта 2.1\, срез 04.1
  2.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1245,7 +1245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2cec21cccbc8325dbc19@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:ЕС: Окончание срока действия сектор
@@ -1257,7 +1257,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  кций ЕС (Регламент 833/2014)\, если Совет не
   продлит их\n\nКарточка: Продление эконо
  мических санкций (Регламент 833) ещё на г
- од\n\nКомплаенс-карта 2.1\, срез 02.12.2026: https:/
+ од\n\nКомплаенс-карта 2.1\, срез 04.12.2026: https:/
  /luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1281,7 +1281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76daf79aa20311fe9b0c@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:США: Истекают временные запреты экс
@@ -1295,7 +1295,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  д временные запреты экспортных привиле
  гий для «Аэрофлота»\, Azur Air и «ЮТэйр» (пр
  иказы от 11.09.2026)\n\nКомплаенс-карта 2.1\, ср
- ез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ ез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:США
@@ -1318,7 +1318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c31b5d18c3e21925abad@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:США: Истекает временный запрет эксп
@@ -1332,7 +1332,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  нный запрет экспортных привилегий для
   авиакомпании «Уральские авиалинии» (п
  риказ от 24.09.2026)\n\nКомплаенс-карта 2.1\, ср
- ез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ ез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:США
@@ -1355,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3783ccf5893bb0a6c315@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Великобритания: Истекает лицензия O
@@ -1366,7 +1366,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  FSI на сворачивание договоров страхован
  ия Maritime Mutual (INT/2026/8893924)\n\nКарточка: OFSI GL INT
  /2026/8893924 — сворачивание страховых полис
- ов Maritime Mutual\n\nКомплаенс-карта 2.1\, срез 02.
+ ов Maritime Mutual\n\nКомплаенс-карта 2.1\, срез 04.
  12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1388,7 +1388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed6d750ec5de027b7f61@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:ЕС: Истекает режим санкций ЕС за гиб
@@ -1403,7 +1403,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ил на год — до 09.10.2027 — режим санкций за
   гибридные действия России: в списке 80 ф
  изических лиц и 20 организаций\n\nКомплае
- нс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.githu
+ нс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.githu
  b.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1427,7 +1427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ae6cf3632f4db4b3dd4@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Россия: Окончание срока повышенных
@@ -1446,7 +1446,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ств — крепкий алкоголь (35%\, не менее €5
   за литр)\, гидропероксид кумола (25%) и ре
  зиновая крошка (35%) — по 31.12.2027\n\nКомплае
- нс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.githu
+ нс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.githu
  b.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1472,7 +1472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c33936f72c33f6db2b20@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
 SUMMARY:Великобритания: Истекают генеральн
@@ -1487,7 +1487,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ральные торговые лицензии на морскую п
  еревозку СПГ «Сахалина-2» в Японию и Рес
  публику Корея — с 01.01.2027 по 31.03.2028\n\nКомп
- лаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux
+ лаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux
  .github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1511,7 +1511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f34cfec254371983346@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Срок представления организ
@@ -1525,7 +1525,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  д 2026 года по формату ФНС 5.07 (CRS 3.0)\n\nКарто
  чка: ФНС: формат 5.07 применяется с отчётн
  ого периода 2026 года\; срок подачи — 31.05.20
- 27\n\nКомплаенс-карта 2.1\, срез 02.12.2026: https://l
+ 27\n\nКомплаенс-карта 2.1\, срез 04.12.2026: https://l
  uxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1549,7 +1549,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:12c8dcbd5beabe39ec21@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:США: Huawei: запланировано назначение
@@ -1562,7 +1562,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ся\n\nКарточка: Huawei и три дочерние компан
  ии: обвинительный вердикт по санкциям п
  ротив Ирана\, мошенничеству и отмыванию
-  денег\n\nКомплаенс-карта 2.1\, срез 02.12.2026:
+  денег\n\nКомплаенс-карта 2.1\, срез 04.12.2026:
   https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1585,7 +1585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c7b129e6c2f2e0bbddf@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало нового запрета вывоз
@@ -1596,7 +1596,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ета вывоза авиакеросина по ПП № 1586\; про
  верка исключений п. 2\n\nКарточка: ПП № 1586
  : новый запрет вывоза авиакеросина с 01.12
- .2026 по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 02
+ .2026 по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 04
  .12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1618,7 +1618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c86a2768cedfabfad12@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Россия: Последний день нового запре
@@ -1629,7 +1629,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ого запрета авиакеросина по ПП № 1586\, ес
  ли режим не изменён\n\nКарточка: ПП № 1586:
   новый запрет вывоза авиакеросина с 01.12.
- 2026 по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 02.
+ 2026 по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 04.
  12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1651,7 +1651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25f33386e80a89245119@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало нулевой вывозной пош
@@ -1663,7 +1663,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ые позиции бобовых\n\nКарточка: ПП № 1585:
   нулевая вывозная пошлина на отдельные
   бобовые по 31.03.2027\n\nКомплаенс-карта 2.1\,
-  срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
+  срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.
  2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1685,7 +1685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed6918699f9eb849dfba@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Россия: Последний день ставки 0% по П
@@ -1696,7 +1696,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  вки 0% по ПП № 1585 на перечисленные позиц
  ии бобовых\n\nКарточка: ПП № 1585: нулевая
   вывозная пошлина на отдельные бобовые
-  по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 02.12.2
+  по 31.03.2027\n\nКомплаенс-карта 2.1\, срез 04.12.2
  026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1718,7 +1718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3415006397ab50ac34d4@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:≈ Россия: Контроль окончания шести
@@ -1732,7 +1732,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  озможное продление\n\nКарточка: ПП № 1584:
   временный запрет вывоза гречихи на шес
  ть месяцев\nДата ориентировочная.\n\nКом
- плаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-
+ плаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-
  ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1756,7 +1756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca5bc5b4d5f0d831f71@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:США: Предельный срок отдельных BSA/BOI
@@ -1768,7 +1768,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  я охваченных приказом категорий\n\nКарт
  очка: FinCEN FIN-2026-R002: ограниченный перенос
   отдельных сроков BSA и BOI на 30.12.2026\n\nКомп
- лаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux
+ лаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux
  .github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1790,7 +1790,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d14d675954d4bf4c068e@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало запрета вывоза лома
@@ -1802,7 +1802,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  рить изъятия п. 1\n\nКарточка: ПП № 1613: зап
  рет вывоза лома драгоценных металлов с
   01.12.2026 по 31.05.2027\n\nКомплаенс-карта 2.1\, ср
- ез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ ез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:Россия
@@ -1823,7 +1823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4826050e7b63a768ee1@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Россия: Последний день запрета выво
@@ -1835,7 +1835,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  13\; проверить возможное продление\n\nКар
  точка: ПП № 1613: запрет вывоза лома драго
  ценных металлов с 01.12.2026 по 31.05.2027\n\nКомп
- лаенс-карта 2.1\, срез 02.12.2026: https://luxtendebant-ux
+ лаенс-карта 2.1\, срез 04.12.2026: https://luxtendebant-ux
  .github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1857,7 +1857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c86c6ad2b3cc9756dc@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Россия: Начало шестимесячного огра
@@ -1872,7 +1872,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  оссии: ограничения цифровых валют и циф
  ровых прав для недружественных нерезид
  ентов с 01.12.2026\n\nКомплаенс-карта 2.1\, срез
-  02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+  04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:Россия
@@ -1895,7 +1895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4c62fbfcf14e8a9e352c@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Россия: Начало применения ставки 35%
@@ -1909,7 +1909,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  учателя и разрешения\n\nКарточка: Закон
   № 363-ФЗ: ставка 35% на дивиденды на счета
   типа «С» — с 01.01.2027\n\nКомплаенс-карта 2.1\
- , срез 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
+ , срез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v
  .2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1933,7 +1933,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cab33a5e0432f7cb240c@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Великобритания: Срок Annual Frozen Asset Review
@@ -1945,7 +1945,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  е установлен\, требуется подтверждение\
  n\nКарточка: OFSI: срок Annual Frozen Asset Review 2026 пр
  ошёл 30.11 — проверить фактическую подач
- у\n\nКомплаенс-карта 2.1\, срез 02.12.2026: https://l
+ у\n\nКомплаенс-карта 2.1\, срез 04.12.2026: https://l
  uxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -1969,7 +1969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca6a6d220385410cda5e@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Великобритания: Regulation 19: переходный
@@ -1984,7 +1984,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
   проверить переход на применимую OGEL\, её
   условия и ограничения назначения.\n\nКа
  рточка: SI 2026/1150: окончание переходного п
- ериода GEA001\n\nКомплаенс-карта 2.1\, срез 02.1
+ ериода GEA001\n\nКомплаенс-карта 2.1\, срез 04.1
  2.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -2009,7 +2009,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:467c635db8f12f6839d3@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:ЕС: Вступают в силу Решение (CFSP) 2026/266
@@ -2025,7 +2025,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  то не новые включения.\n\nКарточка: ЕС: пр
  одление глобального режима прав челове
  ка и обновление 16 прежних записей — с 03.
- 12.2026\n\nКомплаенс-карта 2.1\, срез 02.12.2026: http
+ 12.2026\n\nКомплаенс-карта 2.1\, срез 04.12.2026: http
  s://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -2049,7 +2049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8689987c465ac94be403@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:ЕС: До этой даты можно направить в С
@@ -2066,7 +2066,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  чка: ЕС: продление глобального режима п
  рав человека и обновление 16 прежних зап
  исей — с 03.12.2026\n\nКомплаенс-карта 2.1\, сре
- з 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ з 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:ЕС
@@ -2091,7 +2091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01bfa4eec1b9ca4ea93f@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 SUMMARY:ЕС: Установленный Решением (CFSP) 2026/266
@@ -2106,7 +2106,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  ение.\n\nКарточка: ЕС: продление глобальн
  ого режима прав человека и обновление 16
   прежних записей — с 03.12.2026\n\nКомплаенс-
- карта 2.1\, срез 02.12.2026: https://luxtendebant-ux.github.io/
+ карта 2.1\, срез 04.12.2026: https://luxtendebant-ux.github.io/
  Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
@@ -2132,7 +2132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31f94e51f402ff4d752d@cm2-deadlines
-DTSTAMP:20261202T040950Z
+DTSTAMP:20261204T020944Z
 DTSTART;VALUE=DATE:20311208
 DTEND;VALUE=DATE:20311209
 SUMMARY:ЕС: Установленный Решением (CFSP) 2026/266
@@ -2147,7 +2147,7 @@ DESCRIPTION:Контрольная дата\; исполнение тре
  чка: ЕС: продление глобального режима п
  рав человека и обновление 16 прежних зап
  исей — с 03.12.2026\n\nКомплаенс-карта 2.1\, сре
- з 02.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+ з 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
 TRANSP:TRANSPARENT
 CATEGORIES:ЕС
@@ -2165,6 +2165,82 @@ DESCRIPTION:Сегодня: ЕС: Установленный Решени
  ем (CFSP) 2026/2664 срок самого глобального ре
  жима прав человека\; отличается от срок
  а мер по включённым объектам.
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:161e0d4cd345c2209bfe@cm2-deadlines
+DTSTAMP:20261204T020944Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Россия: Применение новой редакции с
+ т. 6 Закона № 129-ФЗ о доступе к закрытым с
+ ведениям ЕГРЮЛ (общий срок ст. 6 Закона
+  № 5-ФЗ).
+DESCRIPTION:Контрольная дата\; исполнение тре
+ бует подтверждения\nПрименение новой р
+ едакции ст. 6 Закона № 129-ФЗ о доступе к з
+ акрытым сведениям ЕГРЮЛ (общий срок ст.
+  6 Закона № 5-ФЗ).\n\nКарточка: Федеральный
+  закон № 390-ФЗ: доступ к закрытым сведен
+ иям ЕГРЮЛ\n\nКомплаенс-карта 2.1\, срез 04.12.
+ 2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+TRANSP:TRANSPARENT
+CATEGORIES:Россия
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня: Россия: Применение но
+ вой редакции ст. 6 Закона № 129-ФЗ о досту
+ пе к закрытым сведениям ЕГРЮЛ (общий ср
+ ок ст. 6 Закона № 5-ФЗ).
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня: Россия: Применение новой
+  редакции ст. 6 Закона № 129-ФЗ о доступе к
+  закрытым сведениям ЕГРЮЛ (общий срок с
+ т. 6 Закона № 5-ФЗ).
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12051e3df39ae5d6ff65@cm2-deadlines
+DTSTAMP:20261204T020944Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Россия: Начало подачи заявлений об
+  ограничении/возобновлении доступа к Г
+ ИР БО по п. 9 Указа № 914\; индивидуальные
+  основания проверить отдельно.
+DESCRIPTION:Контрольная дата\; исполнение тре
+ бует подтверждения\nНачало подачи заяв
+ лений об ограничении/возобновлении дос
+ тупа к ГИР БО по п. 9 Указа № 914\; индивиду
+ альные основания проверить отдельно.\n\n
+ Карточка: Указ № 914: специальная регист
+ рация морских судов и ограничение дост
+ упа к сведениям\n\nКомплаенс-карта 2.1\, ср
+ ез 04.12.2026: https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+URL:https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/
+TRANSP:TRANSPARENT
+CATEGORIES:Россия
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 3 дня: Россия: Начало подачи
+  заявлений об ограничении/возобновлени
+ и доступа к ГИР БО по п. 9 Указа № 914\; инд
+ ивидуальные основания проверить отдел
+ ьно.
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня: Россия: Начало подачи за
+ явлений об ограничении/возобновлении д
+ оступа к ГИР БО по п. 9 Указа № 914\; индиви
+ дуальные основания проверить отдельно.
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
