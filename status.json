@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-05T08:01:29+00:00",
+ "checked_at": "2026-12-05T17:20:00+00:00",
  "map": {
   "cut": "04.12.2026",
   "updated_at": "04.12.2026, 02:58 (CET, Амстердам)",
@@ -10,44 +10,44 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-05T07:59:47+00:00",
+  "checked_at": "2026-12-05T17:17:54+00:00",
   "unavailable": [],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19630,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 6303,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    },
    {
     "id": "UK",
     "status": "ok",
     "count": 6475,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5823,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    },
    {
     "id": "CH",
     "status": "ok",
     "count": 7525,
-    "fetched": "2026-12-05T07:59Z"
+    "fetched": "2026-12-05T17:17Z"
    }
   ]
  },
