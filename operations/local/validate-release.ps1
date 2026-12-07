@@ -21,7 +21,10 @@ try {
     if(-not (Test-Path -LiteralPath $proofPath)){throw 'Run technical checks before visual confirmation'}
     $technical=Get-Content -Raw -LiteralPath $proofPath | ConvertFrom-Json
     if($technical.schema -ne 'cm21-technical-checks/1' -or -not $technical.passed -or $technical.binding -ne (Binding)){throw 'Technical proof does not match HTML, tests and policy; rerun validation'}
-    $age=[DateTimeOffset]::UtcNow-[DateTimeOffset]::Parse($technical.checked_at)
+    # ConvertFrom-Json may already return DateTime. Parsing its locale-formatted
+    # string swaps 07 December and 12 July on mixed-language Windows systems.
+    $checkedAt=if($technical.checked_at -is [DateTime]){[DateTimeOffset]$technical.checked_at}else{[DateTimeOffset]::Parse([string]$technical.checked_at,[Globalization.CultureInfo]::InvariantCulture)}
+    $age=[DateTimeOffset]::UtcNow-$checkedAt
     if($age.TotalSeconds -lt 0 -or $age.TotalHours -gt 2){throw 'Technical proof expired; rerun validation'}
     if(@($technical.screenshots).Count -lt 16){throw 'Technical proof lacks all desktop/mobile screenshots'}
     foreach($shot in $technical.screenshots){
