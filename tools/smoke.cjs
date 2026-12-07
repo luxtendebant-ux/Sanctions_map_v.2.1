@@ -89,7 +89,15 @@ async function run() {
     await loc('#btnJusticeSearchClear').click();
     await tab('fatca');
     const fatcaUpdateCard = loc('#fatcaCardsContainer .card[data-fatcasec]');
-    assert.equal(await fatcaUpdateCard.count(), 1);
+    const fatcaTitles = await page.evaluate(() => FATCA_CARDS.flatMap(section => section.items.map(card => card.title)));
+    assert.ok(fatcaTitles.length > 0, 'FATCA update data is missing');
+    assert.equal(await fatcaUpdateCard.count(), fatcaTitles.length, 'all FATCA updates must be rendered');
+    for (let i = 0; i < fatcaTitles.length; i++) {
+      await fatcaUpdateCard.nth(i).click(); await visible('#modalTitle');
+      assert.equal((await loc('#modalTitle').textContent()).trim(), fatcaTitles[i]);
+      assert.ok((await loc('#modalSource a').count()) > 0, 'FATCA update source is missing');
+      await loc('#modalClose').click();
+    }
     await tab('map');
     const badChangeLinks = await page.evaluate(() => [...document.querySelectorAll('#changelogList button.lnk,#changelogRest button.lnk')].filter(b => !openCardByRef(b.dataset.refGroup,b.dataset.refSec,b.dataset.refTitle)).map(b => `${b.dataset.refGroup}/${b.dataset.refSec}/${b.dataset.refTitle}`));
     assert.deepEqual(badChangeLinks, [], 'changelog contains a link to a missing card');
