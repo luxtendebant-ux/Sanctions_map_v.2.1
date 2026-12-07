@@ -44,7 +44,47 @@ async function run() {
     const loc = selector => page.locator(selector);
     const visible = selector => loc(selector).first().waitFor({state:'visible'});
     async function shot(name) {
-      if(screenshotDir){await fs.mkdir(screenshotDir,{recursive:true});await page.screenshot({path:path.join(screenshotDir,name+'.png')});}
+      if (!screenshotDir) return;
+      await fs.mkdir(screenshotDir,{recursive:true});
+      // Preserve private layout for QA, never persist decrypted text or input values.
+      const privacyStyle = await page.addStyleTag({content:`
+        #viewRestricted, #viewRestricted *, #wsApp, #wsApp *, #evApp, #evApp * {
+          color: transparent !important; -webkit-text-fill-color: transparent !important;
+          text-shadow: none !important; background-image: none !important;
+          transition: none !important; animation: none !important;
+        }
+        #viewRestricted *::before, #viewRestricted *::after,
+        #wsApp *::before, #wsApp *::after, #evApp *::before, #evApp *::after {
+          color: transparent !important; -webkit-text-fill-color: transparent !important;
+        }`});
+      await page.evaluate(() => {
+        window.__cm21ShotStyles=[...document.querySelectorAll('#viewRestricted *, #wsApp *, #evApp *')].map(el=>[el,el.getAttribute('style')]);
+        for(const [el] of window.__cm21ShotStyles){
+          for(const [property,value] of [['transition','none'],['animation','none'],['color','transparent'],['-webkit-text-fill-color','transparent'],['text-shadow','none'],['background-image','none']]) el.style.setProperty(property,value,'important');
+        }
+      });
+      try {
+        const unsafePrivateStyles = await page.evaluate(() =>
+          [...document.querySelectorAll('#viewRestricted *, #wsApp *, #evApp *')].flatMap(el => {
+            if(!el.getClientRects().length) return [];
+            if (![...el.childNodes].some(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim())) return [];
+            const style=getComputedStyle(el);
+            return style.color==='rgba(0, 0, 0, 0)' && style.webkitTextFillColor==='rgba(0, 0, 0, 0)' ? [] : [{tag:el.tagName,color:style.color,fill:style.webkitTextFillColor}];
+          }).slice(0,4));
+        assert.deepEqual(unsafePrivateStyles,[],'private screenshot text must be hidden before capture: '+JSON.stringify(unsafePrivateStyles));
+        await page.screenshot({path:path.join(screenshotDir,name+'.png'),mask:[
+          page.locator('input[type="password"]:visible'),
+          page.locator('#viewRestricted input:visible, #viewRestricted textarea:visible, #viewRestricted img:visible, #viewRestricted canvas:visible, #viewRestricted svg:visible'),
+          page.locator('#wsApp input:visible, #wsApp textarea:visible, #wsApp img:visible, #wsApp canvas:visible, #wsApp svg:visible'),
+          page.locator('#evApp input:visible, #evApp textarea:visible, #evApp img:visible, #evApp canvas:visible, #evApp svg:visible')
+        ]});
+      } finally {
+        await page.evaluate(() => {
+          for(const [el,style] of window.__cm21ShotStyles || []){if(style===null)el.removeAttribute('style');else el.setAttribute('style',style);}
+          delete window.__cm21ShotStyles;
+        });
+        await privacyStyle.evaluate(el=>el.remove());
+      }
     }
     async function tab(name) {
       await page.waitForTimeout(60);
