@@ -5541,6 +5541,3808 @@
     "op": "add",
     "f": "2026-12-03"
    }
+  },
+  {
+   "event_id": "be13a0198dedbdefc39b19ab",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19692",
+    "t": "i",
+    "n": "Justin BITAKWIRA",
+    "a": [],
+    "b": "1960-12-05",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2022-12-08",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "ba403e7211d2c87c6428403c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19693",
+    "t": "i",
+    "n": "Charles SEMATAMA",
+    "a": [],
+    "b": "1975-01-01",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2023-07-28",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "132975e388415229bbdaf233",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19696",
+    "t": "i",
+    "n": "Justin Gacheri MUSANGA",
+    "a": [],
+    "b": "",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2024-07-26",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d5a8af661f59c595fe4a9b43",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19694",
+    "t": "i",
+    "n": "Bertrand BISIMWA",
+    "a": [],
+    "b": "1972-09-08",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2025-03-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "db63869a111289a883fb9354",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19695",
+    "t": "i",
+    "n": "Eugène NKUBITO",
+    "a": [],
+    "b": "",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2025-03-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "369b4b6e6368b877b1455ce7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19697",
+    "t": "i",
+    "n": "Jean-Bosco NZABONIMPA MUPENZI",
+    "a": [],
+    "b": "",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2025-03-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "e1543da6640ebb02cd1cc154",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19698",
+    "t": "i",
+    "n": "Francis KAMANZI",
+    "a": [],
+    "b": "",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2025-03-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b8a34887eb892a1a5b70c224",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19691",
+    "t": "i",
+    "n": "Joseph MUSANGA BAHATI",
+    "a": [],
+    "b": "1978-08-18",
+    "p": "COD",
+    "x": [],
+    "c": "",
+    "l": "2025-03-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "bd91d98aaf89b59c5efcf6c1",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16642",
+    "t": "i",
+    "n": "Oksana Viktorovna VYUNIK",
+    "a": [
+     "Оксана Викторовна ВЬЮНИК"
+    ],
+    "b": "1978-05-24",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "58e85746b6cf1e82e2098407",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16643",
+    "t": "i",
+    "n": "Oksana Gennadyevna DOBROREZ",
+    "a": [
+     "Оксана Геннадьевна ДОБРОРЕЗ"
+    ],
+    "b": "1978-01-20",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "729fd19e7acabc09c7ac0179",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16644",
+    "t": "i",
+    "n": "Alexandr Sergeevich GRIDENKO",
+    "a": [
+     "Александр Сергеевич ГРИДЕНКО"
+    ],
+    "b": "1987-07-22",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "fa6c09e0ca7dfb993573edb2",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16645",
+    "t": "i",
+    "n": "Aleksandr Gennadyevich KOMBAROV",
+    "a": [
+     "Александр Геннадьевич КОМБАРОВ",
+     "Aleksandr Gaennadyevich KOMBAROV"
+    ],
+    "b": "1989-10-26",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "ac99968acd280b910f90f118",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16646",
+    "t": "i",
+    "n": "Anatoly Mkanovich AVIDZBA",
+    "a": [
+     "Анатолий Мканович АВИДЗБА"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d18d574a5720e92623ff9e92",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16647",
+    "t": "i",
+    "n": "Andrei Aleksandrovich KOSITCHENKOV",
+    "a": [],
+    "b": "1977-11-20",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c070ddab6462daedde3dccae",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16648",
+    "t": "i",
+    "n": "Andrey Anatolyevich KOVGANKO",
+    "a": [
+     "Андрей Анатольевич КОВГАНКО"
+    ],
+    "b": "1970-07-13",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "72c4f8ad1e916a33aa98ba25",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16649",
+    "t": "i",
+    "n": "Anna Igorevna EREMENKO",
+    "a": [
+     "Анна Игоревна ЕРЕМЕНКО"
+    ],
+    "b": "1987-09-02",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "98aa4a97d005ddac7eebfa06",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16650",
+    "t": "i",
+    "n": "Sergei Sergeevich DOBROVOLSKY",
+    "a": [
+     "Сергей Сергеевич ДОБРОВОЛЬСКИЙ"
+    ],
+    "b": "1994-03-05",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d6013fed065d1c29a300c67d",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16651",
+    "t": "i",
+    "n": "Roman Alexandrovich CHESTNY",
+    "a": [
+     "Роман Александрович ЧЕСТНЫЙ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cf16764861a5036bc300cfef",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16652",
+    "t": "i",
+    "n": "Andrey Andreevich BONDARENKO",
+    "a": [
+     "Андрей Андреевич БОНДАРЕНКО"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "40fe55867bead7f7af1acfb5",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16653",
+    "t": "i",
+    "n": "Polina Igorevna TSVETKOVA",
+    "a": [
+     "Полина Игоревна ЦВЕТКОВА",
+     "Поліна Iгорівна ЦВЄТКОВА"
+    ],
+    "b": "1993-01-03",
+    "p": "UKR",
+    "x": [
+     "773613373917(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "fd21d16773c88fd08e050d74",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16654",
+    "t": "i",
+    "n": "Petr Vladimirovich PYATIBRATOV",
+    "a": [
+     "Pyotr Vladimirovich PYATIBRATOV",
+     "Петр Владимирович ПЯТИБРАТОВ",
+     "Пётр Владимирович ПЯТИБРАТОВ"
+    ],
+    "b": "1986-10-14",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "766200b3f8cb6c9ea1119f8f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16655",
+    "t": "i",
+    "n": "Taras Sergeyevich GENOV",
+    "a": [
+     "Taras Sergeevich GENOV",
+     "Тарас Сергеевич ГЕНОВ",
+     "Тарас Сергійович ГЕНОВ"
+    ],
+    "b": "1976-01-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c22df912f80bf83afb81281f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16656",
+    "t": "i",
+    "n": "Svetlana Vasilievna ZAPOROZHSKAYA",
+    "a": [
+     "Светлана Васильевна ЗАПОРОЖСКАЯ"
+    ],
+    "b": "1985-03-30",
+    "p": "UKR",
+    "x": [
+     "91023839355509(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "bb184a26a91bfcd1c205a6e9",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16657",
+    "t": "i",
+    "n": "Aleksandr Nikoaevich BEBESHKO",
+    "a": [
+     "Александр Николаевич БЕБЕШКО"
+    ],
+    "b": "1971-05-14",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "061859dba6c242143865ab3b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16658",
+    "t": "i",
+    "n": "Serhiy Hennadiyovych ARBUZOV",
+    "a": [
+     "Sergey Gennadyievich ARBUZOV",
+     "Сергей Геннадьевич АРБУЗОВ",
+     "Сергій Геннадійович АРБУЗОВ"
+    ],
+    "b": "1976-02-24",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d1a8123b95a58de0887091a0",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16659",
+    "t": "i",
+    "n": "Sergey Yuryevich BEZPYATOV",
+    "a": [
+     "Sergei Yuryevich BEZPYATOV",
+     "Serhiy Yuryevich BEZPYATOV",
+     "Сергей Юрьевич БЕЗПЯТОВ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3618a5183743b0b9b458250b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16660",
+    "t": "i",
+    "n": "Sergey Vasilievich BOGATYRENKO",
+    "a": [
+     "Sergei Vasilievich BOGATYRENKO",
+     "Сергей Васильевич БОГАТЫРЕНКО"
+    ],
+    "b": "1978-10-07",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "df120d03aa12a9ea603e19e2",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16661",
+    "t": "i",
+    "n": "Darya Vitalyevna KRIVOPALOVA",
+    "a": [
+     "Дарья Витальевна КРИВОПАЛОВА"
+    ],
+    "b": "1992-04-26",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4bc293487cbb4ffb2adcb2da",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16662",
+    "t": "i",
+    "n": "Anton Igorevich STAROSTIN",
+    "a": [
+     "Антон Игоревич СТАРОСТИН"
+    ],
+    "b": "1995-10-20",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "10ce093ecbd348417dc47c68",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16663",
+    "t": "i",
+    "n": "Yuriy Ivanovich KOVALEV",
+    "a": [
+     "Юрий Иванович КОВАЛЕВ"
+    ],
+    "b": "1979-11-23",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "1de0ec467f49b3740a77d8a9",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16664",
+    "t": "i",
+    "n": "Viktor Viktorovich NIKOLAENKO",
+    "a": [
+     "Виктор Викторович НИКОЛАЕНКО",
+     "Віктор Вікторович НIКОЛАЄНКО",
+     "Вiктор Вiкторович НIКОЛАЄНКО"
+    ],
+    "b": "1977-12-25",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "85f65f27eb5408b8ddabde64",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16665",
+    "t": "i",
+    "n": "Aleksandr Pavlovich BARANOV",
+    "a": [
+     "Александр Павлович БАРАНОВ"
+    ],
+    "b": "1980-05-22",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "5a7394872e7568529fdb3770",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16666",
+    "t": "i",
+    "n": "Aleksandr Vladimirovich BUYANOV",
+    "a": [
+     "Александр Владимирович БУЯНОВ"
+    ],
+    "b": "1981-05-18",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "abc943f88cf5ad712dbfa1ab",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16668",
+    "t": "i",
+    "n": "Alyona Valeryevna BULGAKOVA",
+    "a": [
+     "Алёна Валерьевна БУЛГАКОВА"
+    ],
+    "b": "1994-09-19",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "74ba3760fc7b1f87c8d16c49",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16669",
+    "t": "i",
+    "n": "Anatoly Vladimirovich SYSOYEV",
+    "a": [
+     "Анатолий Владимирович СЫСОЕВ"
+    ],
+    "b": "1976-10-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c62d05beb7ccc856ad5bc008",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16670",
+    "t": "i",
+    "n": "Andrei Nikolaevich SHEKUN",
+    "a": [
+     "Андрей Николаевич ШЕКУН"
+    ],
+    "b": "1963-05-09",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b49d2078a2b941bf94337573",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16671",
+    "t": "i",
+    "n": "Pyotr Nikolaevich DANILIN",
+    "a": [
+     "Пётр Николаевич ДАНИЛИН"
+    ],
+    "b": "1984-09-21",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "bc0da12ea7a1be1f373b529f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16672",
+    "t": "i",
+    "n": "Sergei Anatolyevich AGEEV",
+    "a": [
+     "Сергей Анатольевич АГЕЕВ"
+    ],
+    "b": "1983-09-10",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b79bddfbf6e2fdb5d7dfed63",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16673",
+    "t": "i",
+    "n": "Vasilina Vasilyevna KULIYEVA",
+    "a": [
+     "Василина Васильевна КУЛИЕВА"
+    ],
+    "b": "1981-11-20",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "96a5a5c84897617533d7ad4a",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16674",
+    "t": "i",
+    "n": "Vladislav Vladimirovich ZHUKOV",
+    "a": [
+     "Владислав Владимирович ЖУКОВ"
+    ],
+    "b": "1973-03-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "e8be78def6cac532d252b9aa",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16675",
+    "t": "i",
+    "n": "Aleksei Nikolaevich TIKHOMIROV",
+    "a": [
+     "Алексей Николаевич ТИХОМИРОВ"
+    ],
+    "b": "1968-05-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "5bab4e5613e6176dad10715e",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16676",
+    "t": "i",
+    "n": "Andrei Petrovich KRAMAR",
+    "a": [
+     "Андрей Петрович КРАМАР"
+    ],
+    "b": "1981-11-04",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "359854309c5e9f2e7fc3c5c5",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16677",
+    "t": "i",
+    "n": "Andrei Vladimirovich BOROVSKIKH",
+    "a": [
+     "Андрей Владимирович БОРОВСКИХ"
+    ],
+    "b": "1989-02-04",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6466308fbee0b30d85c47948",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16678",
+    "t": "i",
+    "n": "Artur Vadimovich MAKIENKO",
+    "a": [
+     "Артур Вадимович МАКИЕНКО"
+    ],
+    "b": "2001-03-15",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d39839ce9d8cf47bb462a700",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16679",
+    "t": "i",
+    "n": "Artyom Aleksandrovich GORDIENKO",
+    "a": [
+     "Артём Александрович ГОРДИЕНКО"
+    ],
+    "b": "1980-05-09",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "72177f1f1e91bc882fd0980a",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16680",
+    "t": "i",
+    "n": "Daniil Sergeevich SHUPENYA",
+    "a": [
+     "Даниил Сергеевич ШУПЕНЯ"
+    ],
+    "b": "1998-03-26",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "06a6a1e0ca0065f6574f0327",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16681",
+    "t": "i",
+    "n": "Georgii Konstantinovich SELEZNYOV",
+    "a": [
+     "Георгий Константинович СЕЛЕЗНЁВ"
+    ],
+    "b": "1984-04-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0eb98031787cddef80c15526",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16682",
+    "t": "i",
+    "n": "Irina Yulyevna KUKSENKOVA (born SOKIRKO)",
+    "a": [
+     "Ирина Юлиевна КУКСЕНКОВА, born СОКИРКО",
+     "Iрина Юліївна КУКСЕНКОВА born СОКИРКО"
+    ],
+    "b": "1984-09-24",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "a1c7a477125d43e01431c060",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16683",
+    "t": "i",
+    "n": "Dmitrii Aleksandrovich VASILIKHIN",
+    "a": [
+     "Дмитрий Александрович ВАСИЛИХИН"
+    ],
+    "b": "1982-10-21",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "71736aa1211723472d655e6d",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16684",
+    "t": "i",
+    "n": "Yurii Yuryevich YURYEV",
+    "a": [
+     "Юрий Юрьевич ЮРЬЕВ"
+    ],
+    "b": "1980-03-14",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "86ef3f7c2862f6bec0096261",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16685",
+    "t": "i",
+    "n": "Yurii Yuryevich NESTERENKO",
+    "a": [
+     "Юрий Юрьевич НЕСТЕРЕНКО",
+     "Юрій Юрійович НЕСТЄРЕНКО"
+    ],
+    "b": "1981-03-24",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "a4b44ce92f183c95e88ae757",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16686",
+    "t": "i",
+    "n": "Yurii Petrovich ONISHCHUK",
+    "a": [
+     "Юрий Петрович ОНИЩУК",
+     "Юрій Петрович ОНИЩУК"
+    ],
+    "b": "1961-01-17",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "9c85ed18b05cb25598eb5acf",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16687",
+    "t": "i",
+    "n": "Yelena Leonidovna DMITRUK",
+    "a": [
+     "Елена Леонидовна ДМИТРУК",
+     "Олена Леонідівна ДМИТРУК"
+    ],
+    "b": "1972-01-15",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "062c382b9cadb1adff2e2d2f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16688",
+    "t": "i",
+    "n": "Yanina Petrovna PAVLENKO",
+    "a": [
+     "Янина Петровна ПАВЛЕНКО",
+     "Яніна Петрівна ПАВЛЕНКО"
+    ],
+    "b": "1976-02-19",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b237388b2fa78e892ad622d7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16689",
+    "t": "i",
+    "n": "Vladimir Viktorovich ZHUK",
+    "a": [
+     "Владимир Викторович ЖУК"
+    ],
+    "b": "1989-04-17",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "5ae26d24361b83ced561a636",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16690",
+    "t": "i",
+    "n": "Denis Evgenyevich KARAYANI",
+    "a": [
+     "Денис Евгеньевич КАРАЯНИ"
+    ],
+    "b": "1981-10-19",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "f0c4f4cc018d12f932997a60",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16691",
+    "t": "i",
+    "n": "Galina Aleksandrovna DUBROVA",
+    "a": [
+     "Галина Александровна ДУБРОВА"
+    ],
+    "b": "1987-10-25",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "35fea80db66438e643ac66ce",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16692",
+    "t": "i",
+    "n": "Gennadii Viktorovich TARAKANOV",
+    "a": [
+     "Геннадий Викторович ТАРАКАНОВ"
+    ],
+    "b": "1973-06-26",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4e519bdabb6a25b044244b31",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16693",
+    "t": "i",
+    "n": "Gennadii Vladimirovich KOVALENKO",
+    "a": [
+     "Геннадий Владимирович КОВАЛЕНКО"
+    ],
+    "b": "1967-02-01",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "8ed16823d163f58cac4ee3dd",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16694",
+    "t": "i",
+    "n": "Vadim Vladimirovich KOLESNIK",
+    "a": [
+     "Вадим Владимирович КОЛЕСНИК",
+     "Вадим Володимирович КОЛЕСНИК"
+    ],
+    "b": "1969-04-29",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b7b977243a7fcd198cf306bc",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16695",
+    "t": "i",
+    "n": "Taymuraz Magometovich MALKAROV",
+    "a": [
+     "Таймураз Магометович МАЛКАРОВ"
+    ],
+    "b": "1983-03-03",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3c74eb8e630f97c3761d4338",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16696",
+    "t": "i",
+    "n": "Svetlana Nikolaevna SHABELNIKOVA",
+    "a": [
+     "Светлана Николаевна ШАБЕЛЬНИКОВА"
+    ],
+    "b": "1957-06-04",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "e20c1ad1752598c654be1c65",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16697",
+    "t": "i",
+    "n": "Sergei Nikolaevich ZINOVYEV",
+    "a": [
+     "Сергей Николаевич ЗИНОВЬЕВ"
+    ],
+    "b": "1975-11-22",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "57e891f682960080a6bec7a3",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16698",
+    "t": "i",
+    "n": "Sergei Valerievich MAKAROV",
+    "a": [
+     "Сергей Валериевич МАКАРОВ"
+    ],
+    "b": "1983-12-01",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "585c7397d890075b391a5364",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16699",
+    "t": "i",
+    "n": "Sergei Leonidovich BARYBIN",
+    "a": [
+     "Сергей Леонидович БАРЫБИН"
+    ],
+    "b": "1985-04-16",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "056d761a439a875abf3de0b4",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16700",
+    "t": "i",
+    "n": "Sergei Alekandrovich YEROPUTOV",
+    "a": [
+     "Сергей Александрович ЕРОПУТОВ"
+    ],
+    "b": "1979-07-03",
+    "p": "UKR",
+    "x": [
+     "616210460223(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "87d911dc9b32a905bded45dd",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16701",
+    "t": "i",
+    "n": "Sergei Aleksandrovich BELOKOPYTOV",
+    "a": [
+     "Сергей Александрович БЕЛОКОПЫТОВ"
+    ],
+    "b": "1985-03-12",
+    "p": "UKR",
+    "x": [],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6c4724618f7b7edb3f0f5637",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16702",
+    "t": "i",
+    "n": "Roman Anatolyevich YUKHNENKO",
+    "a": [
+     "Роман Анатольевич ЮХНЕНКО"
+    ],
+    "b": "1988-02-29",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3fb4ea0e5100f85fafb7acd9",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16703",
+    "t": "i",
+    "n": "Ramil Linarovich ZAMALETDINOV",
+    "a": [
+     "Рамиль Линарович ЗАМАЛЕТДИНОВ"
+    ],
+    "b": "1989-06-23",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cb95b22e2bc791f747b898a4",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16704",
+    "t": "i",
+    "n": "Pyotr Vladimirovich VAKULENKO",
+    "a": [
+     "Пётр Владимирович ВАКУЛЕНКО"
+    ],
+    "b": "1984-12-29",
+    "p": "UKR",
+    "x": [
+     "9102004547(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6f27e2304c55b4a458386f8b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16705",
+    "t": "i",
+    "n": "Olga Mikhailovna PANOVA",
+    "a": [
+     "Ольга Михайловна ПАНОВА"
+    ],
+    "b": "1977-10-14",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "1003220fb731b177817beb1f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16706",
+    "t": "i",
+    "n": "Vladimir Alekseevich BRAKOVENKO",
+    "a": [
+     "Владимир Алексеевич БРАКОВЕНКО",
+     "Володимир Олексійович БРАКОВЕНКО"
+    ],
+    "b": "1980-04-12",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "7ad56f19286a7c215f7464f4",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16708",
+    "t": "i",
+    "n": "Vitalii Viktorovich NARIZHNY",
+    "a": [
+     "Виталий Викторович НАРИЖНЫЙ",
+     "Віталій Вікторович НАРIЖНИЙ",
+     "Вiталiй Вiкторович НАРIЖНИЙ"
+    ],
+    "b": "1988-05-09",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c8fe911a4224d98e5fa45c83",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16713",
+    "t": "i",
+    "n": "Maksim Yuryevich KABANOV",
+    "a": [
+     "Максим Юрьевич КАБАНОВ"
+    ],
+    "b": "1973-10-24",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "54a6a12b26d13d29ec2638bb",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16717",
+    "t": "i",
+    "n": "Kseniya Sergeevna KISELEVA",
+    "a": [
+     "Ксения Сергеевна КИСЕЛЕВА"
+    ],
+    "b": "1983-08-19",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "354c27840452463beea5b9ce",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16720",
+    "t": "i",
+    "n": "Kirill Alekseevich PEROV",
+    "a": [
+     "Кирилл Алексеевич ПЕРОВ"
+    ],
+    "b": "1982-10-16",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d497fdc767f9e413c6db4ce3",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16723",
+    "t": "i",
+    "n": "Ivan Vladimirovich SHUMAKOV",
+    "a": [
+     "Иван Владимирович ШУМАКОВ"
+    ],
+    "b": "1985-08-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "f90f7abdb8a5349185715223",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16727",
+    "t": "i",
+    "n": "Ivan Petrovich PAVLICHENKO",
+    "a": [
+     "Иван Петрович ПАВЛИЧЕНКО",
+     "Iван Петрович ПАВЛIЧЕНКО"
+    ],
+    "b": "1988-09-15",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "020f3c5da0f3335ba961779b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16730",
+    "t": "i",
+    "n": "Oleg Aleksandrovich SLYUSARENKO",
+    "a": [
+     "Олег Александрович СЛЮСАРЕНКО"
+    ],
+    "b": "1967-06-11",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "fe732368c71e15b984c08050",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16742",
+    "t": "i",
+    "n": "Oleg Viktorovich NOVITSKY",
+    "a": [
+     "Олег Викторович НОВИЦКИЙ"
+    ],
+    "b": "1971-10-12",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4464a2e8a8b4ba4317ef2373",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16743",
+    "t": "i",
+    "n": "Aleksandr Vladimirovich TUROV",
+    "a": [
+     "Александр Владимирович ТУРОВ"
+    ],
+    "b": "1959-06-28",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c7ee3b2ea0c3bb9ad3052ee7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16745",
+    "t": "i",
+    "n": "Igor Grigoryevich SHCHEPELIN",
+    "a": [
+     "Игорь Григорьевич ЩЕПЕЛИН"
+    ],
+    "b": "1969-07-27",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0f6cbab2e481782fa098ee84",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16791",
+    "t": "i",
+    "n": "Nikolai Olegovich SYTOV",
+    "a": [
+     "Николай Олегович СЫТОВ"
+    ],
+    "b": "1979-09-03",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "72fe23d7d84a94e9726b38d5",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16792",
+    "t": "i",
+    "n": "Nikolai Georgievich POPOV",
+    "a": [
+     "Николай Георгиевич ПОПОВ"
+    ],
+    "b": "1977-04-03",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "633e32be8cd06aabedeb92e2",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.16793",
+    "t": "i",
+    "n": "Nikolai Aleksandrovich NOVIKOV",
+    "a": [
+     "Николай Александрович НОВИКОВ"
+    ],
+    "b": "1988-10-26",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-10-12",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "96f53c0bfa712fa1e63bd354",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17630.8",
+    "t": "e",
+    "n": "NoName05716",
+    "a": [
+     "NoName057",
+     "Nnm05716",
+     "05716nnm",
+     "NoName057(16)"
+    ],
+    "b": "",
+    "p": "CYB",
+    "x": [],
+    "c": "",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "313dcf2a0a9bb2a6970eff7b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17649",
+    "t": "i",
+    "n": "5 Segond",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b14f80d0820fc31ad2948767",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17650",
+    "t": "i",
+    "n": "400 Mawozo",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3f55a56b989e84e91f3e50e6",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17651",
+    "t": "i",
+    "n": "Gran Ravine",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c80635c41c440d2d1254e9ae",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17652",
+    "t": "i",
+    "n": "Krazé Baryè",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "9d7ad9ad4df869da04854bbe",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17657",
+    "t": "i",
+    "n": "Joint Stock Company ABS ZEIM Automation",
+    "a": [
+     "JSC ABS ZEIM Automation",
+     "Акционерное общество АБС ЗЭИМ Автоматизация"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "2128006240(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:12.8.1992.)",
+     "1022101130314(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0c83a62d66bd51ae72b58e3e",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17658",
+    "t": "i",
+    "n": "Open Joint Stock Company All-Russian Scientific Research, Design and Technological Institute of Relay Construction with pilot production",
+    "a": [
+     "JSC VNIIR",
+     "Открытое акционерное общество Всероссийский научно-исследовательский, проектно-конструкторский и технологический институт релестроения с опытным производством",
+     "АО Вниир"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "2128001516(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:19.6.1996.)",
+     "1022101131580(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "8f8b4042143da54922f5a669",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17659",
+    "t": "i",
+    "n": "Irina Vladimirovna KHARISOVA",
+    "a": [
+     "Ирина Владимировна ХАРИСОВА"
+    ],
+    "b": "1980-01-20",
+    "p": "UKR",
+    "x": [
+     "771412568133(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "8b833b8c74848b4aa79cc240",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17660",
+    "t": "i",
+    "n": "Limited Liability Company Asset Automation",
+    "a": [
+     "LLC Asset Automation",
+     "LLC Scientific and Production Enterprise ABS Electro",
+     "LLC NPP ABS Electro",
+     "ABS Electro Group",
+     "Общество с ограниченной ответственностью Эссет Автоматизация"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "2130102938(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:27.4.2012.)",
+     "1122130005502(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6bf11be9742cef7a81ce4174",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17661",
+    "t": "i",
+    "n": "Joint Stock Company Sokol Asset",
+    "a": [
+     "JSC Sokol Asset",
+     "JSC Sokol Essets",
+     "Акционерное общество Сокол Эссет"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "9710112971(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:11.4.2023.)",
+     "1237700271423(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "38c669fb8dc4a8ae36a53583",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.17662",
+    "t": "i",
+    "n": "Limited Liability Company Asset Electro",
+    "a": [
+     "LLC Asset Electro",
+     "LLC Esset Electro",
+     "LLC NPP ABS Electro",
+     "Общество с ограниченной ответственностью Эссет Электро"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7710911530(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:23.4.2012)",
+     "1127746315762(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "ce895dcce63ce23bec5b1f15",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19627",
+    "t": "i",
+    "n": "Oleg Igorevich FISHELEV",
+    "a": [],
+    "b": "1986-11-18",
+    "p": "UKR",
+    "x": [
+     "668501138190(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6412f9b5b09706b9d3e83c14",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19628",
+    "t": "i",
+    "n": "Pavel NIKITIN",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4d93921b88e5f34dc580fc34",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19629",
+    "t": "i",
+    "n": "Oleg Nikolaevich YEVTUSHENKO",
+    "a": [
+     "Олег Николаевич ЕВТУШЕНКО"
+    ],
+    "b": "1975-11-09",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "e469a5b4b57dca4b0645d2a5",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19630",
+    "t": "i",
+    "n": "LLC Izovac",
+    "a": [
+     "ТАА Iзавак",
+     "ООО Изовак"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "100133538(regnumber-RegistrationNumber)(Placeofregistration:RepublicofBelarus.Dateofregistration:25.2.1992.)"
+    ],
+    "c": "BELARUS",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "03c0aec49af2c0b17e118e9f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19631",
+    "t": "i",
+    "n": "LLC Engineering Group",
+    "a": [
+     "Inzhiniring Grupp OOO",
+     "OOO Izovak Engineering",
+     "ООО Инжиниринг Групп"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7708387990(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:16.9.2020.)",
+     "1207700340759(regnumber-RegistrationNumber)",
+     "770401001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "ef726675ae5df64aed25c519",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19632",
+    "t": "i",
+    "n": "JSC Research Institute of Technical Systems Sinvent",
+    "a": [
+     "JSC Research Institute of Transport Systems Sinvent",
+     "JSC Scientific Research Institute of Technical Systems Synvent",
+     "NIITS Sinvent",
+     "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+     "АО НИИТС Синвент"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7806016672(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:21.2.1994.)",
+     "781001001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "1044e91c7c3e0283c6b2f756",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19633",
+    "t": "i",
+    "n": "ERA Military Innovation Technopolis",
+    "a": [
+     "FGAU VIT ERA",
+     "VIT ERA FSAI",
+     "Военный Инновационный Техноролис ЭРА",
+     "Техноролис ЭРА",
+     "ФГАУ ВИТ ЭРА"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "2539025440(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:22.1.2003)",
+     "1032502119715(regnumber-RegistrationNumber)",
+     "230101001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0be13cfdef69811addefc9d8",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19634",
+    "t": "i",
+    "n": "JSC Lavochkin Research and Production Association",
+    "a": [
+     "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
+     "JSC NPO LAVOCHKINA",
+     "NPO Lavochkin",
+     "Lavochkin Association",
+     "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
+     "АО НПО ЛАВОЧКИНА",
+     "Ассоциация Лавочкина"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5047196566(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:5.4.2017.)",
+     "1175029009363(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cfc451ccc690e95cedb12766",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19635",
+    "t": "i",
+    "n": "JSC Research and Production Enterprise Zvukotekhnika",
+    "a": [
+     "JSC NPP Zvukotekhnika",
+     "JSC NPP Zvukotechnika",
+     "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
+     "АО НПП Звукотехника"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "3307011706(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:28.6.2002.)",
+     "333401001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "97ebce87ba9d776cfe9aba4c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19636",
+    "t": "i",
+    "n": "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+    "a": [
+     "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+     "FGUP 18 TsNII MO RF",
+     "FSUE 18 Central Research Institute",
+     "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
+     "ФГУП 18 ЦНИИ МО РФ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7720090314(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:8.8.1934;30.1.2003.)",
+     "772001001(taxid-Taxidentificationnumber)",
+     "1037700091736(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "ac2a0cafc57cd7b2a6b03306",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19637",
+    "t": "i",
+    "n": "CJSC Gefest and T",
+    "a": [
+     "CJSC GEFEST I T",
+     "ЗАО Гефест и Т"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5013013165(taxid-Taxidentificationnumber)(Dateofregistration:3.3.1992.Placeofregistration:RussianFederation.)",
+     "504001001(taxid-Taxidentificationnumber)",
+     "1025001628630(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cc3fea5af788eb5d4002e0f1",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19638",
+    "t": "i",
+    "n": "JSC Research Institute of Precision Instruments NII TP",
+    "a": [
+     "АО НИИ ТП"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "bbbb480da165fbad14ce7569",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19639",
+    "t": "i",
+    "n": "Xinxiang Richful Lubricant Additive Company",
+    "a": [
+     "Xinxiang Ruifeng New Materials Co., Ltd",
+     "瑞丰新材"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "CHINA",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "dd737166f23dc178c329155c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19640",
+    "t": "i",
+    "n": "Limited Liability Company Izhevsk Aviation Plant",
+    "a": [
+     "LLC Izhevsk Aviation Plant",
+     "LLC IAZ",
+     "LLC Izhevsk Aircraft Plant",
+     "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
+     "ООО ИАЗ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1841109463(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:8.2.2023.)",
+     "1231800002609(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "7fa616aa7c66960b0408fbbf",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19641",
+    "t": "i",
+    "n": "Limited Liability Company TKH-Invest",
+    "a": [
+     "LLC TKH-Invest",
+     "Общество с ограниченной ответственностью ТКХ-Инвест"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7736666723(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:1.11.2013.)",
+     "5137746019989(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "1a76bcedec878c1422c72fe1",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19642",
+    "t": "i",
+    "n": "Shenzhen Minghuaxin",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "595753136a1b7eb3c725b798",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19643",
+    "t": "i",
+    "n": "Nord Axis Ltd",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "14748199(regnumber-RegistrationNumber)(Placeofregistration:HongKong,People’sRepublicofChina..Dateofregistration:December2022.)"
+    ],
+    "c": "CHINA",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4350a267fcc3629bcd0da399",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19644",
+    "t": "i",
+    "n": "Limited Liability Company Lukoil-Western Siberia",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5147094(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "22ac09df4e11dfe39803d8b7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19645",
+    "t": "i",
+    "n": "Bekhan Ibrahimovich OZDOYEV",
+    "a": [
+     "Бекхан Ибрагимович ОЗДОЕВ"
+    ],
+    "b": "1972-09-28",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3d8f2851fbf2bca3dc300622",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19646",
+    "t": "i",
+    "n": "Vasiliy Nikolaevich TIKMENOV",
+    "a": [
+     "Василий Николаевич ТИКМЕНОВ"
+    ],
+    "b": "1950-10-06",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "6507e228ee1efd0e8688bb0b",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19647",
+    "t": "i",
+    "n": "Maxim Sergeevich VAKSTEIN",
+    "a": [
+     "Максим Сергеевич ВАКШТЕЙН"
+    ],
+    "b": "1980-08-26",
+    "p": "UKR",
+    "x": [
+     "672700855501(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "fac505b98ba1bbdf434a970e",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19648",
+    "t": "i",
+    "n": "Tahir GARAYEV",
+    "a": [
+     "Takhir Harayev"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "SWITZERLAND",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "284aa4f69a1a7c5e6c82c7a7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19649",
+    "t": "i",
+    "n": "Orchid Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0013015(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "a9b58ad1a07c1e7edaf8e0a5",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19650",
+    "t": "i",
+    "n": "Aleksei Lvovich RAKHMANOV",
+    "a": [
+     "Алексей Львович РАХМАНОВ"
+    ],
+    "b": "1964-07-18",
+    "p": "UKR",
+    "x": [
+     "525900723537(taxid-Taxidentificationnumber)"
+    ],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "69084c6501889f18e2f3e770",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19651",
+    "t": "i",
+    "n": "Konstantin Valerievych ROGACH",
+    "a": [
+     "Konstantin Valerievich ROGACH",
+     "Konstantin Valerijevič ROGAČ",
+     "Константин Валериевич РОГАЧ"
+    ],
+    "b": "1979-10-13",
+    "p": "UKR",
+    "x": [
+     "767782168(passport-Nationalpassport)",
+     "37456882(passport-Nationalpassport)",
+     "765305838(passport-Nationalpassport)"
+    ],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "488187276b3824071a9f882f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19652",
+    "t": "i",
+    "n": "Transbunker-Novo Company Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5183861(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "599c872191180ce6d3977746",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19653",
+    "t": "i",
+    "n": "Valkur LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5700831(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "430eb4615ddd8166009abfe0",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19654",
+    "t": "i",
+    "n": "Volga Oil Shipping Company",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5658026(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "b2dc1ef710b2c7d7fcc55745",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19655",
+    "t": "i",
+    "n": "Limited Liability Company ASFPV",
+    "a": [
+     "LLC ASFPV",
+     "Общество с Ограниченной Ответственностью АСФПВ",
+     "ООО АСФПВ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7804705606(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:24.11.2023.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "da1d1e17c7ad3ba222a8170c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19656",
+    "t": "i",
+    "n": "Limited Liability Company Dilmas",
+    "a": [
+     "ООО ДИЛМАС"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5545171(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "9611f15291b029bf8ed00882",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19657",
+    "t": "i",
+    "n": "Limited Liability Company MORSKOY STANDARD",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5371527(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "c3b0e23734b6739aefe8e1ef",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19658",
+    "t": "i",
+    "n": "Moonstone Maritime Corporation",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "LIBERIA",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cf08127d560868408a919124",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19659",
+    "t": "i",
+    "n": "Trans KA Tankers Management Company Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1509747(imo-IMO(vesselidentification))"
+    ],
+    "c": "TURKEY",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "8292f800853daa9435c0158a",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19660",
+    "t": "i",
+    "n": "Albatross Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0156598(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3fce1f951c4d21e4d3db036d",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19661",
+    "t": "i",
+    "n": "Dreamer Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0032244(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "19a1452e739489f062ec201a",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19662",
+    "t": "i",
+    "n": "EMT Gemi İşletmeciliği AS",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0115002(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNKNOWN",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0b5468c424104df0913c9d2c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19663",
+    "t": "i",
+    "n": "ESEA Venture Shipping Management LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "6472902(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "838c530ad6010af7c29ed587",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19664",
+    "t": "i",
+    "n": "Global Ship Solutions LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0025707(imo-IMO(vesselidentification))"
+    ],
+    "c": "AZERBAIJAN",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "0b028b95deee6b52ceac19a9",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19665",
+    "t": "i",
+    "n": "Glory Shipping HK Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0082952(imo-IMO(vesselidentification))"
+    ],
+    "c": "HONG KONG",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "8cc60e6fc0f55fae7c19cd0e",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19666",
+    "t": "i",
+    "n": "Limited Liability Company KONTUR SPB",
+    "a": [
+     "Общество с Ограниченной Ответственностью КОНТУР СПБ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1991146(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "affb1cccd11eb12e739e1c60",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19667",
+    "t": "i",
+    "n": "Limited Liability Company Kord-Bunker",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5793484(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "f8b41332921e4f562925f375",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19668",
+    "t": "i",
+    "n": "LLC Morskoy Standart-Bunker",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5901309(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "05b46f6018002edbbc7e6ae7",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19669",
+    "t": "i",
+    "n": "OOO Sea Engineering Limited",
+    "a": [
+     "OOO Si Inzhenering"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5103516(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "4479b6d0fc120e248c4acc0c",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19670",
+    "t": "i",
+    "n": "East Gemi İşletmeciliği AS",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0026325(imo-IMO(vesselidentification))"
+    ],
+    "c": "TURKEY",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "d5728ce5827a5f502653a8de",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19671",
+    "t": "i",
+    "n": "Limited Liability Company KORD COMPANY",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5705072(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "76d682b1be9e1679b98d2551",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19672",
+    "t": "i",
+    "n": "Joint Stock Company Elekond",
+    "a": [
+     "JSC Elekond",
+     "JSC Elecond",
+     "АО Элеконд"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1827003592(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:10.2.1993.)",
+     "183801001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION, UNKNOWN",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "12fa5729735065bf893e8471",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19673",
+    "t": "i",
+    "n": "JSC Serpukhov Plant Metallist",
+    "a": [
+     "JSC Serpukovsky Plant Metallist",
+     "JSC Serpukhovsky Zavod Metallist",
+     "АО Серпуховский Завод Металлист"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5043012881(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:25.7.2002.)",
+     "504301001(taxid-Taxidentificationnumber)",
+     "1025005598155(regnumber-RegistrationNumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "33ac4b693860e4077ce0c3b1",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19674",
+    "t": "i",
+    "n": "Foundation for Advanced Studies",
+    "a": [
+     "Foundation for Advanced Research",
+     "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
+     "Фонд Перспективных Исследований"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1127799026596(regnumber-RegistrationNumber)(Placeofregistration:RussianFederation.Dateofregistration:21.12.2012)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "49dd282aaf5fc078d4fe640e",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19675",
+    "t": "i",
+    "n": "Rustakt LLC",
+    "a": [
+     "ООО РУСТАКТ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "9703074147(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "97b90b8d25c0d19ab729a9e3",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19676",
+    "t": "i",
+    "n": "Association League for Assistance to Defence Enterprises",
+    "a": [
+     "Ассоциация Лига Содействия Оборонным Предприятиям"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "cdabf0e7119b2962bccef556",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19677",
+    "t": "i",
+    "n": "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev",
+    "a": [
+     "JSC EOKB Signal named after A.I. Glukharev",
+     "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
+     "АО ЭОКБ Сигнал им. А.И. Глухарева"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "6449013609(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:13.11.2002.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "74f44ccd0be6d4fe44050793",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19678",
+    "t": "i",
+    "n": "LLC IONOS",
+    "a": [
+     "ООО ИОНОС"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "6168719068(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:25.8.2014.)",
+     "1146196001621(regnumber-RegistrationNumber)",
+     "610101001(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "a4f8fac0ff6e240c33234e85",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19679",
+    "t": "i",
+    "n": "Alacritas Shipping FZE",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0044101(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "3b72481b2ccdefa33a04e87a",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19680",
+    "t": "i",
+    "n": "Limited Liability Company GAZPROMNEFT SHIPPING",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5438351(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "7f5f3ad84eba8467f730b0ed",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19699",
+    "t": "i",
+    "n": "Mustafa Moin AYASH",
+    "a": [
+     "مصطفى معين عياش",
+     "Mustafa Moen AYYASH",
+     "Mustafa AIASH"
+    ],
+    "b": "1992-09-18",
+    "p": "HAM",
+    "x": [
+     "6080310(passport-Nationalpassport)(PalestinianPassport)",
+     "6214861(passport-Nationalpassport)(PalestinianPassport)",
+     "K1518177(refugeecardid-RefugeeTravelDocument)(AustrianRefugeeTravelDocument)"
+    ],
+    "c": "",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "522be41ba5a5060da81fed7f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19700",
+    "t": "i",
+    "n": "Gaza Now",
+    "a": [
+     "غزة الآن"
+    ],
+    "b": "",
+    "p": "HAM",
+    "x": [],
+    "c": "",
+    "l": "2026-11-16",
+    "d": "2026-12-07",
+    "op": "add",
+    "f": "2026-12-07"
+   }
+  },
+  {
+   "event_id": "947f1b6ecebdb6c8df3f1d09",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.13342.93",
+    "t": "e",
+    "n": "Baz Gran Grif",
+    "a": [
+     "Savien gang",
+     "Gran Grif de Savien",
+     "GRAN GRIF"
+    ],
+    "b": "",
+    "p": "HTI",
+    "x": [],
+    "c": "HAITI",
+    "l": "2025-07-08",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "6c660f1117abfcda0b36c7be",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.13343.92",
+    "t": "e",
+    "n": "G-People",
+    "a": [
+     "G-Pèp",
+     "Fòs Revolisyonè G9 an Fanmi e Alye",
+     "The Revolutionary Forces of the G9 Family and Allies",
+     "G9 Fanmi e Alye",
+     "G9 Family and Allies",
+     "G-9",
+     "Living Together",
+     "VIV ANSANM"
+    ],
+    "b": "",
+    "p": "HTI",
+    "x": [],
+    "c": "HAITI",
+    "l": "2025-07-08",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "473fe5fa10c1de8196ded059",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.13853.9",
+    "t": "i",
+    "n": "Kempes Sanon",
+    "a": [],
+    "b": "",
+    "p": "HTI",
+    "x": [],
+    "c": "",
+    "l": "2025-10-17",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "7c1052baad8fd3f8a35b34f9",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.14252.41",
+    "t": "i",
+    "n": "Hajji Hamid",
+    "a": [
+     "Sami al-Ajuz",
+     "Mustafa Adnan al-Azeez",
+     "ﻣﺻطﻔﻰ ﻋدﻧﺎن اﻟﻌزﯾز",
+     "Mustafa Adnan al-Aziz",
+     "ﺳﺎﻣﻲ ﺟﺎﺳم ﻣﺣﻣد ﺟﻌﺎطﺔ اﻟﺟﺑوري",
+     "Sami Jasim Muhammad Jaata Al-Jaburi"
+    ],
+    "b": "1974-07-01",
+    "p": "TAQA",
+    "x": [
+     "4118(residentperm-Resident&apos;sPermit)(on2019-01-15)(TurkishResidencyCard)",
+     "9080002892(id-Nationalidentificationcard)(mother’snameDahiyahal-Mulhim,DOB:1Jan.1973,POB:AlbuKamal,Syria)"
+    ],
+    "c": "IRAQ",
+    "l": "2026-03-26",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "643cca966ce548363977607d",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.14253.40",
+    "t": "i",
+    "n": "ABU OMAR AL SARRAF",
+    "a": [
+     "عبد الحميد سالم إبراهيم بروكان الخاتوني",
+     "Abd El Hamid Salim Ibrahim Brukan al-Khatouniv"
+    ],
+    "b": "1970-09-01",
+    "p": "TAQA",
+    "x": [],
+    "c": "IRAQ",
+    "l": "2026-03-26",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "e4e98dd2f2b32e0c908a547f",
+   "observed_at": "2026-12-07T22:59Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.14280.47",
+    "t": "i",
+    "n": "HAMIDAH",
+    "a": [
+     "HAMIDA",
+     "NABAGGAKA",
+     "NABAGGALA",
+     "حميدة ناباجالا",
+     "HAMIDAH NABAGALA"
+    ],
+    "b": "1996-03-09",
+    "p": "TAQA",
+    "x": [
+     "A00044599(passport-Nationalpassport)(validto2029-03-19)"
+    ],
+    "c": "CONGO, Democratic Republic of (was Zaire)",
+    "l": "2026-03-30",
+    "d": "2026-12-07",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
