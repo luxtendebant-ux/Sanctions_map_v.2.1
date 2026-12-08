@@ -7,14 +7,14 @@ import subprocess
 import tomllib
 from zoneinfo import ZoneInfo
 
-RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1;BYMINUTE=0'
+RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=0;BYMINUTE=0'
 ZONE=ZoneInfo('Europe/Amsterdam')
 
 def next_nominal(now):
     local=now.astimezone(ZONE)
     day=local.date()
     while True:
-        candidate=dt.datetime.combine(day,dt.time(1),ZONE)
+        candidate=dt.datetime.combine(day,dt.time(0),ZONE)
         if candidate>local and candidate.weekday()<5:
             return candidate
         day+=dt.timedelta(days=1)
@@ -31,7 +31,7 @@ def inspect(root,codex_home,owner=None,now=None):
         schedules[aid]={'status':data.get('status'),'rrule':data.get('rrule')}
         if aid=='2-1':
             if data.get('status')!='ACTIVE' or data.get('rrule')!=RULE:
-                issues.append('weekday_0100_schedule_mismatch')
+                issues.append('weekday_0000_schedule_mismatch')
         elif data.get('status')!='PAUSED':
             issues.append('duplicate_model_schedule_active:'+aid)
     lease_path=root/'.codex/project-run.lock'
