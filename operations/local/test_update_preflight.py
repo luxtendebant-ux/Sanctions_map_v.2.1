@@ -1,6 +1,9 @@
 import datetime as dt
+import json
+from pathlib import Path
+import tempfile
 import unittest
-from update_preflight import ZONE,next_nominal
+from update_preflight import ZONE,next_nominal,project_automations
 
 class CalendarTests(unittest.TestCase):
     def test_friday_after_release_skips_weekend(self):
@@ -20,5 +23,20 @@ class CalendarTests(unittest.TestCase):
 
     def test_after_midnight_rolls_to_next_weekday(self):
         self.assertEqual(next_nominal(dt.datetime(2026,12,7,0,1,tzinfo=ZONE)).isoformat(),'2026-12-08T00:00:00+01:00')
+
+    def test_project_automations_only_returns_matching_workspace(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp);root=base/'project';other=base/'other';home=base/'home'
+            for aid,cwd in [('2-1',root),('unrelated',other)]:
+                path=home/'automations'/aid/'automation.toml';path.parent.mkdir(parents=True)
+                path.write_text(f'id = {json.dumps(aid)}\nstatus = "ACTIVE"\nrrule = "test"\ncwds = [{json.dumps(str(cwd))}]\n',encoding='utf-8')
+            self.assertEqual(set(project_automations(root,home)),{'2-1'})
+
+    def test_project_automations_includes_unexpected_active_schedule(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base=Path(tmp);root=base/'project';home=base/'home';aid='extra-writer'
+            path=home/'automations'/aid/'automation.toml';path.parent.mkdir(parents=True)
+            path.write_text(f'id = {json.dumps(aid)}\nstatus = "ACTIVE"\nrrule = "test"\ncwds = [{json.dumps(str(root))}]\n',encoding='utf-8')
+            self.assertEqual(project_automations(root,home)[aid]['status'],'ACTIVE')
 
 if __name__=='__main__':unittest.main()

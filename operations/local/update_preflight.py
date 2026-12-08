@@ -9,6 +9,7 @@ from zoneinfo import ZoneInfo
 
 RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=0;BYMINUTE=0'
 ZONE=ZoneInfo('Europe/Amsterdam')
+EXPECTED_AUTOMATIONS={'2-1','weekday-compliance-map-update','automation-2'}
 
 def next_nominal(now):
     local=now.astimezone(ZONE)
@@ -19,21 +20,40 @@ def next_nominal(now):
             return candidate
         day+=dt.timedelta(days=1)
 
+def project_automations(root,codex_home):
+    root_key=str(root.resolve()).casefold()
+    schedules={}
+    automation_root=codex_home/'automations'
+    if not automation_root.exists():
+        return schedules
+    for path in sorted(automation_root.glob('*/automation.toml')):
+        try:
+            data=tomllib.loads(path.read_text(encoding='utf-8-sig'))
+        except (OSError,tomllib.TOMLDecodeError):
+            continue
+        cwd_keys={str(Path(value).resolve()).casefold() for value in data.get('cwds',[])}
+        if root_key not in cwd_keys:
+            continue
+        aid=str(data.get('id') or path.parent.name)
+        schedules[aid]={'status':data.get('status'),'rrule':data.get('rrule')}
+    return schedules
+
 def inspect(root,codex_home,owner=None,now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     issues=[]
-    schedules={}
+    schedules=project_automations(root,codex_home)
     for aid in ['2-1','weekday-compliance-map-update','automation-2']:
-        path=codex_home/'automations'/aid/'automation.toml'
-        if not path.exists():
+        schedule=schedules.get(aid)
+        if not schedule:
             issues.append('missing_automation:'+aid);continue
-        data=tomllib.loads(path.read_text(encoding='utf-8-sig'))
-        schedules[aid]={'status':data.get('status'),'rrule':data.get('rrule')}
         if aid=='2-1':
-            if data.get('status')!='ACTIVE' or data.get('rrule')!=RULE:
+            if schedule.get('status')!='ACTIVE' or schedule.get('rrule')!=RULE:
                 issues.append('weekday_0000_schedule_mismatch')
-        elif data.get('status')!='PAUSED':
+        elif schedule.get('status')!='PAUSED':
             issues.append('duplicate_model_schedule_active:'+aid)
+    for aid,schedule in schedules.items():
+        if aid not in EXPECTED_AUTOMATIONS and schedule.get('status')=='ACTIVE':
+            issues.append('unexpected_project_automation_active:'+aid)
     lease_path=root/'.codex/project-run.lock'
     try:
         lease=json.loads(lease_path.read_text(encoding='utf-8-sig')) if lease_path.exists() else None
