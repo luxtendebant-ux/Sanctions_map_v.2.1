@@ -45432,6 +45432,800 @@
     "op": "add",
     "f": "2026-12-08"
    }
+  },
+  {
+   "event_id": "3a49935948be76bf17385899",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59310",
+    "t": "e",
+    "n": "SAPPHIRE MARITIME LTD",
+    "a": [
+     "SAPPHIRE MARITIME LIMITED"
+    ],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "0049662"
+    ],
+    "c": "Seychelles",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "14b4649649319daa314e801a",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59311",
+    "t": "i",
+    "n": "IVANOV, Mykhailo",
+    "a": [
+     "IVANOV, Mykhailo Igorevich"
+    ],
+    "b": "1977-06-05",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "6394b9bdbdf2fb2276dff1f2",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59312",
+    "t": "v",
+    "n": "HAO FAN",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "9258167",
+     "350888000"
+    ],
+    "c": "",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "fbefd578e14bfbda1f4ce318",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59314",
+    "t": "e",
+    "n": "POWERFUL SUPER LIMITED",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "6191449",
+     "0028620",
+     "72306220"
+    ],
+    "c": "China, Virgin Islands, British",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "6dfd6707b30860ef94311770",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59315",
+    "t": "e",
+    "n": "ZINGER SHIPPING LLC FZ",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "b0746b95bbf546ca4b96d3ca",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59316",
+    "t": "v",
+    "n": "SALUTE LEGEND",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "9174622",
+     "477017500"
+    ],
+    "c": "",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "55938d4861a6ebe3b45ac868",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59317",
+    "t": "e",
+    "n": "ALLIED CHARTERING S.A.",
+    "a": [],
+    "b": "",
+    "p": "SDGT, IFSR",
+    "x": [],
+    "c": "Greece, Marshall Islands",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "9208d8f9b46034a9c5ada4b0",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59318",
+    "t": "i",
+    "n": "KUZNETSOV, Oleksii",
+    "a": [],
+    "b": "2001-02-27",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "43ce7d943a2cb7e89b4a834b",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59322",
+    "t": "i",
+    "n": "ROMANOVSCAIA, Ludmila",
+    "a": [],
+    "b": "1958-01-07",
+    "p": "IRAN-EO13902",
+    "x": [
+     "2234795"
+    ],
+    "c": "Moldova",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "3f87cb97d3dd4a2abca3e47a",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59325",
+    "t": "e",
+    "n": "MRK SHIPMANAGEMENT SRL",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "1022600029578"
+    ],
+    "c": "Moldova",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "f11113e1f9df916e5b5d7006",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59326",
+    "t": "i",
+    "n": "BARANSKYI, Viktor",
+    "a": [
+     "BARANSKY, Viktor Sergeevich",
+     "BARANSKY, Victor Sergeevich"
+    ],
+    "b": "1985-05-07",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "Russia, United Arab Emirates",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "0de5d5a0b487ba769814edf1",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59328",
+    "t": "e",
+    "n": "EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "202125157"
+    ],
+    "c": "Singapore",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "cf76684817e77dadcbe73825",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59329",
+    "t": "i",
+    "n": "STERGIOPOULOS, Alexandros",
+    "a": [],
+    "b": "1980-11-04",
+    "p": "SDGT",
+    "x": [],
+    "c": "Greece",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "2c68298a7c9ca68e8499732c",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59330",
+    "t": "e",
+    "n": "ZOLOS SHIPPING SRL",
+    "a": [
+     "ZOLOS MARITIME"
+    ],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "1023600020550"
+    ],
+    "c": "Moldova",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "1a00ac7a33b5997311b695cf",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59332",
+    "t": "i",
+    "n": "SAMSON, Alina",
+    "a": [
+     "ROMANOVSCAIA, Alina"
+    ],
+    "b": "1979-07-13",
+    "p": "IRAN-EO13902",
+    "x": [
+     "1181027"
+    ],
+    "c": "Moldova",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "9514d42d26d6a869b1b62101",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59334",
+    "t": "e",
+    "n": "OCEAN WIND SHIPPING LTD",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "Marshall Islands",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "25fac00906d10b3b5b3bbbc9",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59335",
+    "t": "i",
+    "n": "FLOURIS, Ioannis",
+    "a": [],
+    "b": "1987-03-09",
+    "p": "SDGT",
+    "x": [
+     "3918068"
+    ],
+    "c": "Greece",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "e81ea95a2951b1d3cf22779c",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59338",
+    "t": "i",
+    "n": "HAMED, Karim Mohamed Osman",
+    "a": [
+     "HAMID, Karim Muhammad Uthman"
+    ],
+    "b": "1982-02-13",
+    "p": "SDGT",
+    "x": [
+     "41077016"
+    ],
+    "c": "Greece",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "60c0d543559139f60b306d66",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59339",
+    "t": "i",
+    "n": "CHRISTOFORIDI, Labrini",
+    "a": [
+     "CHRISTOFORIDI, Lamprini"
+    ],
+    "b": "1998-08-04",
+    "p": "SDGT",
+    "x": [
+     "1038697"
+    ],
+    "c": "Greece",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "da71fff8b67f7eb88d9fbf18",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59340",
+    "t": "e",
+    "n": "ARADAS ENERGY FZCO",
+    "a": [
+     "ARADAS ENERGY DMCC"
+    ],
+    "b": "",
+    "p": "SDGT",
+    "x": [],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "5f25f2e3ae1326ffd15a0a9b",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59341",
+    "t": "e",
+    "n": "AMSTRAD MARITIME LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "14914c5a320986dd1073a6e5",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59342",
+    "t": "i",
+    "n": "IALAIA, Ariadne",
+    "a": [
+     "IALAIA, Arina"
+    ],
+    "b": "1997-12-02",
+    "p": "SDGT",
+    "x": [
+     "5659979"
+    ],
+    "c": "Greece",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "4c48a371d95de1cca7e8f980",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59343",
+    "t": "e",
+    "n": "DOMINION SHIP SERVICES LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "342ef7031e833ec5492fe3b0",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59344",
+    "t": "e",
+    "n": "EVERLOADING LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "9b33cdb62f7eb576470b58cf",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59345",
+    "t": "e",
+    "n": "OLIMA SHIP SERVICES LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "bd679bef7992add6942a20f3",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59346",
+    "t": "i",
+    "n": "AVERIN, Kirill Vladimirovich",
+    "a": [],
+    "b": "1992-05-29",
+    "p": "SDGT",
+    "x": [],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "e09f233aab91d19af3c1f1d1",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59347",
+    "t": "e",
+    "n": "PORTO SHIPPING LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "48cc9710ceb029a9506c5c70",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59348",
+    "t": "e",
+    "n": "PROGRESSIVE TANKERS LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "8ed4d9bfe9c2e74c0c15aa4f",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59350",
+    "t": "e",
+    "n": "SELMA SHIPPING LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "1637dfd7996ce01f01b3638f",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59351",
+    "t": "e",
+    "n": "NAEMA TRADING LP",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "ca4af2cfe54f1b200095e461",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59354",
+    "t": "e",
+    "n": "VICTORIA SHIPPING VENTURES LLC FZ",
+    "a": [],
+    "b": "",
+    "p": "SDGT",
+    "x": [],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "5f8b743f58da17b75bd12f58",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59355",
+    "t": "e",
+    "n": "AMSTRAD MARITIME CO., LIMITED",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "74918481"
+    ],
+    "c": "China",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "bfb1238af460eb8ea4cc5e55",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59356",
+    "t": "e",
+    "n": "SYNC SOLUTION, SRL",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13902",
+    "x": [
+     "1026600002656"
+    ],
+    "c": "Moldova",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "b6cf676df6c63c115f50e002",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59357",
+    "t": "e",
+    "n": "BUREVESTMARIN LLC",
+    "a": [],
+    "b": "",
+    "p": "SDGT",
+    "x": [
+     "6200015453",
+     "1256200004697"
+    ],
+    "c": "Russia",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
+  },
+  {
+   "event_id": "c7eba7afb1e39741ec62ee40",
+   "observed_at": "2026-12-08T21:27Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59359",
+    "t": "e",
+    "n": "LAKAN PRISON",
+    "a": [
+     "RASHT CENTRAL PRISON",
+     "LAKAN RASHT PRISON"
+    ],
+    "b": "",
+    "p": "CAATSA - IRAN",
+    "x": [],
+    "c": "Iran",
+    "l": "",
+    "d": "2026-12-08",
+    "op": "add",
+    "f": "2026-12-08"
+   }
   }
  ]
 }
