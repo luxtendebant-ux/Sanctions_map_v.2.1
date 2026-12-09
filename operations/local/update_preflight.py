@@ -3,6 +3,7 @@ import argparse
 import datetime as dt
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import tomllib
 from zoneinfo import ZoneInfo
@@ -38,6 +39,13 @@ def project_automations(root,codex_home):
         schedules[aid]={'status':data.get('status'),'rrule':data.get('rrule')}
     return schedules
 
+def resolve_runtime(runtime,key):
+    configured=runtime.get(key)
+    if configured and Path(configured).is_file():
+        return configured
+    discovered=shutil.which(key)
+    return discovered if discovered and Path(discovered).is_file() else None
+
 def inspect(root,codex_home,owner=None,now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     issues=[]
@@ -62,8 +70,10 @@ def inspect(root,codex_home,owner=None,now=None):
         lease={'owner':'invalid_state'};issues.append('project_lease_invalid')
     runtime_path=root/'.codex/runtime-paths.json'
     runtime=json.loads(runtime_path.read_text(encoding='utf-8-sig')) if runtime_path.exists() else {}
+    resolved_runtime={}
     for key in ['python','node','codex','git']:
-        if not runtime.get(key) or not Path(runtime[key]).is_file():issues.append('runtime_missing:'+key)
+        resolved_runtime[key]=resolve_runtime(runtime,key)
+        if not resolved_runtime[key]:issues.append('runtime_missing:'+key)
     repo=root/'repo-remote'
     try:
         counts=subprocess.run([runtime.get('git','git'),'-C',str(repo),'rev-list','--left-right','--count','HEAD...origin/main'],capture_output=True,text=True,timeout=10,check=True).stdout.split()
@@ -74,6 +84,7 @@ def inspect(root,codex_home,owner=None,now=None):
     return {'schema':'cm21-update-preflight/1','checked_at':now.astimezone(ZONE).isoformat(timespec='seconds'),
             'timezone':'Europe/Amsterdam','next_nominal':next_nominal(now).isoformat(),
             'ready':not issues,'issues':issues,'schedules':schedules,'git':git,
+            'runtime_resolved':resolved_runtime,
             'lease_owner':lease.get('owner') if lease else None,
             'legal_review_performed':False,'automatic_lease_reclaim':False}
 

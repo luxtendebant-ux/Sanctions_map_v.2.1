@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -53,11 +54,13 @@ def check(root,checked_at,atomic):
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:feeds=dict(pool.map(fetch,FEEDS.items()))
     articles=[a for f in feeds.values() for a in f['articles']]
     runtime=load(root/'runtime-paths.json',{})
+    node=shutil.which('node') or runtime.get('node')
     env={**os.environ,'CM21_LOCAL_ROOT':str(root)}
     old=load(root/'private-news-state.json',{});hits={x['hit_id']:x for x in old.get('hits',[])}
     ok=False
     try:
-        process=subprocess.run([runtime['node'],str(root/'private_news_screen.cjs')],input=json.dumps(articles),
+        if not node or not Path(node).is_file():raise FileNotFoundError('Node runtime unavailable')
+        process=subprocess.run([node,str(root/'private_news_screen.cjs')],input=json.dumps(articles),
             text=True,capture_output=True,env=env,timeout=30,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         batch=json.loads(process.stdout)['hits'] if process.returncode==0 else None
         ok=isinstance(batch,list)

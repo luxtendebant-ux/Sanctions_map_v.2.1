@@ -3,6 +3,9 @@ $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
 $runtime = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot 'runtime-paths.json') | ConvertFrom-Json
 $pythonExe = $runtime.python
+if(-not (Test-Path -LiteralPath $pythonExe)){
+  $pythonExe=(Get-Command python -CommandType Application -ErrorAction Stop).Source
+}
 $mutex = [Threading.Mutex]::new($false, 'Local\CM21DigestDispatcher')
 if (-not $mutex.WaitOne(0)) { exit 0 }
 try {
