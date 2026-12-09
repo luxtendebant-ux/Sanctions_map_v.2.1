@@ -20,5 +20,8 @@ class DispatcherContractTests(unittest.TestCase):
         self.assertIn('digest-dispatch-retry.json', self.text)
         self.assertIn('queue retained', self.text)
 
+    def test_launcher_is_windows_powershell_51_parse_safe(self):
+        self.assertTrue(self.text.isascii())
+
 if __name__ == '__main__':
     unittest.main()
