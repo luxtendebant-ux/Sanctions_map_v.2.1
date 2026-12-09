@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import urllib.error
 import urllib.request
@@ -75,6 +76,9 @@ def check_hourly(force=False):
         previous=dt.datetime.fromisoformat(state['checked_at']).astimezone(dt.timezone.utc)
         if previous.replace(minute=0,second=0,microsecond=0)==now.replace(minute=0,second=0,microsecond=0):return pending(state)
     runtime=load(ROOT/'runtime-paths.json',{})
+    node=shutil.which('node') or runtime.get('node')
+    if not node or not Path(node).is_file():
+        raise FileNotFoundError('Node runtime unavailable')
     cache=ROOT/'private-screen-public-index.json'
     headers={'User-Agent':'cm21-private-monitor/1'}
     if state.get('index_etag')and cache.exists():headers['If-None-Match']=state['index_etag']
@@ -89,7 +93,7 @@ def check_hourly(force=False):
                 atomic(cache,data);state['index_etag']=response.headers.get('ETag')
         except urllib.error.HTTPError as error:
             if error.code!=304:raise
-        result=subprocess.run([runtime['node'],str(ROOT/'private_screen.cjs'),str(cache)],capture_output=True,text=True,timeout=30,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        result=subprocess.run([node,str(ROOT/'private_screen.cjs'),str(cache)],capture_output=True,text=True,timeout=30,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         index_ok=result.returncode==0
         with urllib.request.urlopen(RAW+'screen-fetch-status.json',timeout=12)as response:feed_health=json.load(response)
         index_fresh=not feed_health.get('unavailable') and now-dt.datetime.fromisoformat(feed_health['checked_at'].replace('Z','+00:00'))<dt.timedelta(hours=3)

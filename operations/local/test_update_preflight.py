@@ -3,7 +3,8 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from update_preflight import ZONE,next_nominal,project_automations
+from unittest import mock
+from update_preflight import ZONE,next_nominal,project_automations,resolve_runtime
 
 class CalendarTests(unittest.TestCase):
     def test_friday_after_release_skips_weekend(self):
@@ -38,5 +39,11 @@ class CalendarTests(unittest.TestCase):
             path=home/'automations'/aid/'automation.toml';path.parent.mkdir(parents=True)
             path.write_text(f'id = {json.dumps(aid)}\nstatus = "ACTIVE"\nrrule = "test"\ncwds = [{json.dumps(str(root))}]\n',encoding='utf-8')
             self.assertEqual(project_automations(root,home)[aid]['status'],'ACTIVE')
+
+    def test_runtime_falls_back_to_installed_command(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fallback=Path(tmp)/'node.exe';fallback.touch()
+            with mock.patch('update_preflight.shutil.which',return_value=str(fallback)):
+                self.assertEqual(resolve_runtime({'node':str(Path(tmp)/'removed-node.exe')},'node'),str(fallback))
 
 if __name__=='__main__':unittest.main()
