@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-09T06:51:40+00:00",
+ "checked_at": "2026-12-09T22:35:20+00:00",
  "map": {
   "cut": "09.12.2026",
   "updated_at": "09.12.2026, 01:45 (CET, Амстердам)",
@@ -10,44 +10,44 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-09T06:48:56+00:00",
+  "checked_at": "2026-12-09T22:33:25+00:00",
   "unavailable": [],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
-    "count": 19600,
-    "fetched": "2026-12-09T06:48Z"
+    "count": 19633,
+    "fetched": "2026-12-09T22:33Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-09T06:48Z"
+    "fetched": "2026-12-09T22:33Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 6447,
-    "fetched": "2026-12-09T06:48Z"
+    "fetched": "2026-12-09T22:33Z"
    },
    {
     "id": "UK",
     "status": "ok",
     "count": 6475,
-    "fetched": "2026-12-09T06:48Z"
+    "fetched": "2026-12-09T22:33Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5823,
-    "fetched": "2026-12-09T06:48Z"
+    "fetched": "2026-12-09T22:33Z"
    },
    {
     "id": "CH",
     "status": "ok",
     "count": 9094,
-    "fetched": "2026-12-09T06:48Z"
+    "fetched": "2026-12-09T22:33Z"
    }
   ]
  },
@@ -9977,6 +9977,176 @@
     "event_id": "c7eba7afb1e39741ec62ee40",
     "observed_at": "2026-12-08T21:27Z",
     "status": "sent"
+   },
+   {
+    "event_id": "37411bbc7c7ecfec7e7151ce",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "7e04d3de762651807d32ec61",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "ec93960b7d3627117fbacc16",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "15b6936364249a42be53ab13",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "93faea68f4ec85e72587780d",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "c5ef926ddcb941b7c9598b64",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "c7597e4aafcecce083f2e3af",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "85854ca89c431eb1b11807b3",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "6ba9893ed2913e1505f16635",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "26c2f57a105c6f93537a4c17",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "863d6c169278c74dda482868",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "71bfa3b417281ae8ecd65b6b",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "4ccab53568dbaae5b7cc56e5",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "600607d720410ab548dfd1ae",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "4bda118f92c0920d05c61874",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e4d7d865d1dc04c89f0177de",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "8af4ebe608e6f76067263754",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "a6c5c3480b36268587b530ec",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "acd9acde324a6f19729cafb8",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "3bffe377afa26b5a9bde837d",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "57e8146458ddca400abffc78",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "927bb8371316aa0bb233fb6f",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "56c7069e50c48845c2a1d7f4",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e1db5be666c169cb50640511",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "da6c64b43375ad0390a9829e",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "abb776c4cb4461ef20cfe7f3",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "616703de27ffce91f5fd4034",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "87e292bd5bacd6c2edbc6a73",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "895ac785d4d54eeaead65147",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "6ed4f7debcbad1a5a04d701f",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "05b831d97218e15ea81c911b",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "362d663f17ed5a73b2f2b463",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "a650133405bc7e9100692fdb",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "4ff65abef841a7cf9099ca86",
+    "observed_at": "2026-12-09T22:33Z",
+    "status": "needs_primary_review"
    }
   ]
  },
