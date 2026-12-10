@@ -46949,6 +46949,1228 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "07f3b937d115dab45cd31881",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19769.85",
+    "t": "e",
+    "n": "400 Mawozo",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "UNKNOWN",
+    "l": "2026-11-16",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "e4dd3886e830872e3e885caa",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19770.63",
+    "t": "e",
+    "n": "5 Segond",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "UNKNOWN",
+    "l": "2026-11-16",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "0510a3915be239742bd5fbf3",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19771.62",
+    "t": "e",
+    "n": "Alacritas Shipping FZE",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0044101(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "18d337d08ba36fbde591ddf1",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19772.61",
+    "t": "e",
+    "n": "Ассоциация Лига Содействия Оборонным Предприятиям",
+    "a": [
+     "Association League for Assistance to Defence Enterprises"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "24148c39ad3f1ba8e76f091b",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19773.60",
+    "t": "e",
+    "n": "ЗАО Гефест и Т",
+    "a": [
+     "CJSC GEFEST I T",
+     "CJSC Gefest and T"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1025001628630(regnumber-RegistrationNumber)",
+     "504001001(taxid-Taxidentificationnumber)",
+     "5013013165(taxid-Taxidentificationnumber)(Dateofregistration:3.3.1992.Placeofregistration:RussianFederation.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "1f695e782d14cbd3c32c99b9",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19774.59",
+    "t": "e",
+    "n": "Dreamer Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0032244(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "af9a9922ddf389172df41f9c",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19775.58",
+    "t": "e",
+    "n": "East Gemi İşletmeciliği AS",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0026325(imo-IMO(vesselidentification))"
+    ],
+    "c": "TURKEY",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "4e5782a1e2c8df43f4068954",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19776.57",
+    "t": "e",
+    "n": "EMT Gemi İşletmeciliği AS",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0115002(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNKNOWN",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "442234b46af56a0cdf0c6f39",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19778.55",
+    "t": "e",
+    "n": "ФГАУ ВИТ ЭРА",
+    "a": [
+     "Техноролис ЭРА",
+     "Военный Инновационный Техноролис ЭРА",
+     "VIT ERA FSAI",
+     "FGAU VIT ERA",
+     "ERA Military Innovation Technopolis"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "230101001(taxid-Taxidentificationnumber)",
+     "1032502119715(regnumber-RegistrationNumber)",
+     "2539025440(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:22.1.2003)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "4c8693f62bac6083f7078920",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19779.54",
+    "t": "e",
+    "n": "ESEA Venture Shipping Management LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "6472902(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "7fdd283b3bd0047105ff4066",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19780.32",
+    "t": "e",
+    "n": "ФГУП 18 ЦНИИ МО РФ",
+    "a": [
+     "Федеральное Государственное Унитарное Предприятие 18 Центральный Научно-Исследовательский Институт Министерства Обороны Российской Федерации",
+     "FSUE 18 Central Research Institute",
+     "FGUP 18 TsNII MO RF",
+     "FSUE 18th Central Research Institute of the Ministry of Defence of the Russian Federation",
+     "Federal State Unitary Enterprise 18th Central Research Institute of the Ministry of Defence of the Russian Federation"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1037700091736(regnumber-RegistrationNumber)",
+     "772001001(taxid-Taxidentificationnumber)",
+     "7720090314(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:8.8.1934;30.1.2003.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "e03488e22100afa175dfda43",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19781.31",
+    "t": "e",
+    "n": "Фонд Перспективных Исследований",
+    "a": [
+     "Advanced Research Foundation for the Financing of Advanced Military and Dual-Use Technologies",
+     "Foundation for Advanced Research",
+     "Foundation for Advanced Studies"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1127799026596(regnumber-RegistrationNumber)(Placeofregistration:RussianFederation.Dateofregistration:21.12.2012)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "64093ba0e0c9076f93c4e626",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19782.30",
+    "t": "e",
+    "n": "غزة الآن",
+    "a": [
+     "Gaza Now"
+    ],
+    "b": "",
+    "p": "HAM",
+    "x": [],
+    "c": "",
+    "l": "2026-11-16",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "28a2db20fe2d8a84dc54b27b",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19783.29",
+    "t": "e",
+    "n": "Global Ship Solutions LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0025707(imo-IMO(vesselidentification))"
+    ],
+    "c": "AZERBAIJAN",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "0a9594f5c2a10ecbc8cdb45f",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19784.28",
+    "t": "e",
+    "n": "Glory Shipping HK Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0082952(imo-IMO(vesselidentification))"
+    ],
+    "c": "HONG KONG",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "ab21dde222a6ad60837b29ed",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19785.27",
+    "t": "e",
+    "n": "Gran Ravine",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d5e7090450e633d9ed1fa997",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19786.26",
+    "t": "e",
+    "n": "Акционерное общество АБС ЗЭИМ Автоматизация",
+    "a": [
+     "JSC ABS ZEIM Automation",
+     "Joint Stock Company ABS ZEIM Automation"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1022101130314(taxid-Taxidentificationnumber)",
+     "2128006240(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:12.8.1992.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d29e290a6203438f1e1f592e",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19788.24",
+    "t": "e",
+    "n": "АО Элеконд",
+    "a": [
+     "JSC Elecond",
+     "JSC Elekond",
+     "Joint Stock Company Elekond"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "183801001(taxid-Taxidentificationnumber)",
+     "1827003592(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "206f932617ba54384917736e",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19789.23",
+    "t": "e",
+    "n": "Акционерное общество Сокол Эссет",
+    "a": [
+     "JSC Sokol Essets",
+     "JSC Sokol Asset",
+     "Joint Stock Company Sokol Asset"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1237700271423(regnumber-RegistrationNumber)",
+     "9710112971(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-07-17",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "df318e06bd0c21c6f77905a3",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19790.1",
+    "t": "e",
+    "n": "АО ЭОКБ Сигнал им. А.И. Глухарева",
+    "a": [
+     "Акционерное Общество Энгельсское Опытно-Конструкторское Бюро Сигнал им. А.И. Глухарева",
+     "JSC EOKB Signal named after A.I. Glukharev",
+     "Joint-Stock Company Engels Experimental Design Bureau Signal named after A.I. Glukharev"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "6449013609(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "7dafdc8b91c014bc6fa9309c",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19791.0",
+    "t": "e",
+    "n": "JSC Lavochkin Research and Production Association",
+    "a": [
+     "Joint Stock Company Research and Production Association Named After S.A. Lavochkina",
+     "JSC NPO LAVOCHKINA",
+     "NPO Lavochkin",
+     "Lavochkin Association",
+     "Акционерное Общество Научно-Производственное Объединение им. С.А.Лавочкина",
+     "АО НПО ЛАВОЧКИНА",
+     "Ассоциация Лавочкина"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1175029009363(regnumber-RegistrationNumber)",
+     "5047196566(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d62b3e75066edc737ddf8234",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19792.96",
+    "t": "e",
+    "n": "АО НПП Звукотехника",
+    "a": [
+     "Акционерное Общество Научно-Производственное Предприятие Звукотехника",
+     "JSC NPP Zvukotechnika",
+     "JSC NPP Zvukotekhnika",
+     "JSC Research and Production Enterprise Zvukotekhnika"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "333401001(taxid-Taxidentificationnumber)",
+     "3307011706(taxid-Taxidentificationnumber)(Placeofregistration:RussianFederation.Dateofregistration:28.6.2002.)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "74bbe5f735d3d4732a559346",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19793.95",
+    "t": "e",
+    "n": "АО НИИ ТП",
+    "a": [
+     "JSC Research Institute of Precision Instruments NII TP"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d865658ffd583696d64c8e67",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19795.93",
+    "t": "e",
+    "n": "АО НИИТС Синвент",
+    "a": [
+     "Акционерное Общество Научно-Исследовательский Институт Технических Систем Синвент",
+     "NIITS Sinvent",
+     "JSC Scientific Research Institute of Technical Systems Synvent",
+     "JSC Research Institute of Transport Systems Sinvent",
+     "JSC Research Institute of Technical Systems Sinvent"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "781001001(taxid-Taxidentificationnumber)",
+     "7806016672(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "05a9e2130fdc274014bb5d7e",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19796.92",
+    "t": "e",
+    "n": "АО Серпуховский Завод Металлист",
+    "a": [
+     "JSC Serpukhovsky Zavod Metallist",
+     "JSC Serpukovsky Plant Metallist",
+     "JSC Serpukhov Plant Metallist"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1025005598155(regnumber-RegistrationNumber)",
+     "504301001(taxid-Taxidentificationnumber)",
+     "5043012881(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "f0a750881a27f1587dc37a8c",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19797.91",
+    "t": "e",
+    "n": "Krazé Baryè",
+    "a": [],
+    "b": "",
+    "p": "HR",
+    "x": [],
+    "c": "HAITI",
+    "l": "2026-11-16",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "0575bb58ab8df28e97452eeb",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19798.90",
+    "t": "e",
+    "n": "ООО АСФПВ",
+    "a": [
+     "Общество с Ограниченной Ответственностью АСФПВ",
+     "LLC ASFPV",
+     "Limited Liability Company ASFPV"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "7804705606(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "c7b515ed18c0412c3a656312",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19799.89",
+    "t": "e",
+    "n": "ООО ДИЛМАС",
+    "a": [
+     "Limited Liability Company Dilmas"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5545171(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "de81850de28f7c53d6078e48",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19800.95",
+    "t": "e",
+    "n": "Limited Liability Company GAZPROMNEFT SHIPPING",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5438351(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "2c2d9404a5d02763f2daa8e7",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19801.94",
+    "t": "e",
+    "n": "ООО ИАЗ",
+    "a": [
+     "Общество с ограниченной ответственностью Ижевский Авиационный Завод",
+     "LLC Izhevsk Aircraft Plant",
+     "LLC IAZ",
+     "LLC Izhevsk Aviation Plant",
+     "Limited Liability Company Izhevsk Aviation Plant"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1231800002609(regnumber-RegistrationNumber)",
+     "1841109463(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "edbb92ac289b39326543b7b0",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19802.93",
+    "t": "e",
+    "n": "Общество с Ограниченной Ответственностью КОНТУР СПБ",
+    "a": [
+     "Limited Liability Company KONTUR SPB"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1991146(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "24e0284833d33c8bc6be1241",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19803.92",
+    "t": "e",
+    "n": "Limited Liability Company KORD COMPANY",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5705072(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "9441e5eeab4df588dfc98fff",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19804.91",
+    "t": "e",
+    "n": "Limited Liability Company Kord-Bunker",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5793484(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "e52ba932f1b7899aa351b67a",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19805.90",
+    "t": "e",
+    "n": "Limited Liability Company Lukoil-Western Siberia",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5147094(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "3e6b6582de7f65a0d7404647",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19807.88",
+    "t": "e",
+    "n": "Limited Liability Company MORSKOY STANDARD",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5371527(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "da75e18fc697843aa7a2a246",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19808.87",
+    "t": "e",
+    "n": "Общество с ограниченной ответственностью ТКХ-Инвест",
+    "a": [
+     "LLC TKH-Invest",
+     "Limited Liability Company TKH-Invest"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5137746019989(regnumber-RegistrationNumber)",
+     "7736666723(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "a3f0945f4d99e9cc5da2c371",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19809.86",
+    "t": "e",
+    "n": "ООО Инжиниринг Групп",
+    "a": [
+     "OOO Izovak Engineering",
+     "Inzhiniring Grupp OOO",
+     "LLC Engineering Group"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "770401001(taxid-Taxidentificationnumber)",
+     "1207700340759(regnumber-RegistrationNumber)",
+     "7708387990(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "cdbfc2ecdf4c812f29fc2636",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19810.64",
+    "t": "e",
+    "n": "LLC IONOS",
+    "a": [
+     "ООО ИОНОС"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "610101001(taxid-Taxidentificationnumber)",
+     "1146196001621(regnumber-RegistrationNumber)",
+     "6168719068(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "2c5d527e14c9d9b9b43c813e",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19811.63",
+    "t": "e",
+    "n": "LLC Morskoy Standart-Bunker",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5901309(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "9e273eb2dad55735b40ae413",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19812.62",
+    "t": "e",
+    "n": "Moonstone Maritime Corporation",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "LIBERIA",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d1eafe5d146ed5fe8d3b50f6",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19813.61",
+    "t": "e",
+    "n": "Nord Axis Ltd",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "14748199(regnumber-RegistrationNumber)(Placeofregistration:HongKong,People’sRepublicofChina..Dateofregistration:December2022.)"
+    ],
+    "c": "CHINA",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "73ecc255d05399495342c5dd",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19814.60",
+    "t": "e",
+    "n": "OOO Sea Engineering Limited",
+    "a": [
+     "OOO Si Inzhenering"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5103516(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "73b539ac46912d364030e06f",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19815.59",
+    "t": "e",
+    "n": "Orchid Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0013015(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "820d65aafdd110a05d261904",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19816.58",
+    "t": "e",
+    "n": "Rustakt LLC",
+    "a": [
+     "ООО РУСТАКТ"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "9703074147(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "7104f78ec4809b7e76c41989",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19817.57",
+    "t": "e",
+    "n": "Trans KA Tankers Management Company Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1509747(imo-IMO(vesselidentification))"
+    ],
+    "c": "TURKEY",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "236ff9fd5b664f1d61a73919",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19818.56",
+    "t": "e",
+    "n": "Transbunker-Novo Company Limited",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5183861(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d2418ac6504b3d3c0537b3c7",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19819.55",
+    "t": "e",
+    "n": "Valkur LLC",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5700831(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "447ca848d6c56fe963c642b6",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19821.32",
+    "t": "e",
+    "n": "Volga Oil Shipping Company",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "5658026(imo-IMO(vesselidentification))"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "0741ca02df2e42de11f167ac",
+   "observed_at": "2026-12-10T09:10Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19822.31",
+    "t": "e",
+    "n": "Xinxiang Richful Lubricant Additive Company",
+    "a": [
+     "Xinxiang Ruifeng New Materials Co., Ltd",
+     "瑞丰新材"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "CHINA",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
   }
  ]
 }
