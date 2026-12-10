@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 
 RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1,4,7;BYMINUTE=0'
 ZONE=ZoneInfo('Europe/Amsterdam')
-EXPECTED_AUTOMATIONS={'2-1','weekday-compliance-map-update','automation-2'}
+EXPECTED_AUTOMATIONS={'2-1','weekday-compliance-map-update','automation-2','2-1-3'}
 
 def next_nominal(now):
     local=now.astimezone(ZONE)
@@ -62,6 +62,9 @@ def inspect(root,codex_home,owner=None,now=None):
     for aid,schedule in schedules.items():
         if aid not in EXPECTED_AUTOMATIONS and schedule.get('status')=='ACTIVE':
             issues.append('unexpected_project_automation_active:'+aid)
+    operator=schedules.get('2-1-3',{})
+    if operator.get('status')!='ACTIVE' or operator.get('rrule')!='FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=15':
+        issues.append('weekly_operator_queue_schedule_mismatch')
     lease_path=root/'.codex/project-run.lock'
     try:
         lease=json.loads(lease_path.read_text(encoding='utf-8-sig')) if lease_path.exists() else None

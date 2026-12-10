@@ -4,9 +4,13 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest import mock
-from update_preflight import ZONE,RULE,next_nominal,project_automations,resolve_runtime
+from update_preflight import ZONE,RULE,EXPECTED_AUTOMATIONS,next_nominal,project_automations,resolve_runtime
 
 class CalendarTests(unittest.TestCase):
+    def test_operator_queue_is_allowed_and_duplicate_full_schedules_stay_separate(self):
+        self.assertIn('2-1-3',EXPECTED_AUTOMATIONS)
+        self.assertIn('2-1',EXPECTED_AUTOMATIONS)
+
     def test_single_schedule_has_primary_start_and_two_recovery_slots(self):
         self.assertEqual(RULE,'FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1,4,7;BYMINUTE=0')
 

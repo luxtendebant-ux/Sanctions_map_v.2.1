@@ -97,6 +97,7 @@ def check_hourly(force=False):
         index_ok=result.returncode==0
         with urllib.request.urlopen(RAW+'screen-fetch-status.json',timeout=12)as response:feed_health=json.load(response)
         index_fresh=not feed_health.get('unavailable') and now-dt.datetime.fromisoformat(feed_health['checked_at'].replace('Z','+00:00'))<dt.timedelta(hours=3)
+        if index_ok:state.pop('index_error_type',None)
     except Exception as error:state['index_error_type']=type(error).__name__
     with concurrent.futures.ThreadPoolExecutor(max_workers=3)as pool:current=dict(pool.map(signal,SOURCES.items()))
     old=state.get('sources',{});changes=state.get('pending_source_changes',{})
