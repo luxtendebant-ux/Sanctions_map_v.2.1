@@ -20,8 +20,33 @@ function Write-Health([string]$Status,$Fields){
   $health|ConvertTo-Json -Depth 4|Set-Content -LiteralPath ($file+'.tmp') -Encoding utf8
   Move-Item -LiteralPath ($file+'.tmp') -Destination $file -Force
 }
+function Invoke-PythonJson([string[]]$Arguments){
+  $info=New-Object Diagnostics.ProcessStartInfo
+  $info.FileName=$pythonExe
+  # Only approved script paths/options/base64 are passed; Windows paths cannot contain quotes.
+  $info.Arguments=($Arguments|ForEach-Object {'"'+$_+'"'}) -join ' '
+  $info.WorkingDirectory=$projectRoot
+  $info.UseShellExecute=$false
+  $info.CreateNoWindow=$true
+  $info.RedirectStandardOutput=$true
+  $info.RedirectStandardError=$true
+  $process=New-Object Diagnostics.Process
+  $process.StartInfo=$info
+  $null=$process.Start()
+  $outTask=$process.StandardOutput.ReadToEndAsync()
+  $errTask=$process.StandardError.ReadToEndAsync()
+  $process.WaitForExit()
+  $stdout=$outTask.GetAwaiter().GetResult()
+  $null=$errTask.GetAwaiter().GetResult()
+  $code=$process.ExitCode
+  $process.Dispose()
+  if($code -ne 0){throw 'Python helper failed; diagnostic stderr was not exported'}
+  try{return ($stdout|ConvertFrom-Json)}catch{throw 'Python helper returned invalid JSON'}
+}
 $mutex = [Threading.Mutex]::new($false, 'Local\CM21DigestDispatcher')
-if (-not $mutex.WaitOne(0)) { exit 0 }
+$held=$false
+try{$held=$mutex.WaitOne(0)}catch [Threading.AbandonedMutexException]{$held=$true}
+if(-not $held){$mutex.Dispose();exit 0}
 try {
   # Never hold the shared writer lease while the model reads or analyses. A
   # concurrent writer wins; the queue remains available to a later tick.
@@ -29,19 +54,15 @@ try {
   # Recover missed GitHub cron without a model; this helper acquires its own short writer lease.
   $ciArgs=@((Join-Path $PSScriptRoot 'ci_heartbeat.py'))
   if($DryRun){$ciArgs+='--check-only'}
-  $ciJson = & $pythonExe @ciArgs
-  if ($LASTEXITCODE -ne 0) { throw 'CI heartbeat failed; no success assumed' }
-  $ciResult = $ciJson | ConvertFrom-Json
+  $ciResult = Invoke-PythonJson -Arguments $ciArgs
+  $ciJson = $ciResult | ConvertTo-Json -Depth 10 -Compress
   $watchdogArgs=$ciArgs+@('--workflow','watchdog.yml')
-  $watchdogJson = & $pythonExe @watchdogArgs
-  if ($LASTEXITCODE -ne 0) { throw 'CI watchdog heartbeat failed; no success assumed' }
-  $watchdogResult = $watchdogJson | ConvertFrom-Json
-  $privateJson = & $pythonExe (Join-Path $PSScriptRoot 'private_hourly.py')
-  if ($LASTEXITCODE -ne 0) { throw 'Private screening failed; no negative conclusion recorded' }
-  $privateResult = $privateJson | ConvertFrom-Json
-  $gate = & $pythonExe (Join-Path $PSScriptRoot 'digest_gate.py')
-  if ($LASTEXITCODE -ne 0) { throw 'Event gate failed; no baseline advanced' }
-  $result = $gate | ConvertFrom-Json
+  $watchdogResult = Invoke-PythonJson -Arguments $watchdogArgs
+  $watchdogJson = $watchdogResult | ConvertTo-Json -Depth 10 -Compress
+  $privateResult = Invoke-PythonJson -Arguments @((Join-Path $PSScriptRoot 'private_hourly.py'))
+  $privateJson = $privateResult | ConvertTo-Json -Depth 10 -Compress
+  $result = Invoke-PythonJson -Arguments @((Join-Path $PSScriptRoot 'digest_gate.py'))
+  $gate = $result | ConvertTo-Json -Depth 10 -Compress
   if (-not $result.changed -and -not $privateResult.private_changed) { Write-Health 'idle' @{pending=0;private_coverage=$privateResult.coverage;unavailable=@($privateResult.unavailable);ci_status=$ciResult.status;watchdog_status=$watchdogResult.status}; if($DryRun){$gate;$privateJson;$ciJson;$watchdogJson}; exit 0 }
   if ($DryRun) { $gate; $privateJson; $ciJson; $watchdogJson; exit 0 }
   $retryFile = Join-Path $PSScriptRoot 'digest-dispatch-retry.json'
@@ -64,12 +85,11 @@ try {
   }
   # No transcripts or tool output containing closed data are persisted by this launcher.
   Write-Health 'processing' @{candidate_count=@($result.event_ids).Count;private_changed=$privateResult.private_changed}
-  & $cli exec --ephemeral --skip-git-repo-check -C $projectRoot --sandbox danger-full-access -c 'approval_policy="never"' -c 'model_reasoning_effort="medium"' -m gpt-6.1-sol $prompt *> $null
-  $succeeded = $LASTEXITCODE -eq 0
-  $after = (& $pythonExe (Join-Path $PSScriptRoot 'digest_gate.py')) | ConvertFrom-Json
-  $afterPrivateJson = & $pythonExe (Join-Path $PSScriptRoot 'private_hourly.py')
-  if ($LASTEXITCODE -ne 0) { throw 'Post-worker private gate failed; queue retained' }
-  $afterPrivate = $afterPrivateJson | ConvertFrom-Json
+  $prompt64=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($prompt))
+  $worker = Invoke-PythonJson -Arguments @((Join-Path $PSScriptRoot 'cli_worker.py'),'--root',$projectRoot,'--executable',$cli,'--prompt-base64',$prompt64)
+  $succeeded = ($worker.exit_code -eq 0 -and -not $worker.timed_out)
+  $after = Invoke-PythonJson -Arguments @((Join-Path $PSScriptRoot 'digest_gate.py'))
+  $afterPrivate = Invoke-PythonJson -Arguments @((Join-Path $PSScriptRoot 'private_hourly.py'))
   if ($succeeded -and -not $after.changed -and -not $afterPrivate.private_changed) {
     Write-Health 'completed' @{pending=0}
     Remove-Item -LiteralPath $retryFile -ErrorAction SilentlyContinue
