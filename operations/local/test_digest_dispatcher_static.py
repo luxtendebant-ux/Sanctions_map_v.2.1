@@ -23,5 +23,12 @@ class DispatcherContractTests(unittest.TestCase):
     def test_launcher_is_windows_powershell_51_parse_safe(self):
         self.assertTrue(self.text.isascii())
 
+class StartupContractTests(unittest.TestCase):
+    def test_startup_is_probeable_and_does_not_run_a_model(self):
+        text=Path(__file__).with_name('prepare-full-update.ps1').read_text(encoding='ascii')
+        self.assertIn('[switch]$ProbeOnly',text)
+        self.assertIn('-WindowStyle Hidden',text)
+        self.assertNotIn('codex exec',text)
+
 if __name__ == '__main__':
     unittest.main()
