@@ -11,6 +11,10 @@ if(-not $running -and -not $ProbeOnly){
   Start-Process -FilePath $desktopExe -WindowStyle Hidden
   $running=$true
 }
+function Test-FullHoldComplete([string]$Phase,[DateTimeOffset]$LocalTime){
+  $weekend=$LocalTime.DayOfWeek -in @([DayOfWeek]::Saturday,[DayOfWeek]::Sunday)
+  return ($Phase -eq 'complete' -or ($Phase -eq 'outside_schedule' -and ($weekend -or $LocalTime.Hour -ge 1)))
+}
 # Hold only the system awake; do not turn on the display or alter idle settings.
 if(-not ('CM21AwakeNative' -as [type])){
   Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public static class CM21AwakeNative { [DllImport("kernel32.dll", SetLastError=true)] public static extern uint SetThreadExecutionState(uint flags); }'
@@ -37,8 +41,7 @@ try {
         }catch{}
         # Before 01:00 the gate says outside_schedule; keep the warm-up awake.
         $local=[TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTimeOffset]::UtcNow,'W. Europe Standard Time')
-        $weekend=$local.DayOfWeek -in @([DayOfWeek]::Saturday,[DayOfWeek]::Sunday)
-        if($phase -eq 'complete' -or ($phase -eq 'outside_schedule' -and ($weekend -or $local.Hour -ge 1))){break}
+        if(Test-FullHoldComplete $phase $local){break}
       }
       Start-Sleep -Seconds 30
     }
