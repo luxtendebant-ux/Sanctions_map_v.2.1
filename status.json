@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-10T11:26:40+00:00",
+ "checked_at": "2026-12-10T12:59:35+00:00",
  "map": {
   "cut": "10.12.2026",
   "updated_at": "10.12.2026, 02:10 (CET, Амстердам)",
@@ -10,46 +10,44 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-10T11:21:09+00:00",
-  "unavailable": [
-   "CH"
-  ],
+  "checked_at": "2026-12-10T12:52:42+00:00",
+  "unavailable": [],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19633,
-    "fetched": "2026-12-10T11:21Z"
+    "fetched": "2026-12-10T12:52Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-10T11:21Z"
+    "fetched": "2026-12-10T12:52Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 6443,
-    "fetched": "2026-12-10T11:21Z"
+    "fetched": "2026-12-10T12:52Z"
    },
    {
     "id": "UK",
     "status": "ok",
     "count": 6475,
-    "fetched": "2026-12-10T11:21Z"
+    "fetched": "2026-12-10T12:52Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5823,
-    "fetched": "2026-12-10T11:21Z"
+    "fetched": "2026-12-10T12:52Z"
    },
    {
     "id": "CH",
-    "status": "stale",
+    "status": "ok",
     "count": 9094,
-    "fetched": "2026-12-10T09:10Z"
+    "fetched": "2026-12-10T12:52Z"
    }
   ]
  },
@@ -10397,8 +10395,6 @@
    }
   ]
  },
- "issues": [
-  "Недоступны официальные списки: CH"
- ],
- "health": "attention"
+ "issues": [],
+ "health": "ok"
 }
