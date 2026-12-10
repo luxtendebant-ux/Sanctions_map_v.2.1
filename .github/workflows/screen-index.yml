@@ -16,7 +16,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    runs-on: ubuntu-latest
+    # Keep the pinned Playwright dependency set on a stable runner image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     permissions:
       contents: write
