@@ -5,9 +5,9 @@ on:
       timezone: Europe/Amsterdam
   push:
     branches: [main]
-    paths: ['index.html', 'validation-attestation.json', 'digest-receipts.json', '.github/**', 'tools/**']
+    paths: ['index.html', 'validation-attestation.json', 'digest-receipts.json', '.github/**', 'tools/**', 'operations/**', 'AGENTS.md', 'OPERATIONS.md']
   pull_request:
-    paths: ['index.html', 'validation-attestation.json', 'digest-receipts.json', '.github/**', 'tools/**']
+    paths: ['index.html', 'validation-attestation.json', 'digest-receipts.json', '.github/**', 'tools/**', 'operations/**', 'AGENTS.md', 'OPERATIONS.md']
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,6 +32,7 @@ jobs:
         run: |
           python3 -I .github/screen/map_quality.py validate
           python3 -I -m unittest discover -s .github/screen -p 'test_*.py'
+          python3 -m unittest discover -s operations/local -p 'test_*.py'
       - name: Собрать открытую выгрузку и календарь
         run: |
           python3 -I .github/screen/export_open_map.py index.html map-data-open.json

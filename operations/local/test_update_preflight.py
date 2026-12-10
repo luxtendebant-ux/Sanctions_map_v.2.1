@@ -4,9 +4,12 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest import mock
-from update_preflight import ZONE,next_nominal,project_automations,resolve_runtime
+from update_preflight import ZONE,RULE,next_nominal,project_automations,resolve_runtime
 
 class CalendarTests(unittest.TestCase):
+    def test_single_schedule_has_primary_start_and_two_recovery_slots(self):
+        self.assertEqual(RULE,'FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1,4,7;BYMINUTE=0')
+
     def test_friday_after_release_skips_weekend(self):
         got=next_nominal(dt.datetime(2026,12,4,1,1,tzinfo=ZONE))
         self.assertEqual(got.isoformat(),'2026-12-07T01:00:00+01:00')
