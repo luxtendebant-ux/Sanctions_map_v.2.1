@@ -14,7 +14,7 @@ if(-not $nodeExe -or -not (Test-Path -LiteralPath $nodeExe)){
 }
 if($nodeExe -and (Test-Path -LiteralPath $nodeExe)){$env:PATH=(Split-Path -Parent $nodeExe)+';'+$env:PATH}
 function Write-Health([string]$Status,$Fields){
-  $health=@{checked_at=[DateTimeOffset]::UtcNow.ToString('o');status=$Status}
+  $health=@{checked_at=[DateTimeOffset]::UtcNow.ToString('o');status=$Status;awake_request_verified=[bool]$awake}
   foreach($key in $Fields.Keys){$health[$key]=$Fields[$key]}
   $file=Join-Path $PSScriptRoot 'digest-dispatch-health.json'
   $health|ConvertTo-Json -Depth 4|Set-Content -LiteralPath ($file+'.tmp') -Encoding utf8
@@ -48,6 +48,10 @@ $held=$false
 try{$held=$mutex.WaitOne(0)}catch [Threading.AbandonedMutexException]{$held=$true}
 if(-not $held){$mutex.Dispose();exit 0}
 try {
+  # Keep a real candidate worker awake without changing display or idle policy.
+  Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public static class CM21AwakeNative { [DllImport("kernel32.dll", SetLastError=true)] public static extern uint SetThreadExecutionState(uint flags); }'
+  $awake=[CM21AwakeNative]::SetThreadExecutionState([uint32]2147483649)
+  if($awake -eq 0){throw 'Windows system-awake request failed'}
   # Never hold the shared writer lease while the model reads or analyses. A
   # concurrent writer wins; the queue remains available to a later tick.
   if ((-not $DryRun) -and (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'project-run.lock'))) { Write-Health 'waiting_for_map_writer' @{}; exit 0 }
@@ -101,4 +105,4 @@ try {
     Write-Health 'worker_incomplete' @{next_attempt=$next.next_attempt}
     throw 'Digest worker incomplete; retry in one hour; queue retained'
   }
-} catch { Write-Health 'failed' @{error_type=$_.Exception.GetType().Name}; throw } finally { $mutex.ReleaseMutex(); $mutex.Dispose() }
+} catch { Write-Health 'failed' @{error_type=$_.Exception.GetType().Name}; throw } finally { if($awake){$null=[CM21AwakeNative]::SetThreadExecutionState([uint32]2147483648)}; $mutex.ReleaseMutex(); $mutex.Dispose() }
