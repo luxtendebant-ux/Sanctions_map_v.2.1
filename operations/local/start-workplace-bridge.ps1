@@ -5,5 +5,5 @@ if(-not (Test-Path -LiteralPath $node)){$node=(Get-Command node -CommandType App
 $env:CM21_BRIDGE_PARENT_PID=[string]$PID
 $env:CM21_PWSH=(Get-Process -Id $PID).Path
 # Task Scheduler owns this foreground child and restarts it on a failure.
-& $node (Join-Path $repoRoot 'tools/workplace-bridge.cjs')
+& $node --use-env-proxy --use-system-ca (Join-Path $repoRoot 'tools/workplace-bridge.cjs')
 exit $LASTEXITCODE
