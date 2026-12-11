@@ -13,7 +13,7 @@ class CompletionGateTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.root=Path(self.tmp.name)
         (self.root/'.codex').mkdir();(self.root/'repo-remote').mkdir();(self.root/'outputs').mkdir()
         self.now=dt.datetime(2026,12,10,4,0,tzinfo=gate.ZONE)
-        self.html=b'const EVENTS_ENCRYPTED = {"ciphertext":"fixture"};'
+        self.html=b'const EVENTS_ENCRYPTED = {"ciphertext":"fixture"};<!-- WS-SCRIPTS-START -->workplace-v1<!-- WS-SCRIPTS-END -->'
         self.digest=gate.sha(self.html);(self.root/'repo-remote/index.html').write_bytes(self.html)
         self.audit={'cut':'10.12.2026','full_substantive_cycle_complete':True,'reviewed_sections':gate.SECTIONS,'coverage':'partial_explicit_limits'}
         self.put('outputs/audit.json',self.audit)
@@ -50,6 +50,8 @@ class CompletionGateTests(unittest.TestCase):
         for now in [dt.datetime(2026,12,10,0,59,tzinfo=gate.ZONE),dt.datetime(2026,12,12,4,tzinfo=gate.ZONE)]:self.assertFalse(gate.inspect(self.root,now)['due'])
     def test_event_payload_change_is_detected_without_decrypting(self):
         self.assertNotEqual(gate.excluded_fingerprints(self.html.decode()),gate.excluded_fingerprints(self.html.decode().replace('fixture','changed')))
+    def test_workplace_implementation_change_is_detected_without_private_data(self):
+        self.assertNotEqual(gate.excluded_fingerprints(self.html.decode()),gate.excluded_fingerprints(self.html.decode().replace('workplace-v1','workplace-v2')))
     def test_record_refuses_write_without_exact_project_lease(self):
         with mock.patch.dict('os.environ',{},clear=True):
             with self.assertRaises(ValueError):gate.assert_writer(self.root)

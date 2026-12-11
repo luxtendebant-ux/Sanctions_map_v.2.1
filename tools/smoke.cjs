@@ -72,7 +72,7 @@ async function run() {
             return style.color==='rgba(0, 0, 0, 0)' && style.webkitTextFillColor==='rgba(0, 0, 0, 0)' ? [] : [{tag:el.tagName,color:style.color,fill:style.webkitTextFillColor}];
           }).slice(0,4));
         assert.deepEqual(unsafePrivateStyles,[],'private screenshot text must be hidden before capture: '+JSON.stringify(unsafePrivateStyles));
-        await page.screenshot({path:path.join(screenshotDir,name+'.png'),mask:[
+        await page.screenshot({timeout:60000,path:path.join(screenshotDir,name+'.png'),mask:[
           page.locator('input[type="password"]:visible'),
           page.locator('#viewRestricted input:visible, #viewRestricted textarea:visible, #viewRestricted img:visible, #viewRestricted canvas:visible, #viewRestricted svg:visible'),
           page.locator('#wsApp input:visible, #wsApp textarea:visible, #wsApp img:visible, #wsApp canvas:visible, #wsApp svg:visible'),
@@ -177,7 +177,60 @@ async function run() {
       await shot('desktop-workplace-unlocked');
     }
     if (keyDir) {
-      for(const name of ['queue','party','mail','ai','ask']) {
+
+      // Provider tests use synthetic credentials only, never the operator's Qwen key.
+      await loc('#wsNav button[data-t="ai"]').click();
+      await loc('#wsBase-qwen').fill('https://workplace-test.invalid/v1');
+      await loc('#wsModel-qwen').fill('synthetic-qwen');
+      await loc('#wsKey-qwen').fill('synthetic-key-for-ui-test');
+      await loc('#wsThink-qwen').selectOption('off');
+      await loc('#wsKeySave').click();
+      await loc('#wsKeyOut .ws-ok').waitFor();
+      const sealed=await page.evaluate(()=>localStorage.getItem('cm21-workplace-ai-v1'));
+      assert(!sealed.includes('synthetic-key-for-ui-test'),'vault must not contain plaintext API key');
+      let requests=[];
+      await context.route('https://workplace-test.invalid/**',async route=>{
+        const body=route.request().postDataJSON();requests.push(body);
+        await route.fulfill({contentType:'text/event-stream',body:'data: '+JSON.stringify({choices:[{delta:{content:'Проверенный ответ [1]'}}]})+'\n\ndata: [DONE]\n\n'});
+      });
+      await loc('#wsNav button[data-t="ask"]').click();
+      await loc('#wsQ').fill('OFAC');await loc('#wsAsk').click();
+      await loc('#wsAskAi .ws-ans').filter({hasText:'Проверенный ответ'}).waitFor();
+      assert.equal(requests[0].model,'synthetic-qwen');
+      assert.equal(requests[0].messages[0].role,'system');
+      assert(requests[0].messages[1].content.includes('КАРТОЧКИ:'));
+      await loc('#wsAskOut .ws-selc').first().check();
+      await loc('#wsNav button[data-t="mail"]').click();
+      await loc('#wsMCompose').click();
+      await loc('#wsMBody').waitFor();
+      assert.equal(await loc('#wsMBody').inputValue(),'Проверенный ответ [1]');
+      assert(!await loc('#wsMAi').innerText().then(x=>x.includes('вставьте в поля')));
+      await loc('#wsNav button[data-t="party"]').click();
+      await loc('#wsPName').fill('Example synthetic counterparty');
+      await loc('#wsPGo').click();
+      await loc('#wsPFacts').fill('Тестовая поставка оборудования; банк и собственники требуют проверки.');
+      await loc('#wsPDraft').click();
+      await loc('#wsPDraftOut .ws-ans').filter({hasText:'Проверенный ответ'}).waitFor();
+      assert(requests.at(-1).messages[1].content.includes('СКРИНИНГ ПО ОФИЦИАЛЬНЫМ СПИСКАМ'));
+      // Persist through close/reopen without entering provider credentials again.
+      await loc('#wsClose').click();
+      await loc('#wsPassInput').fill((await fs.readFile(path.join(keyDir,'cm-key.txt'),'utf8')).trim());
+      await loc('#wsPassSubmit').click();await visible('#wsApp');
+      await loc('#wsNav button[data-t="ai"]').click();
+      assert.equal(await loc('#wsModel-qwen').inputValue(),'synthetic-qwen');
+      assert.equal(await loc('#wsKey-qwen').inputValue(),'synthetic-key-for-ui-test');
+      for(const size of [['desktop',1440,960],['mobile',390,844]]){
+        await page.setViewportSize({width:size[1],height:size[2]});
+        for(const name of ['ask','queue','party','mail','ai','telegram']){
+          await loc('#wsNav button[data-t="'+name+'"]').click();
+          assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'workplace '+name+' must fit mobile');
+          await shot(size[0]+'-workplace-'+name);
+        }
+      }
+      await page.setViewportSize({width:1440,height:960});
+      console.log('PASS provider requests, encrypted persistence and all workplace desktop/mobile tabs');
+
+      for(const name of ['queue','party','mail','ai','telegram','ask']) {
         await loc('#wsNav button[data-t="' + name + '"]').click();
         await visible('#wsApp section[data-p="' + name + '"]');
       }
