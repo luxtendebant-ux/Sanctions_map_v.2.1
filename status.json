@@ -1,12 +1,12 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-11T07:40:42+00:00",
+ "checked_at": "2026-12-11T08:10:58+00:00",
  "map": {
   "cut": "11.12.2026",
   "updated_at": "11.12.2026, 01:30 (CET, Амстердам)",
-  "html_sha256": "f682848dc45287cfc2eefee20f590aad942904697383b43fd1a934f96c22c4a3",
-  "last_successful_run": "2026-12-11T00:36:13.7370916+00:00",
+  "html_sha256": "8a89a08916c80a85bd8a5ebc247a29176a648394603618a4f534b074db32e122",
+  "last_successful_run": "2026-12-11T08:07:40.6451258+00:00",
   "validation": "passed"
  },
  "lists": {
