@@ -48171,6 +48171,150 @@
     "op": "add",
     "f": "2026-12-10"
    }
+  },
+  {
+   "event_id": "29a886098350bbff02eba735",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59360",
+    "t": "i",
+    "n": "AL-AWLAKI, Sa'ad bin Atef",
+    "a": [
+     "AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif"
+    ],
+    "b": "1979-02-01",
+    "p": "SDGT",
+    "x": [
+     "02564084"
+    ],
+    "c": "Yemen",
+    "l": "",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "05b1132071ac844047f17b10",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59361",
+    "t": "i",
+    "n": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+    "a": [],
+    "b": "1960-07-03",
+    "p": "SDGT",
+    "x": [],
+    "c": "Yemen",
+    "l": "",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "859ed0f954dc436006f53337",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19823.30",
+    "t": "e",
+    "n": "Shenzhen Minghuaxin",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [],
+    "c": "",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "d17af19bcad2bff20d13ddc5",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19824.29",
+    "t": "e",
+    "n": "ООО Изовак",
+    "a": [
+     "ТАА Iзавак",
+     "LLC Izovac"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "100133538(regnumber-RegistrationNumber)(Placeofregistration:RepublicofBelarus.Dateofregistration:25.2.1992.)"
+    ],
+    "c": "BELARUS",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "12cde659ef5821b6e2da0b1b",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19825.28",
+    "t": "e",
+    "n": "ЗАО Гефест и Т",
+    "a": [
+     "CJSC GEFEST I T",
+     "CJSC Gefest and T"
+    ],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "1025001628630(regnumber-RegistrationNumber)",
+     "504001001(taxid-Taxidentificationnumber)",
+     "5013013165(taxid-Taxidentificationnumber)"
+    ],
+    "c": "RUSSIAN FEDERATION",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
+  },
+  {
+   "event_id": "5c877bbc411e5458eefe3929",
+   "observed_at": "2026-12-10T23:57Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "EU",
+    "i": "EU.19826.27",
+    "t": "e",
+    "n": "Albatross Shipmanagement LLC-FZ",
+    "a": [],
+    "b": "",
+    "p": "UKR",
+    "x": [
+     "0156598(imo-IMO(vesselidentification))"
+    ],
+    "c": "UNITED ARAB EMIRATES",
+    "l": "2026-06-15",
+    "d": "2026-12-10",
+    "op": "add",
+    "f": "2026-12-10"
+   }
   }
  ]
 }
