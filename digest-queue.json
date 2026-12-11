@@ -48315,6 +48315,57 @@
     "op": "add",
     "f": "2026-12-10"
    }
+  },
+  {
+   "event_id": "515faae8c513769f52cfe4b7",
+   "observed_at": "2026-12-11T23:44Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "AQD0086",
+    "t": "i",
+    "n": "'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI",
+    "a": [
+     "عبد الرحمن محمد مصطفى عبد القادر قدو أل شيخلار",
+     "al-Rahman Muhammad Mustafa Shaykhlari 'Abd",
+     "Rahman Muhammad al-Bayati Abdul",
+     "Ala Abu",
+     "Hasan Abu",
+     "Iman Abu",
+     "Muhammad Abu",
+     "Zayna Abu",
+     "Abu-Shuayb",
+     "ABU ALA'A",
+     "ABU ALAA AL-AFRI",
+     "ABU ALA'A AL-ANBARI",
+     "ABDALLAH RASHID AL-BAGHDADI",
+     "Ra'ad Ahmad Aliazra",
+     "ABU SUHAYB AL-IRAQI",
+     "ABU ALA AL-DURR AL-ISLAM",
+     "'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI",
+     "ABU MUS'AB AL-SHAMI",
+     "SAYYID DAKHIL",
+     "ABU EMAN",
+     "HAJJI EMAN",
+     "Iman Hajji",
+     "HAJI IMAM",
+     "ABU HASAN QARDASH",
+     "HAJJI TAHA",
+     "Muhammad Khalil Mustafa al-Bayati Tahir",
+     "ABU UBAYDA",
+     "Muhammad Khalil Mustafa Umar",
+     "ABU ZAYNAB"
+    ],
+    "b": "dd/mm/1957, dd/mm/1959",
+    "p": "Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019",
+    "x": [],
+    "c": "Iraq",
+    "l": "2014-09-23",
+    "d": "2026-12-11",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
