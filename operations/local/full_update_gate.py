@@ -32,6 +32,9 @@ def excluded_fingerprints(html):
         except ValueError:raw=html[start:html.find(';',start)]
         result[m.group(1)]=sha(raw.encode())
     if 'EVENTS_ENCRYPTED' not in result:raise ValueError('Excluded events payload missing')
+    ws=re.search(r'<!-- WS-SCRIPTS-START -->(.*?)<!-- WS-SCRIPTS-END -->',html,re.S)
+    if not ws:raise ValueError('Excluded workplace implementation missing')
+    result['WORKPLACE_IMPLEMENTATION']=sha(ws.group(0).encode())
     return result
 
 def audit_valid(audit,day):

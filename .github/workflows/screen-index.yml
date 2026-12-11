@@ -32,6 +32,7 @@ jobs:
       - name: Проверить контракт данных и регрессионные сценарии
         run: |
           python3 -I .github/screen/map_quality.py validate
+          node --test tools/test-workplace.cjs
           python3 -I -m unittest discover -s .github/screen -p 'test_*.py'
           python3 -m unittest discover -s operations/local -p 'test_*.py'
       - name: Собрать открытую выгрузку и календарь
