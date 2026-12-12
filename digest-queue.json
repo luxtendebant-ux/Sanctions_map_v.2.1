@@ -48366,6 +48366,98 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "44dcbf48fa361d5d0f9c58c3",
+   "observed_at": "2026-12-12T02:25Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137864",
+    "t": "v",
+    "n": "Aegean",
+    "a": [],
+    "b": "",
+    "p": "Libya",
+    "x": [],
+    "c": "",
+    "l": "2026-12-12",
+    "d": "2026-12-12",
+    "op": "add",
+    "f": "2026-12-12"
+   }
+  },
+  {
+   "event_id": "cb61577848c369829111a39d",
+   "observed_at": "2026-12-12T02:25Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135854",
+    "t": "v",
+    "n": "Avax",
+    "a": [],
+    "b": "",
+    "p": "Libya",
+    "x": [],
+    "c": "",
+    "l": "2026-12-12",
+    "d": "2026-12-12",
+    "op": "add",
+    "f": "2026-12-12"
+   }
+  },
+  {
+   "event_id": "d998a5c39fd39e0d0166f950",
+   "observed_at": "2026-12-12T02:25Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "84118",
+    "t": "i",
+    "n": "‘Abd al-Rahman Mohammad Mustafa Abd Al-Qader Qaddu Al Shaykhlar",
+    "a": [
+     "‘Abd al-Rahman Muhammad Mustafa Al-Qaduli",
+     "‘Abd al-Rahman Muhammad Mustafa Shaykhlari",
+     "Umar Muhammad Khalil Mustafa",
+     "Abdul Rahman Muhammad al-Bayati",
+     "Tahir Muhammad Khalil Mustafa al-Bayati",
+     "Aliazra Ra’ad Ahmad",
+     "Abu Hasan",
+     "Abu-Shuayb",
+     "Hajji Iman",
+     "Abu Iman",
+     "Abu Ala",
+     "Abu Muhammad",
+     "Abu Zayna",
+     "Abu Ala’a",
+     "Abu Eman",
+     "Hajji Eman",
+     "Sayyid Dakhil",
+     "Abu Zaynab",
+     "Hajji Taha",
+     "Abdallah Rashid al-Baghdadi",
+     "Abu Hasan Qardash",
+     "Abu Ala’a Al-Anbari",
+     "Abu Suhayb al-Iraqi",
+     "Abu Mus’ab al-Shami",
+     "Abu Ala al-Durr al-Islam",
+     "Abu Ubayda",
+     "Abu Alaa al-Afri",
+     "Haji Imam"
+    ],
+    "b": "1959-10-01, 1957",
+    "p": "ISIL (Da'esh) and Al-Qaida",
+    "x": [],
+    "c": "",
+    "l": "2025-05-15",
+    "d": "2026-12-12",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
