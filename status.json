@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-14T08:57:31+00:00",
+ "checked_at": "2026-12-14T08:59:12+00:00",
  "map": {
   "cut": "14.12.2026",
   "updated_at": "14.12.2026, 01:57 (CET, Амстердам)",
@@ -10446,47 +10446,47 @@
    {
     "event_id": "16d907a550cb872d560f1a89",
     "observed_at": "2026-12-14T08:22Z",
-    "status": "needs_primary_review"
+    "status": "sent"
    },
    {
     "event_id": "53df2a36e80811416f3ea4ea",
     "observed_at": "2026-12-14T08:22Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "7e214c28f691e165bfb4f9d0",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "60e66f52326f3cfd820f2a95",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "b0e6a099de398392dbea14ae",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "f6e72239ab371cdf71f7d709",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "746602a1853fe2e115184d72",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "7be67f0ed0f961719b8d7387",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "9ee1a668a00a9e744f45606b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "74e181de51ff8014f950cd57",
