@@ -48520,6 +48520,914 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "7e214c28f691e165bfb4f9d0",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 1.1/23",
+    "t": "e",
+    "n": "Shiraz Central Prison / Prison centrale de Chiraz",
+    "a": [],
+    "b": "",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "60e66f52326f3cfd820f2a95",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 1.1/24",
+    "t": "e",
+    "n": "First Branch of the Revolutionary Court of Shiraz / Première chambre du tribunal révolutionnaire de Chiraz",
+    "a": [],
+    "b": "",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "b0e6a099de398392dbea14ae",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 2.1/113",
+    "t": "i",
+    "n": "Yadollah Buali",
+    "a": [],
+    "b": "1965-09-07",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "f6e72239ab371cdf71f7d709",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 2.1/114",
+    "t": "i",
+    "n": "Seyed Hashem Ghiasi",
+    "a": [],
+    "b": "",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "746602a1853fe2e115184d72",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 2.1/115",
+    "t": "i",
+    "n": "Abbasali Howzan",
+    "a": [],
+    "b": "",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "7be67f0ed0f961719b8d7387",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 2.1/116",
+    "t": "i",
+    "n": "Ali Shiraz",
+    "a": [],
+    "b": "1962",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "9ee1a668a00a9e744f45606b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Iran/1, Part 2.1/117",
+    "t": "i",
+    "n": "Kamran Zareh",
+    "a": [],
+    "b": "",
+    "p": "Iran",
+    "x": [],
+    "c": "",
+    "l": "2026-12-08",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "74e181de51ff8014f950cd57",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/105",
+    "t": "e",
+    "n": "Aleksandrov Scientific Research_x000D_Technological Institute NITI",
+    "a": [
+     "ФГУП \"НИТИ им. А.П. Александрова"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "dd5e00d48c8b0358334f8688",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/106",
+    "t": "e",
+    "n": "Communication Center of the Ministry of_x000D_Defense",
+    "a": [
+     "Главный центр связи Вооруженных Сил Российской Федерации"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "5e1b27423eb5d90e229aa4c2",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/107",
+    "t": "e",
+    "n": "Federal Research Center Boreskov Institute_x000D_of Catalysis",
+    "a": [
+     "Федеральное государственное бюджетное учреждение науки \"Федеральный исследовательский центр \"Институт катализа им. Г. К. Борескова Сибирского отделения Российской академии наук_x000D_Институт катализа СО РАН"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "22d8d2af4416cf0628367f4f",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/108",
+    "t": "e",
+    "n": "Federal State Budgetary Enterprise of the_x000D_Administration of the President of Russia",
+    "a": [
+     "Управление Делами Президента Российской Федерации"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "339bc4974da45cc263dadb8b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/109",
+    "t": "e",
+    "n": "Federal State Budgetary Institution_x000D_“Special Flight Detachment ‘Russia’”",
+    "a": [
+     "Федеральное государственное бюджетное учреждение «Специальный летный отряд «Россия»"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "563ed87eab367e7532a62e45",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/110",
+    "t": "e",
+    "n": "Federal State Unitary Enterprise Dukhov_x000D_Automatics Research Institute",
+    "a": [
+     "Федеральное государственное унитарное предприятие «Всероссийский научно-исследовательский институт автоматики им. Н.Л. Духова» (ФГУП «ВНИИА»)"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "21747969105607913f7b4fb9",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/112",
+    "t": "e",
+    "n": "Forensic Center of Nizhniy Novgorod_x000D_Region Main Directorate of the Ministry of_x000D_Interior Affairs",
+    "a": [
+     "Центр судебно-медицинской экспертизы ГУ МВД по Нижегородской области"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "8f235e11437bf7c787e271b6",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/114",
+    "t": "e",
+    "n": "Irkut Research and Production Corporation_x000D_PJSC",
+    "a": [
+     "Публичное акционерное общество «Научно-производственная корпорация «Иркут»"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "0e7deeca792eabc0d0489b01",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/115",
+    "t": "e",
+    "n": "Scientific Research Institute of Computing_x000D_Machinery JSC",
+    "a": [
+     "Научно-исследовательский центр электронной вычислительной техники (НИЦЭВТ)"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "fdb91be1d499878bcf742757",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/116",
+    "t": "e",
+    "n": "Central Research Institute of Machine_x000D_Building JSC",
+    "a": [
+     "Центральный научно-исследовательский институт машиностроения (ЦНИИМаш",
+     "АО)"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "b314cce375898ab3c0247a4b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/121",
+    "t": "e",
+    "n": "Ministry of Defence of the Russian_x000D_Federation",
+    "a": [
+     "Министерство обороны Российской Федерации or Минобороны России"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "79a432722ccb4d56ce56a2bd",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/125",
+    "t": "e",
+    "n": "POLYUS Research Institute of M.F._x000D_Stelmakh JSC",
+    "a": [
+     "Акционерное Общество \"Научно-Исследовательский Институт \"Полюс\" Им. М.Ф.Стельмаха\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "0b04ef132d394e3152a93361",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/127",
+    "t": "e",
+    "n": "Radiotechnical and Information Systems_x000D_Concern",
+    "a": [
+     "Акционерное Общество \"Концерн \"Радиотехнические И Информационные Системы\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "bdefc3843d25488fa2ebc816",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/135",
+    "t": "e",
+    "n": "United Instrument Manufacturing_x000D_Corporation",
+    "a": [
+     "Акционерное Общество \"Объединенная Приборостроительная Корпорация\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2022-03-10",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "b8f6fb08f57f41902428ce3a",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/298",
+    "t": "e",
+    "n": "A.E. Nudelman Design Bureau of Precision_x000D_Machine Building JSC",
+    "a": [
+     "Акционерное общество \"Конструкторское бюро точного машиностроения им. А.Э. Нудельмана\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "9b7145bf4b8e753a75534f3b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/299",
+    "t": "e",
+    "n": "Scientific and Production Association_x000D_Russian Basic Information Technology JSC",
+    "a": [
+     "Научно-Производственное Объединение Русские Базовые Информационные Технологии"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "4f023864949ab6d97eda2395",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/322",
+    "t": "e",
+    "n": "Federal Institute for Scientific Research_x000D_Vychislitelnykh Kompleksov named after_x000D_M.A. Kartseva JSC",
+    "a": [
+     "АО \"Научно-исследовательский институт вычислительных комплексов им. М.А. Карцева\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "6d825d52a3953ad9f73e9d8a",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/323",
+    "t": "e",
+    "n": "L.D. Landau Institute for Theoretical_x000D_Physics - Russian Academy of Sciences_x000D_(RAS)",
+    "a": [
+     "Федеральное государственное бюджетное учреждение науки Институт теоретической физики им. Л.Д. Ландау Российской академии наук"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "83a6cb9cd3d3044f61017ebe",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/324",
+    "t": "e",
+    "n": "Valiev Institute of Physics and Technology_x000D_of Russian Academy of Sciences",
+    "a": [
+     "Федеральное государственное бюджетное учреждение науки Физико-технологический институт имени К.А. Валиева Российской академии наук"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "29ab87a7d3e7d33bb8643efe",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/328",
+    "t": "e",
+    "n": "The Federal Research Center Institute of_x000D_Applied Physics of the Russian Academy_x000D_of Sciences",
+    "a": [
+     "Федеральный исследовательский центр Институт прикладной физики Российской академии наук"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "5dea207c326b1a0bc493217b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/331",
+    "t": "e",
+    "n": "The Main Directorate of the General Staff_x000D_of the Armed Forces of the Russian_x000D_Federation",
+    "a": [
+     "Главное Разведывательное Управление"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "a11199b49466d4c60621bfea",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/333",
+    "t": "e",
+    "n": "The Chief Directorate for Special_x000D_Programmes of the Russian President",
+    "a": [
+     "Главное управление специальных программ Президента Российской Федерации"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "e8646bb0afc125a82964fb1b",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/335",
+    "t": "e",
+    "n": "Operating Organisation of the Zaporizhzhia_x000D_NPP",
+    "a": [
+     "АО \"Эксплуатирующая организация Запорожской АЭС\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "e620207926ff6a3449fde24f",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/339",
+    "t": "e",
+    "n": "Research and Production Corporation_x000D_Uralvagonzavod JSC",
+    "a": [
+     "ОАО Научно-производственная корпорация УралВагонЗавод имени Ф.Э. Дзержинского"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "f8da2c743c3e40335292d87e",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/341",
+    "t": "e",
+    "n": "Zhukovskiy Central Aerohydrodynamics_x000D_Institute (TsAGI)",
+    "a": [
+     "Федеральное Автономное Учреждение \"Центральный Аэрогидродинамический Институт Имени Профессора Н.Е. Жуковского\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "1429fb706573785e3f002b7d",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/342",
+    "t": "e",
+    "n": "Federal Financial Monitoring Service of the_x000D_Russian Federation",
+    "a": [
+     "Росфинмониторинг"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-02-23",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "8cc40063761be92133536847",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/343",
+    "t": "e",
+    "n": "Specialized Engineering and Design_x000D_Bureau of Electronic Systems Joint Stock Company",
+    "a": [
+     "Акционерное Общество \"Специализированное Конструкторско-Технологическое Бюро Электронных Систем\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-04-05",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "5c999c35098e99e42612b463",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/384",
+    "t": "e",
+    "n": "Research and Production Corporation_x000D_“Space Monitoring Systems, Information-_x000D_Control and Electromechanical_x000D_Complexes” named after A.G. Iosifyan",
+    "a": [
+     "Акционерное Общество \"Научно-Производственная Корпорация \"Космические Системы Мониторинга",
+     "Информационно-Управляющие И Электромеханические Комплексы\" Имени А.Г. Иосифьяна\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "4530765337b33aaf95179369",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/386",
+    "t": "e",
+    "n": "Federal State Financed Institution of_x000D_Science Physics and Technology Institute_x000D_named after A.F. Ioffe",
+    "a": [
+     "Физико-технический институт имени А.Ф.Иоффе"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "736ef2a21f431b1989789350",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/391",
+    "t": "e",
+    "n": "State Scientific Research Institute for_x000D_Organic Chemistry and Technology",
+    "a": [
+     "Федеральное государственное унитарное предприятие «Государственный научно-исследовательский институт органической химии и технологии»"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "f9326df12098b2c7e3847b4a",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 2/392",
+    "t": "e",
+    "n": "Joint Stock Company Research and_x000D_Development Enterprise Radiosvyaz",
+    "a": [
+     "Научно-Производственное Предприятие \"Радиосвязь\" Акционерное Общество"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "c0cdaad21e3c7191abd6b03a",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 3/9",
+    "t": "e",
+    "n": "Autonomous Non-Commercial_x000D_Organization Center “Nikeya”",
+    "a": [
+     "Автономная Некоммерческая Организация \"Центр Содействия Развитию Просветительских и Социальных Инициатив \"Никея\""
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "05b6c3e4b40a6d0979763346",
+   "observed_at": "2026-12-14T08:49Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CA",
+    "i": "Russia/1, Part 3/14",
+    "t": "e",
+    "n": "The Prosecutor General’s Office of the_x000D_Russian Federation",
+    "a": [
+     "Генеральная Прокуратура Российской Федерации"
+    ],
+    "b": "",
+    "p": "Russia / Russie",
+    "x": [],
+    "c": "",
+    "l": "2023-05-18",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
