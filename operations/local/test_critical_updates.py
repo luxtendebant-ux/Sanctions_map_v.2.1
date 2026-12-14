@@ -34,6 +34,10 @@ class ScanTests(unittest.TestCase):
   state,q,_=scan.merge_candidates({}, {'items':{}},[self.row()],self.now)
   new,newq,n=scan.merge_candidates(state,q,[{'ok':False,'items':[]}],self.now)
   self.assertEqual(q,newq);self.assertEqual(state['seen'],new['seen']);self.assertEqual(n,0)
+ def test_restored_or_new_source_has_its_own_cold_baseline(self):
+  state,q,n=scan.merge_candidates({'initialized':True,'seen':{},'observed_sources':['other']},{'items':{}},[self.row(date=None)],self.now)
+  self.assertEqual(n,0)
+  self.assertEqual(scan.merge_candidates(state,q,[self.row(title='Russia imposes new export ban on helium',date=None)],self.now)[2],1)
  def test_tracking_links_are_one_event(self):
   self.assertEqual(scan.canonical('https://x.test/a?utm_source=a&law=7#top'),'https://x.test/a?law=7')
  def test_slot_04_19_weekends_and_dst(self):
@@ -124,7 +128,7 @@ class GateTests(unittest.TestCase):
   with mock.patch.object(full,'assert_writer'),mock.patch.object(gate,'full_activity',return_value=self.activity),mock.patch.object(full,'remote_proof',return_value=[]):
    result=gate.record(self.root,self.root/'outputs/baseline.json',self.root/'outputs/critical-audit.json',self.root/'outputs/proof.json')
   self.assertTrue(result['same_day_full_record_refreshed']);self.assertFalse(result['full_cut_advanced'])
-  self.assertEqual(full.inspect(self.root,self.now)['phase'],'complete')
+  self.assertEqual(full.inspect(self.root,self.now)['phase'],'outside_schedule' if self.day.weekday()>4 else 'complete')
   next_day=self.now+dt.timedelta(days=1)
   while next_day.weekday()>4:next_day+=dt.timedelta(days=1)
   self.assertEqual(full.inspect(self.root,next_day)['phase'],'audit')

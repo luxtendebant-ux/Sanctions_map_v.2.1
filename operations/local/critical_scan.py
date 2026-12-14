@@ -167,10 +167,11 @@ def latest_slot(now):
    if candidate<=local:return candidate.isoformat()
 
 def merge_candidates(state,queue,results,now,known_urls=None):
- seen=dict(state.get('seen',{}));items=dict(queue.get('items',{}));cold=not state.get('initialized');known_urls=known_urls or set()
+ seen=dict(state.get('seen',{}));items=dict(queue.get('items',{}));observed=set(state.get('observed_sources',[]));known_urls=known_urls or set()
  added=0
  for source in results:
   if not source['ok']:continue
+  source_key=canonical(source.get('url',source['name']));cold=source_key not in observed;observed.add(source_key)
   for entry in source['items']:
    url=canonical(entry['url']);title=' '.join(entry['title'].split());snippet=' '.join(entry.get('snippet','').split())
    if source['name'].startswith('Leading-media-') and not LEADING.search(entry.get('publisher','')):continue
@@ -183,7 +184,7 @@ def merge_candidates(state,queue,results,now,known_urls=None):
    if published is not None and (now-published>dt.timedelta(hours=30) or published-now>dt.timedelta(minutes=5)):continue
    if event_id in items:continue
    items[event_id]={'event_id':event_id,'status':'pending','title':title,'url':url,'snippet':snippet[:1000],'source':source['name'],'source_level':source['level'],'published_at':published.isoformat() if published else None,'observed_at':now.isoformat(),'scope':SCOPE,'signal_only':True};added+=1
- return {'schema':'cm21-critical-scan/1','initialized':True,'seen':seen,'last_checked_at':now.isoformat()}, {'schema':'cm21-critical-queue/1','items':items},added
+ return {'schema':'cm21-critical-scan/1','initialized':True,'observed_sources':sorted(observed),'seen':seen,'last_checked_at':now.isoformat()}, {'schema':'cm21-critical-queue/1','items':items},added
 
 def scan(root,force=False,now=None):
  now=now or dt.datetime.now(dt.timezone.utc);base=root/'.codex';state_path=base/'critical-scan-state.json';state=load(state_path,{})
