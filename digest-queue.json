@@ -48458,6 +48458,68 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "16d907a550cb872d560f1a89",
+   "observed_at": "2026-12-14T08:22Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "CYB0130",
+    "t": "e",
+    "n": "Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)",
+    "a": [
+     "Центр радиоэлектронной разведки на средствах связи (ЦPPCC)",
+     "FSB CENTRE 16",
+     "16th Centre of the FSB",
+     "Berserk Bear",
+     "Dragonfly",
+     "Energetic Bear",
+     "Ghost Blizzard",
+     "Snake",
+     "Static Tundra",
+     "Turla",
+     "Unit 71330",
+     "Venomous Bear"
+    ],
+    "b": "",
+    "p": "The Cyber (Sanctions) (EU Exit) Regulations 2020",
+    "x": [],
+    "c": "Russia",
+    "l": "2026-12-14",
+    "d": "2026-12-14",
+    "op": "add",
+    "f": "2026-12-14"
+   }
+  },
+  {
+   "event_id": "53df2a36e80811416f3ea4ea",
+   "observed_at": "2026-12-14T08:22Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "GHR0179",
+    "t": "i",
+    "n": "Zhi CHEN",
+    "a": [
+     "陈志",
+     "ចេន ហ្ស៊ី",
+     "Vincent"
+    ],
+    "b": "16/12/1987",
+    "p": "The Global Human Rights Sanctions Regulations 2020",
+    "x": [
+     "010868617",
+     "N00081108"
+    ],
+    "c": "Cambodia, China",
+    "l": "2025-10-14",
+    "d": "2026-12-14",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
