@@ -38,8 +38,9 @@ def run(root,executable,prompt,model='gpt-6.1-sol',effort='medium',timeout=6900)
     proc.wait();return {'exit_code':proc.returncode,'timed_out':timed_out,'worker_pid':proc.pid,'transcript_saved':False}
 
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--executable',required=True);ap.add_argument('--prompt-base64',required=True);a=ap.parse_args()
-    try:result=run(a.root.resolve(),a.executable,base64.b64decode(a.prompt_base64,validate=True).decode('utf-8'))
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--executable',required=True);ap.add_argument('--prompt-base64',required=True);ap.add_argument('--timeout',type=int,default=6900);a=ap.parse_args()
+    if not 60<=a.timeout<=6900:ap.error('Worker timeout must be between 60 and 6900 seconds')
+    try:result=run(a.root.resolve(),a.executable,base64.b64decode(a.prompt_base64,validate=True).decode('utf-8'),timeout=a.timeout)
     except Exception as error:result={'exit_code':1,'timed_out':False,'error_type':type(error).__name__,'transcript_saved':False}
     print(json.dumps(result))
 

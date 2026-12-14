@@ -105,4 +105,11 @@ try {
     Write-Health 'worker_incomplete' @{next_attempt=$next.next_attempt}
     throw 'Digest worker incomplete; retry in one hour; queue retained'
   }
-} catch { Write-Health 'failed' @{error_type=$_.Exception.GetType().Name}; throw } finally { if($awake){$null=[CM21AwakeNative]::SetThreadExecutionState([uint32]2147483648)}; $mutex.ReleaseMutex(); $mutex.Dispose() }
+} catch { Write-Health 'failed' @{error_type=$_.Exception.GetType().Name}; throw } finally {
+  if($awake){$null=[CM21AwakeNative]::SetThreadExecutionState([uint32]2147483648)}
+  $mutex.ReleaseMutex();$mutex.Dispose()
+  # Drain only after the existing urgent digest/private work and after releasing
+  # its worker mutex. The critical launcher re-acquires that same mutex.
+  $critical=Join-Path $PSScriptRoot 'critical-dispatcher.ps1'
+  if(-not $DryRun -and (Test-Path -LiteralPath $critical) -and (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'critical-update-queue.json'))){& $critical -DrainOnly}
+}
