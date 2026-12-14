@@ -85,6 +85,13 @@ def worker_alive(state):
 
 def pending(root):return [v for v in load(root/'.codex/critical-update-queue.json',{'items':{}})['items'].values() if v.get('status')=='pending']
 
+def retry_time(now=None):
+ now=(now or dt.datetime.now(dt.timezone.utc)).astimezone(ZONE)
+ for days in (0,1):
+  for hour in (4,19):
+   slot=dt.datetime.combine(now.date()+dt.timedelta(days=days),dt.time(hour),ZONE)
+   if slot>now:return {'next_attempt':slot.isoformat()}
+
 def status(root,now=None,activity=None):
  now=now or dt.datetime.now(dt.timezone.utc);local=now.astimezone(ZONE);items=pending(root)
  activity=activity if activity is not None else (full_activity(root) if items else {'known':True,'active':False,'reason':'empty_queue'})
@@ -192,11 +199,13 @@ def record(root,baseline_path,audit_path,proof_path):
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);sub=p.add_subparsers(dest='command',required=True)
  sub.add_parser('status')
+ sub.add_parser('retry-time')
  c=sub.add_parser('capture');c.add_argument('--out',required=True)
  c=sub.add_parser('resolve');c.add_argument('--id',action='append',required=True);c.add_argument('--outcome',required=True);c.add_argument('--basis',required=True);c.add_argument('--source')
  c=sub.add_parser('record');c.add_argument('--baseline',required=True);c.add_argument('--audit',required=True);c.add_argument('--proof',required=True)
  a=p.parse_args();root=a.root.resolve()
  if a.command=='status':result=status(root)
+ elif a.command=='retry-time':result=retry_time()
  elif a.command=='capture':result=capture(root,safe_path(root,a.out))
  elif a.command=='resolve':result=resolve(root,a.id,a.outcome,a.basis,a.source)
  else:result=record(root,safe_path(root,a.baseline),safe_path(root,a.audit),safe_path(root,a.proof))

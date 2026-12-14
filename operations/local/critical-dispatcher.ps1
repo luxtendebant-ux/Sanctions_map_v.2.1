@@ -29,6 +29,10 @@ function Save-State($Value){
   $Value|ConvertTo-Json -Depth 4|Set-Content -LiteralPath ($path+'.tmp') -Encoding utf8
   Move-Item -LiteralPath ($path+'.tmp') -Destination $path -Force
 }
+function Next-Attempt {
+  try{return (Json-Python -Arguments @((Join-Path $PSScriptRoot 'critical_update.py'),'retry-time')).next_attempt}
+  catch{return [DateTimeOffset]::UtcNow.AddHours(12).ToString('o')}
+}
 $held=$false;$mutex=$null;$awake=0;$startedWorker=$false
 try {
   if(-not ('CM21AwakeNative' -as [type])){Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public static class CM21AwakeNative { [DllImport("kernel32.dll", SetLastError=true)] public static extern uint SetThreadExecutionState(uint flags); }'}
@@ -61,10 +65,11 @@ try {
   $after=Json-Python -Arguments @((Join-Path $PSScriptRoot 'critical_update.py'),'status')
   $state.phase=if($worker.exit_code -eq 0 -and -not $worker.timed_out -and $after.pending -eq 0){'completed'}else{'pending_retry'}
   $state.finished_at=[DateTimeOffset]::UtcNow.ToString('o');$state.pending=$after.pending
-  if($state.phase -ne 'completed'){$state.next_attempt=[DateTimeOffset]::UtcNow.AddMinutes(15).ToString('o')}
+  $state.worker_exit_code=$worker.exit_code;$state.timed_out=$worker.timed_out
+  if($state.phase -ne 'completed'){$state.next_attempt=Next-Attempt}
   Save-State $state
 }catch{
-  if($startedWorker){Save-State @{phase='pending_retry';error_type=$_.Exception.GetType().Name;queue_retained=$true;next_attempt=[DateTimeOffset]::UtcNow.AddMinutes(15).ToString('o')}}
+  if($startedWorker){Save-State @{phase='pending_retry';error_type=$_.Exception.GetType().Name;queue_retained=$true;next_attempt=(Next-Attempt)}}
   throw
 }finally{
   if($held){$mutex.ReleaseMutex()};if($mutex){$mutex.Dispose()}

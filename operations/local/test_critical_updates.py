@@ -80,6 +80,13 @@ class GateTests(unittest.TestCase):
    workday=dt.datetime(2026,12,14,4,tzinfo=gate.ZONE)
    self.assertEqual(gate.status(self.root,workday,self.activity)['reason'],'full_recovery_priority')
    self.assertTrue(gate.status(self.root,workday.replace(hour=19),self.activity)['ready'])
+ def test_unsuccessful_review_waits_for_next_slot_not_fifteen_minutes(self):
+  now=dt.datetime(2026,12,14,9,18,tzinfo=gate.ZONE)
+  self.assertEqual(gate.retry_time(now)['next_attempt'],'2026-12-14T19:00:00+01:00')
+  self.assertEqual(gate.retry_time(now.replace(hour=19))['next_attempt'],'2026-12-15T04:00:00+01:00')
+  self.assertEqual(gate.retry_time(dt.datetime(2027,3,27,19,1,tzinfo=gate.ZONE))['next_attempt'],'2027-03-28T04:00:00+02:00')
+  self.put('.codex/critical-worker-state.json',{'phase':'pending_retry',**gate.retry_time(now)})
+  self.assertEqual(gate.status(self.root,now+dt.timedelta(minutes=15),self.activity)['reason'],'retry_cooldown')
  def test_targeted_summary_edit_is_allowed(self):gate.validate_scope(self.baseline,self.html.replace('"old"','"new"'))
  def test_quick_update_cannot_advance_full_cut(self):
   with self.assertRaises(ValueError):gate.validate_scope(self.baseline,self.html.replace(self.cut,'01.01.2099'))

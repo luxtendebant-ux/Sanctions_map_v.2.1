@@ -19,6 +19,8 @@
 """
 import csv, io, json, os, re, sys, time, hashlib, datetime, urllib.request
 import xml.etree.ElementTree as ET
+import zipfile
+from decimal import Decimal
 
 csv.field_size_limit(10**8)
 UA = {"User-Agent": "cm2-screen-index/1.0 (+https://luxtendebant-ux.github.io/Sanctions_map_v.2.1/)"}
@@ -219,11 +221,84 @@ def parse_uk(files):
     return out, rep
 
 
+CA_HEADERS = {
+    'regulation': 'Country-Pays', 'entity or ship': 'EntityOrShip-EntiteOuNavire',
+    'last name': 'LastName-NomDeFamille', 'given names': 'GivenName-Prenom',
+    'aliases': 'Aliases-Alias', 'ship imo number': 'ShipIMONumber-NumeroOMIDuNavire',
+    'date of birth or ship build date': 'DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire',
+    'schedule': 'Schedule-Annexe', 'item number': 'Item-NumeroDarticle',
+    'date of listing': 'DateOfListing-DateDinscription',
+}
+
+
+def ca_workbook_records(raw):
+    """The official .xml URL also serves OOXML. Read data only, never Excel code."""
+    ns = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+        infos = archive.infolist()
+        if len(infos) > 200 or sum(i.file_size for i in infos) > 64_000_000 or any(i.file_size > 32_000_000 for i in infos):
+            raise ValueError('CA workbook exceeds bounded data limits')
+        workbook = ET.fromstring(archive.read('xl/workbook.xml'))
+        prop = workbook.find('s:workbookPr', ns)
+        epoch = datetime.datetime(1904, 1, 1) if prop is not None and prop.get('date1904') in ('1', 'true') else datetime.datetime(1899, 12, 30)
+        shared = []
+        if 'xl/sharedStrings.xml' in archive.namelist():
+            shared = [''.join(t.text or '' for t in s.iter('{%s}t' % ns['s'])) for s in ET.fromstring(archive.read('xl/sharedStrings.xml'))]
+        styles = ET.fromstring(archive.read('xl/styles.xml'))
+        formats = {int(f.get('numFmtId')): f.get('formatCode', '') for f in styles.findall('s:numFmts/s:numFmt', ns)}
+        date_styles = set()
+        for i, xf in enumerate(styles.findall('s:cellXfs/s:xf', ns)):
+            fmt = int(xf.get('numFmtId', '0'))
+            pattern = re.sub(r'"[^"]*"|\[[^]]*\]|\\.', '', formats.get(fmt, '')).lower()
+            if 14 <= fmt <= 22 or 45 <= fmt <= 47 or re.search('[ymd]', pattern):
+                date_styles.add(i)
+
+        def value(cell):
+            v = cell.find('s:v', ns); text = v.text or '' if v is not None else ''
+            if cell.get('t') == 's': return shared[int(text)] if text else ''
+            if cell.get('t') == 'inlineStr': return ''.join(t.text or '' for t in cell.findall('.//s:t', ns))
+            if text and cell.get('t') not in ('str', 'd', 'e', 'b'):
+                if int(cell.get('s', '0')) in date_styles:
+                    return (epoch + datetime.timedelta(days=float(text))).date().isoformat()
+                return format(Decimal(text).normalize(), 'f')
+            if cell.get('t') in ('e', 'b'): raise ValueError('Unexpected CA data cell type')
+            return text
+
+        candidates = []
+        for name in archive.namelist():
+            if not re.fullmatch(r'xl/worksheets/sheet\d+\.xml', name): continue
+            rows = ET.fromstring(archive.read(name)).findall('s:sheetData/s:row', ns)
+            if not rows: continue
+            columns = {}
+            for cell in rows[0].findall('s:c', ns):
+                header = clean(value(cell)).casefold()
+                matches = [field for prefix, field in CA_HEADERS.items() if header.startswith(prefix)]
+                if matches: columns[re.sub(r'\d', '', cell.get('r', ''))] = matches[0]
+            if set(columns.values()) != set(CA_HEADERS.values()): continue
+            records = []
+            for row in rows[1:]:
+                record = {}
+                for cell in row.findall('s:c', ns):
+                    field = columns.get(re.sub(r'\d', '', cell.get('r', '')))
+                    if not field: continue
+                    if cell.find('s:f', ns) is not None: raise ValueError('Formulas are not CA source records')
+                    text = clean(value(cell))
+                    if field.startswith(('DateOfBirth', 'DateOfListing')) and re.fullmatch(r'\d{4}/\d{2}/\d{2}', text): text = text.replace('/', '-')
+                    record[field] = text
+                if any(record.get(k) for k in ('EntityOrShip-EntiteOuNavire', 'LastName-NomDeFamille', 'GivenName-Prenom')):
+                    missing = [k for k in ('Country-Pays', 'Item-NumeroDarticle') if not record.get(k)]
+                    if missing: raise ValueError('Incomplete CA identity at row %s: %s' % (row.get('r'), ', '.join(missing)))
+                    records.append(record)
+            candidates.append(records)
+        if len(candidates) != 1: raise ValueError('A single complete CA data table is required')
+        return candidates[0]
+
+
 def parse_ca(files):
-    root = ET.fromstring(files["xml"])
+    raw = files['xml']
+    records = ca_workbook_records(raw) if raw.startswith(b'PK\x03\x04') else [{c.tag: clean(c.text) for c in rec} for rec in ET.fromstring(raw).iter('record')]
     out = []
-    for i, rec in enumerate(root.iter("record")):
-        f = {c.tag: clean(c.text) for c in rec}
+    for f in records:
         ent = f.get("EntityOrShip-EntiteOuNavire", "")
         imo = f.get("ShipIMONumber-NumeroOMIDuNavire", "")
         name = ent or " ".join(x for x in [f.get("GivenName-Prenom", ""), f.get("LastName-NomDeFamille", "")] if x)
@@ -234,6 +309,7 @@ def parse_ca(files):
         rid = "%s/%s/%s" % (f.get("Country-Pays", "").split(" / ")[0], f.get("Schedule-Annexe", ""), f.get("Item-NumeroDarticle", ""))
         out.append(entry("CA", rid, typ, name, al, f.get("DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire", "") if typ == "i" else "",
                          f.get("Country-Pays", ""), f.get("DateOfListing-DateDinscription", ""), [imo] if imo else [], ""))
+    if len({key(e) for e in out}) != len(out): raise ValueError('Duplicate CA record identity')
     return out, ""
 
 
