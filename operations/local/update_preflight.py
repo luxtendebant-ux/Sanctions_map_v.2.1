@@ -46,21 +46,31 @@ def resolve_runtime(runtime,key):
     discovered=shutil.which(key)
     return discovered if discovered and Path(discovered).is_file() else None
 
+def active_full_automation(root):
+    path=root/'.codex/full-update-automation.json'
+    if not path.exists():return '2-1'
+    value=json.loads(path.read_text(encoding='utf-8-sig'))
+    aid=value.get('automation_id')
+    if not isinstance(aid,str) or not aid.strip():raise ValueError('Invalid active full automation ID')
+    return aid
+
 def inspect(root,codex_home,owner=None,now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     issues=[]
     schedules=project_automations(root,codex_home)
-    for aid in ['2-1','weekday-compliance-map-update','automation-2']:
+    active=active_full_automation(root)
+    expected=EXPECTED_AUTOMATIONS|{active}
+    for aid in dict.fromkeys([active,'2-1','weekday-compliance-map-update','automation-2']):
         schedule=schedules.get(aid)
         if not schedule:
             issues.append('missing_automation:'+aid);continue
-        if aid=='2-1':
+        if aid==active:
             if schedule.get('status')!='ACTIVE' or schedule.get('rrule')!=RULE:
                 issues.append('weekday_0100_with_0400_0700_recovery_schedule_mismatch')
         elif schedule.get('status')!='PAUSED':
             issues.append('duplicate_model_schedule_active:'+aid)
     for aid,schedule in schedules.items():
-        if aid not in EXPECTED_AUTOMATIONS and schedule.get('status')=='ACTIVE':
+        if aid not in expected and schedule.get('status')=='ACTIVE':
             issues.append('unexpected_project_automation_active:'+aid)
     operator=schedules.get('2-1-3',{})
     if operator.get('status')!='ACTIVE' or operator.get('rrule')!='FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=15':
