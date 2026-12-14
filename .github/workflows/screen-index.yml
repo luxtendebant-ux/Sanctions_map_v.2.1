@@ -63,12 +63,13 @@ jobs:
       - name: Сохранить производные данные
         if: github.event_name != 'pull_request'
         run: |
-          git add -- map-data-open.json deadlines.ics screen-index.json screen-delta.json screen-fetch-status.json digest-queue.json status.json
-          if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Данные и технический статус карты $(date -u +%FT%RZ)"
-          git push origin HEAD:main
+          refresh=""
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            refresh="--refresh-lists"
+          fi
+          NODE_PATH="$RUNNER_TEMP/cm-browser/node_modules" python3 -I .github/screen/publish_derived.py $refresh
   verify:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
