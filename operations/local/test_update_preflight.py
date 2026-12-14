@@ -4,9 +4,22 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest import mock
-from update_preflight import ZONE,RULE,EXPECTED_AUTOMATIONS,next_nominal,project_automations,resolve_runtime
+from update_preflight import ZONE,RULE,EXPECTED_AUTOMATIONS,next_nominal,project_automations,resolve_runtime,active_full_automation
 
 class CalendarTests(unittest.TestCase):
+    def test_replacement_uses_explicit_local_id_and_old_default_is_preserved(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);self.assertEqual(active_full_automation(root),'2-1')
+            (root/'.codex').mkdir()
+            (root/'.codex/full-update-automation.json').write_text(json.dumps({'automation_id':'replacement'}),encoding='utf-8')
+            self.assertEqual(active_full_automation(root),'replacement')
+
+    def test_invalid_replacement_does_not_silently_allow_another_writer(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/'.codex').mkdir()
+            (root/'.codex/full-update-automation.json').write_text('{}',encoding='utf-8')
+            with self.assertRaises(ValueError):active_full_automation(root)
+
     def test_operator_queue_is_allowed_and_duplicate_full_schedules_stay_separate(self):
         self.assertIn('2-1-3',EXPECTED_AUTOMATIONS)
         self.assertIn('2-1',EXPECTED_AUTOMATIONS)
