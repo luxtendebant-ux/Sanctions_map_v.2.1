@@ -50,7 +50,9 @@ def safe_path(root,value):
  if not path.is_relative_to(root.resolve()):raise ValueError('Proof paths must stay inside the project')
  return path
 
-def full_activity(root,codex_home=None):
+def full_activity(root,codex_home=None,include_native=True):
+ if include_native and worker_alive(load(root/'.codex/full-update-native-state.json',{})):
+  return {'known':True,'active':True,'reason':'native_full_worker'}
  home=codex_home or Path.home()/'.codex'
  active=load(root/'.codex/full-update-automation.json',{}).get('automation_id')
  if not active:return {'known':False,'active':True,'reason':'full_automation_id_missing'}
