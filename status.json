@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-15T00:02:59+00:00",
+ "checked_at": "2026-12-15T00:11:39+00:00",
  "map": {
   "cut": "14.12.2026",
   "updated_at": "14.12.2026, 01:57 (CET, Амстердам)",
@@ -10491,337 +10491,335 @@
    {
     "event_id": "74e181de51ff8014f950cd57",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "dd5e00d48c8b0358334f8688",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "5e1b27423eb5d90e229aa4c2",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "22d8d2af4416cf0628367f4f",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "339bc4974da45cc263dadb8b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "563ed87eab367e7532a62e45",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "21747969105607913f7b4fb9",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "8f235e11437bf7c787e271b6",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "0e7deeca792eabc0d0489b01",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "fdb91be1d499878bcf742757",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "b314cce375898ab3c0247a4b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "79a432722ccb4d56ce56a2bd",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "0b04ef132d394e3152a93361",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "bdefc3843d25488fa2ebc816",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "b8f6fb08f57f41902428ce3a",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "9b7145bf4b8e753a75534f3b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "4f023864949ab6d97eda2395",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "6d825d52a3953ad9f73e9d8a",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "83a6cb9cd3d3044f61017ebe",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "29ab87a7d3e7d33bb8643efe",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "5dea207c326b1a0bc493217b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "a11199b49466d4c60621bfea",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "e8646bb0afc125a82964fb1b",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "e620207926ff6a3449fde24f",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "f8da2c743c3e40335292d87e",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "1429fb706573785e3f002b7d",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "8cc40063761be92133536847",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "5c999c35098e99e42612b463",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "4530765337b33aaf95179369",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "736ef2a21f431b1989789350",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "f9326df12098b2c7e3847b4a",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "c0cdaad21e3c7191abd6b03a",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "05b6c3e4b40a6d0979763346",
     "observed_at": "2026-12-14T08:49Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "5799e1b9ef8666c98c5879a3",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "7b59798aea155c50e9e419f9",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "dec00bf2685ccbfa868fb668",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "a885ff671ae20b8ac88fdae3",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "11085d7cb377f870932bcb07",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "8dccf9c94d9be3c130e99632",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "4bef1f72b79a4bed46f546fa",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "1bee62c2606fcadb3c218406",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "a68ae399ed8d45b1ee77e3fc",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "54eb8f51fdcef0eea1c753a5",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "dc9edd35f769a6c466eb738f",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "aec6b875dd1183ff0a62f5f4",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "974af06f8aa453b443f2250c",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "089f4581d242badff331cd75",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "0673b8bfc24b374a7f861941",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "576f35eaf3757cfd0d765dcc",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "dcf6de90afd4bd3eb21e417f",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "3213d98f9f414e22ababcc77",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "00f8c38c19b6f4ba6bf2e35e",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "ec24a1f1bbf2d0390f71b10f",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "5e6458c237661b143ee878a8",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "3a0b14d87d36daafbec63b49",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "472d8d5f9cf80480935f34e4",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "37cc309520de679c5c741ac7",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "d6634581094072f10592d8b3",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "d92cc61aaa08f3ff8af99294",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "9750483418bd5775c51fe569",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "0658d07759ccb6748acf09f4",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "c273a7865540ce86a464efbc",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "9b2359f7d2811dba98dbed6b",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "17904577d7d573d6e37b3fdb",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "9c56cd6cc6fe79a5d82904f5",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "1cde033127ebf4bf98d12431",
     "observed_at": "2026-12-15T00:00Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    }
   ]
  },
- "issues": [
-  "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
- ],
- "health": "attention"
+ "issues": [],
+ "health": "ok"
 }
