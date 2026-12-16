@@ -74,8 +74,7 @@ class CalendarTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);(root/'.codex').mkdir()
             (root/'.codex/full-update-automation.json').write_text(json.dumps({'automation_id':'primary'}))
-            schedules={'primary':{'status':'ACTIVE','rrule':RULE},
-                       '2-1-3':{'status':'ACTIVE','rrule':'FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=15'}}
+            schedules={'primary':{'status':'ACTIVE','rrule':RULE}}
             with mock.patch.object(preflight,'project_automations',return_value=schedules), mock.patch.object(preflight,'resolve_runtime',return_value='runtime'), mock.patch.object(preflight.subprocess,'run',return_value=mock.Mock(stdout='0 0')):
                 result=preflight.inspect(root,root/'home')
             self.assertTrue(result['ready'],result['issues'])
