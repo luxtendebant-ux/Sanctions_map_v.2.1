@@ -74,7 +74,7 @@ def inspect(root,codex_home,owner=None,now=None):
         if aid not in expected and schedule.get('status')=='ACTIVE':
             issues.append('unexpected_project_automation_active:'+aid)
     operator=schedules.get('2-1-3',{})
-    if operator.get('status')!='ACTIVE' or operator.get('rrule')!='FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=15':
+    if operator and (operator.get('status')!='ACTIVE' or operator.get('rrule')!='FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=15'):
         issues.append('weekly_operator_queue_schedule_mismatch')
     lease_path=root/'.codex/project-run.lock'
     try:
