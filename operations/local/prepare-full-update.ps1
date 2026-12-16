@@ -6,7 +6,8 @@ $manifest=Get-AppxPackageManifest -Package $package
 $entry=$manifest.Package.Applications.Application | Where-Object Id -EQ 'App' | Select-Object -First 1
 $desktopExe=Join-Path $package.InstallLocation ([string]$entry.Executable)
 if(-not (Test-Path -LiteralPath $desktopExe)){throw 'Codex desktop executable missing'}
-$running=@(Get-Process -Name ChatGPT -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $desktopExe }).Count -gt 0
+$processName=[IO.Path]::GetFileNameWithoutExtension($desktopExe)
+$running=@(Get-Process -Name $processName -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $desktopExe }).Count -gt 0
 if(-not $running -and -not $ProbeOnly){
   Start-Process -FilePath $desktopExe -WindowStyle Hidden
   $running=$true
