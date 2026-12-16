@@ -8,7 +8,7 @@ import subprocess
 import tomllib
 from zoneinfo import ZoneInfo
 
-RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1,4,7;BYMINUTE=0'
+RULE='FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1;BYMINUTE=0'
 ZONE=ZoneInfo('Europe/Amsterdam')
 EXPECTED_AUTOMATIONS={'2-1','weekday-compliance-map-update','automation-2','2-1-3'}
 
@@ -63,10 +63,11 @@ def inspect(root,codex_home,owner=None,now=None):
     for aid in dict.fromkeys([active,'2-1','weekday-compliance-map-update','automation-2']):
         schedule=schedules.get(aid)
         if not schedule:
-            issues.append('missing_automation:'+aid);continue
+            if aid==active:issues.append('missing_automation:'+aid)
+            continue # Retired duplicate definitions may be deleted by the operator.
         if aid==active:
             if schedule.get('status')!='ACTIVE' or schedule.get('rrule')!=RULE:
-                issues.append('weekday_0100_with_0400_0700_recovery_schedule_mismatch')
+                issues.append('weekday_0100_schedule_mismatch')
         elif schedule.get('status')!='PAUSED':
             issues.append('duplicate_model_schedule_active:'+aid)
     for aid,schedule in schedules.items():
