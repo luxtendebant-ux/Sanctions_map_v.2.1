@@ -32,7 +32,21 @@ def decide(gate, desktop, native, scoped, writer_busy=False):
         return {"ready": False, "reason": "critical_worker_active"}
     return {"ready": True, "reason": "incomplete_release_without_worker"}
 
+def lease_health(root):
+    path = root / ".codex/project-run.lock"
+    try:
+        value = json.loads(path.read_text(encoding="utf-8-sig"))
+    except FileNotFoundError:
+        return {"busy": False, "valid": True}
+    except (ValueError, OSError):
+        return {"busy": True, "valid": False}
+    return {"busy": True, "valid": isinstance(value, dict) and bool(value.get("owner") and value.get("started_at"))}
+
 def status(root):
+    lease = lease_health(root)
+    if not lease["valid"]:
+        return {"ready": False, "reason": "invalid_project_lease", "gate_phase": "blocked",
+                "model_called": False, "operator_repair_required": True}
     gate = full.inspect(root, remote=True)
     if gate.get("phase") in ("complete", "outside_schedule") or not gate.get("due"):
         return {"ready": False, "reason": gate.get("phase"), "gate_phase": gate.get("phase"), "model_called": False}
@@ -43,7 +57,7 @@ def status(root):
     desktop = critical.full_activity(root, include_native=False)
     native = native_activity(root)
     scoped = {"active": critical.worker_alive(load(root / ".codex/critical-worker-state.json", {}))}
-    result = decide(gate, desktop, native, scoped, (root / ".codex/project-run.lock").exists())
+    result = decide(gate, desktop, native, scoped, lease["busy"])
     return {**result, "gate_phase": gate.get("phase"), "desktop": desktop,
             "native": native, "critical": scoped, "model_called": False}
 
