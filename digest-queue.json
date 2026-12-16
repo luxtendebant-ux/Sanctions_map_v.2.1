@@ -50472,6 +50472,535 @@
     "op": "add",
     "f": "2026-12-16"
    }
+  },
+  {
+   "event_id": "eff7abd79e209068923792af",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56444",
+    "t": "i",
+    "n": "WHYMS, Khadaff Travaldo",
+    "a": [],
+    "b": "1986-03-27",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "0217158"
+    ],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "d0f6c95f44607a0260446a72",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56522",
+    "t": "i",
+    "n": "DELANCY, Domonick Cordell",
+    "a": [],
+    "b": "1988-06-03",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "232e65764e9e1c565a750aae",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56523",
+    "t": "i",
+    "n": "FERGUSON, Darren Arthur",
+    "a": [],
+    "b": "1970-08-13",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "66ea88de2fae76353679f2a7",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56524",
+    "t": "i",
+    "n": "SCAVELLA, Joshua McDonald",
+    "a": [],
+    "b": "1978-11-06",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "6897682afa5c4adc20eeee5a",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56525",
+    "t": "i",
+    "n": "DAVIS, Riccardo Adolphus",
+    "a": [],
+    "b": "1965-12-19",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "72a905c282f8e2908466984e",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56526",
+    "t": "i",
+    "n": "SYMONETTE, Prince Albert",
+    "a": [],
+    "b": "1972-11-21",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "0123446"
+    ],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "0199e45ba87a04f71162e273",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56528",
+    "t": "e",
+    "n": "TOP NOTCH BUILDERS LIMITED",
+    "a": [
+     "TOP NOTCH BUILDERS AND HEAVY EQUIPMENT"
+    ],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "9a0beaf02fcc52ae3e169fce",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56529",
+    "t": "e",
+    "n": "PPP INVESTMENTS AND CONSTRUCTION CO. LTD",
+    "a": [
+     "PPP INVESTMENTS & CONSTRUCTION CO. LTD"
+    ],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "c5f5daf4c642f098ef6c84db",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56530",
+    "t": "i",
+    "n": "HIELD, Samson Robert",
+    "a": [],
+    "b": "1963-08-06",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "0069671"
+    ],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "5f3508339c7954c13c18c42f",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56531",
+    "t": "i",
+    "n": "BOWE, Alecia Shawjuan",
+    "a": [],
+    "b": "1971-12-28",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "00633ccc27baee7845464d46",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56532",
+    "t": "e",
+    "n": "BOWEPARTNERS AND ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL AND ATTORNEYS-AT-LAW",
+    "a": [
+     "BOWEPARTNERS & ASSOCIATES",
+     "BOWEPARTNERS & ASSOCIATES MANAGEMENT COMPANY LIMITED COUNSEL & ATTORNEYS-AT-LAW"
+    ],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "2314623f5fb341660e88dc67",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56533",
+    "t": "e",
+    "n": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+    "a": [
+     "BOWEPARTNERS & ASSOCIATES CORPORATE SERVICES LIMITED"
+    ],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "3b363772a9d41d16ce4fbbd1",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56534",
+    "t": "e",
+    "n": "COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD",
+    "a": [
+     "COMPLETE CONSTRUCTION INVESTMENT & DEVELOPMENT CO. LTD"
+    ],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "d58903bcbb4fc07a922537e5",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56652",
+    "t": "i",
+    "n": "BOWE JR., Mario Alexander",
+    "a": [],
+    "b": "1987-11-28",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "0164027"
+    ],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "e5d19af782f710f1e9dcd088",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56653",
+    "t": "i",
+    "n": "MEDINA MARMOLEJO, Ricardo",
+    "a": [],
+    "b": "1959-05-17",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "19388284"
+    ],
+    "c": "Bahamas, The, Colombia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "051b232292cf342121ae4a62",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56654",
+    "t": "i",
+    "n": "OLIVER, Elvis Elkana",
+    "a": [],
+    "b": "1975-01-22",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "0184316"
+    ],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "fa1cedbb5ea54efb8283d983",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56732",
+    "t": "i",
+    "n": "SMITH, Pedro Vincent",
+    "a": [],
+    "b": "1969-06-09",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "1dca64a932ed8b2a43f9bb1b",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56734",
+    "t": "i",
+    "n": "ELLIS, Sheikh Vashon",
+    "a": [],
+    "b": "1976-05-26",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "b998dda11a799cd8ad1b5dca",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56736",
+    "t": "i",
+    "n": "DAVIDSON, Danny",
+    "a": [],
+    "b": "1950-02-24",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [
+     "1541964"
+    ],
+    "c": "Jamaica",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "068a7aaadeb89e3b09f444e2",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56738",
+    "t": "i",
+    "n": "SEYMOUR, Vandyke",
+    "a": [],
+    "b": "1967-05-15",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "4fa2b9732ab7abd043c6b4c2",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56739",
+    "t": "i",
+    "n": "SEYMOUR, Raleigh",
+    "a": [],
+    "b": "1971-01-18",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "a75f49495ad197b4c018e8b3",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "56741",
+    "t": "i",
+    "n": "BASSETT, Dwayne Andrew",
+    "a": [],
+    "b": "1981-10-03",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "c8b702c4ccf0dd00d5aa33fc",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59352",
+    "t": "a",
+    "n": "C6-JET",
+    "a": [],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "edaacc9608d16eda82c217da",
+   "observed_at": "2026-12-16T15:28Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59353",
+    "t": "e",
+    "n": "K.W. PAVING LTD.",
+    "a": [],
+    "b": "",
+    "p": "ILLICIT-DRUGS-EO14059",
+    "x": [],
+    "c": "Bahamas, The",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
   }
  ]
 }
