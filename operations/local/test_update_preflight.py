@@ -24,8 +24,8 @@ class CalendarTests(unittest.TestCase):
         self.assertIn('2-1-3',EXPECTED_AUTOMATIONS)
         self.assertIn('2-1',EXPECTED_AUTOMATIONS)
 
-    def test_single_schedule_has_primary_start_and_two_recovery_slots(self):
-        self.assertEqual(RULE,'FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1,4,7;BYMINUTE=0')
+    def test_single_primary_schedule_starts_only_at_one(self):
+        self.assertEqual(RULE,'FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=1;BYMINUTE=0')
 
     def test_friday_after_release_skips_weekend(self):
         got=next_nominal(dt.datetime(2026,12,4,1,1,tzinfo=ZONE))
@@ -68,5 +68,16 @@ class CalendarTests(unittest.TestCase):
             fallback=Path(tmp)/'node.exe';fallback.touch()
             with mock.patch('update_preflight.shutil.which',return_value=str(fallback)):
                 self.assertEqual(resolve_runtime({'node':str(Path(tmp)/'removed-node.exe')},'node'),str(fallback))
+
+    def test_deleted_retired_automations_do_not_block_primary(self):
+        import update_preflight as preflight
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/'.codex').mkdir()
+            (root/'.codex/full-update-automation.json').write_text(json.dumps({'automation_id':'primary'}))
+            schedules={'primary':{'status':'ACTIVE','rrule':RULE}}
+            with mock.patch.object(preflight,'project_automations',return_value=schedules), mock.patch.object(preflight,'resolve_runtime',return_value='runtime'), mock.patch.object(preflight.subprocess,'run',return_value=mock.Mock(stdout='0 0')):
+                result=preflight.inspect(root,root/'home')
+            self.assertTrue(result['ready'],result['issues'])
+
 
 if __name__=='__main__':unittest.main()

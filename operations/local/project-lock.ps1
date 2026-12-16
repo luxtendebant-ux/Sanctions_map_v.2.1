@@ -47,18 +47,34 @@ function Acquire-Lease {
     if($env:CODEX_THREAD_ID){$newLease.thread_id=$env:CODEX_THREAD_ID}
     # This PID identifies the acquisition command, not the lifetime of an agent turn.
     $newLease.acquired_by_process_id=$PID
-    $file=[IO.File]::Open($LockPath,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::None)
+    # Publish only a fully written lease. A crash while staging cannot leave
+    # a zero-byte public lock that blocks every subsequent scheduled run.
+    $staged=$LockPath+'.'+$newLease.lease_id+'.tmp'
     try{
-      $bytes=[Text.Encoding]::UTF8.GetBytes(($newLease|ConvertTo-Json -Compress))
-      $file.Write($bytes,0,$bytes.Length);$file.Flush($true)
-    }finally{$file.Dispose()}
+      $file=[IO.File]::Open($staged,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::None)
+      try{
+        $bytes=[Text.Encoding]::UTF8.GetBytes(($newLease|ConvertTo-Json -Compress))
+        $file.Write($bytes,0,$bytes.Length);$file.Flush($true)
+      }finally{$file.Dispose()}
+      [IO.File]::Move($staged,$LockPath)
+    }finally{if(Test-Path -LiteralPath $staged){Remove-Item -LiteralPath $staged}}
     return $newLease
   }
 }
 function Release-Lease {
   With-Mutex {
     $current=Read-Lease
-    if($current){Assert-Lease $current;Remove-Item -LiteralPath $LockPath}
+    if($current){
+      Assert-Lease $current
+      for($attempt=0;$attempt -lt 10;$attempt++){
+        try{Remove-Item -LiteralPath $LockPath -ErrorAction Stop;break}
+        catch{
+          if($attempt -eq 9){throw}
+          # A brief read-only observer can hold the file open on Windows.
+          Start-Sleep -Milliseconds 20
+        }
+      }
+    }
   }
 }
 try{

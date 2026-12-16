@@ -74,5 +74,32 @@ class LeaseTests(unittest.TestCase):
         winner=json.loads(self.lock.read_text())['owner']
         self.assertEqual(self.call('Release',winner).returncode,0)
 
+    def test_empty_lease_is_preserved_until_operator_repairs_it(self):
+        self.lock.touch()
+        self.assertNotEqual(self.call('Acquire').returncode,0)
+        self.assertEqual(self.lock.read_bytes(),b'')
+
+    def test_published_lease_is_always_complete_json(self):
+        from threading import Event, Thread
+        import time
+        done=Event();invalid=[]
+        def observe():
+            while not done.is_set():
+                try:
+                    value=json.loads(self.lock.read_text())
+                    if not value.get('owner') or not value.get('lease_id'):invalid.append('incomplete')
+                except FileNotFoundError:pass
+                except PermissionError:pass
+                except ValueError:invalid.append('invalid JSON')
+                time.sleep(.001)
+        thread=Thread(target=observe);thread.start()
+        try:
+            for i in range(5):
+                self.assertEqual(self.call('Acquire',f'atomic-{i}').returncode,0)
+                self.assertEqual(self.call('Release',f'atomic-{i}').returncode,0)
+        finally:done.set();thread.join()
+        self.assertFalse(invalid,invalid[:5])
+        self.assertFalse(list(self.lock.parent.glob('*.tmp')))
+
 if __name__=='__main__':
     unittest.main()

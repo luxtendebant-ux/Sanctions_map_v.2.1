@@ -23,8 +23,9 @@ class StartupPowerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             probe=Path(tmp)/SCRIPT.name;shutil.copy2(SCRIPT,probe)
             result=self.run_ps(probe,'-ProbeOnly')
-            self.assertEqual(result.returncode,0,result.stderr)
+            self.assertIn(result.returncode,(0,2),result.stderr)
             health=json.loads((Path(tmp)/'full-update-startup-health.json').read_text(encoding='utf-8-sig'))
+            self.assertEqual(result.returncode,0 if health['status']=='ready' else 2)
             self.assertTrue(health['awake_request_verified']);self.assertFalse(health['power_hold_active']);self.assertIn('released_at',health)
             self.assertTrue(health['probe_only']);self.assertFalse(health['legal_review_performed'])
 if __name__=='__main__':unittest.main()

@@ -22,12 +22,26 @@ function Save-State($Value){
   $Value|ConvertTo-Json -Depth 5|Set-Content -LiteralPath ($path+'.tmp') -Encoding utf8
   Move-Item -LiteralPath ($path+'.tmp') -Destination $path -Force
 }
+function Save-Health($Value){
+  $Value.checked_at=[DateTimeOffset]::UtcNow.ToString('o')
+  $path=Join-Path $PSScriptRoot 'full-update-recovery-health.json'
+  $Value|ConvertTo-Json -Depth 5|Set-Content -LiteralPath ($path+'.tmp') -Encoding utf8
+  Move-Item -LiteralPath ($path+'.tmp') -Destination $path -Force
+}
 $mutex=[Threading.Mutex]::new($false,'Local\CM21DigestDispatcher')
 $held=$false;$awake=0;$started=$false;$previous=$env:CM21_NATIVE_FULL_WORKER
 try{
   $helper=Join-Path $PSScriptRoot 'full_update_recovery.py'
   $status=Json-Python -Arguments @($helper)
   if($DryRun){$status|ConvertTo-Json -Depth 5 -Compress;exit 0}
+  # A brief writer must not silently cancel the only recovery attempt.
+  for($retry=0;$retry -lt 30 -and $status.reason -eq 'writer_busy';$retry++){
+    Start-Sleep -Seconds 2
+    $status=Json-Python -Arguments @($helper)
+  }
+  Save-Health @{status=if($status.ready){'ready'}else{'deferred'};reason=$status.reason;gate_phase=$status.gate_phase;model_called=$false}
+  if($status.reason -eq 'invalid_project_lease'){throw 'Invalid project lease: operator repair required; no lease was removed'}
+  if($status.reason -eq 'writer_busy'){throw 'Writer remains busy; retry via scheduled task without overlapping it'}
   if(-not $status.ready){exit 0}
   try{$held=$mutex.WaitOne(0)}catch [Threading.AbandonedMutexException]{$held=$true}
   if(-not $held){exit 0}
@@ -49,7 +63,7 @@ try{
   $after=Json-Python -Arguments @($helper)
   $state.phase=if($after.gate_phase -eq 'complete'){'completed'}else{'pending_recovery'}
   $state.finished_at=[DateTimeOffset]::UtcNow.ToString('o');$state.worker_exit_code=$worker.exit_code
-  $state.timed_out=$worker.timed_out;$state.gate_phase=$after.gate_phase
+  $state.timed_out=$worker.timed_out;$state.gate_phase=$after.gate_phase;$state.activity_counts=$worker.activity_counts
   Save-State $state
 }catch{
   if($started){$state.phase='pending_recovery';$state.error_type=$_.Exception.GetType().Name;Save-State $state}

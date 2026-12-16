@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 import time
+import threading
+import collections
 
 def load(p):
     try:return json.loads(p.read_text(encoding='utf-8-sig'))
@@ -29,13 +31,33 @@ def safe_stop(root,pid,env,worker_exe,parent_pid):
     return result.returncode==0
 
 def run(root,executable,prompt,model='gpt-6.1-sol',effort='medium',timeout=6900):
-    command=[executable,'exec','--ephemeral','--skip-git-repo-check','-C',str(root),'--sandbox','danger-full-access','-c','approval_policy="never"','-c','model_reasoning_effort="'+effort+'"','-m',model,prompt]
-    proc=subprocess.Popen(command,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    command=[executable,'exec','--json','--ephemeral','--skip-git-repo-check','-C',str(root),'--sandbox','danger-full-access','-c','approval_policy="never"','-c','model_reasoning_effort="'+effort+'"','-m',model,prompt]
+    proc=subprocess.Popen(command,stdin=subprocess.DEVNULL,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+    counts=collections.Counter()
+    def consume():
+        # Raw tool/message content stays in RAM and is discarded, never logged.
+        for line in proc.stdout:
+            try:event=json.loads(line)
+            except (ValueError,TypeError):continue
+            kind=event.get('type','')
+            if kind=='turn.completed':counts['turns_completed']+=1
+            if kind=='turn.failed':counts['turns_failed']+=1
+            if kind=='item.completed':
+                item=event.get('item',{});typ=item.get('type')
+                if typ=='command_execution':
+                    counts['command_executions']+=1
+                    if item.get('exit_code',0):counts['command_failures']+=1
+                    output=item.get('aggregated_output','')
+                    if 'Project is locked' in output:counts['writer_busy_errors']+=1
+                elif typ=='mcp_tool_call':counts['mcp_calls']+=1
+                elif typ=='agent_message':counts['agent_messages']+=1
+    reader=threading.Thread(target=consume,daemon=True);reader.start()
     started=time.monotonic();timed_out=False
     while proc.poll() is None:
         if time.monotonic()-started>timeout and safe_stop(root,proc.pid,os.environ.copy(),executable,os.getpid()):timed_out=True;break
         time.sleep(2)
-    proc.wait();return {'exit_code':proc.returncode,'timed_out':timed_out,'worker_pid':proc.pid,'transcript_saved':False}
+    proc.wait();reader.join(timeout=10)
+    return {'exit_code':proc.returncode,'timed_out':timed_out,'worker_pid':proc.pid,'transcript_saved':False,'activity_counts':dict(counts)}
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);ap.add_argument('--executable',required=True);ap.add_argument('--prompt-base64',required=True);ap.add_argument('--timeout',type=int,default=6900);a=ap.parse_args()
