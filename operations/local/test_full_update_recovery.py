@@ -44,8 +44,37 @@ class RecoveryDecisionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ,{},clear=True):
             with self.assertRaises(ValueError):recovery.run_worker(Path(tmp))
 
+
+    def test_invalid_empty_lease_is_visible_and_never_deleted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/".codex").mkdir()
+            path=root/".codex/project-run.lock";path.touch()
+            with mock.patch.object(recovery.full,"inspect",side_effect=AssertionError("must report corruption first")):
+                result=recovery.status(root)
+            self.assertEqual(result["reason"],"invalid_project_lease")
+            self.assertTrue(result["operator_repair_required"])
+            self.assertEqual(path.read_bytes(),b"")
+
+    def test_valid_existing_lease_is_busy_and_not_reclaimed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/".codex").mkdir()
+            path=root/".codex/project-run.lock"
+            path.write_text(json.dumps({"owner":"real-writer","started_at":"2026-12-16T00:00:00Z"}))
+            self.assertEqual(recovery.lease_health(root),{"busy":True,"valid":True})
+
 @unittest.skipUnless(os.name=="nt","Windows launcher")
 class NativeLauncherTests(unittest.TestCase):
+    def test_native_activation_plan_contains_one_am_on_weekdays(self):
+        import subprocess
+        ps=str(Path(os.environ["SystemRoot"])/"System32/WindowsPowerShell/v1.0/powershell.exe")
+        script=Path(__file__).with_name("install-full-recovery-task.ps1")
+        with tempfile.TemporaryDirectory() as tmp:
+            p=subprocess.run([ps,"-NoProfile","-ExecutionPolicy","Bypass","-File",str(script),"-ProjectRoot",tmp,"-ProbeOnly"],capture_output=True,timeout=30)
+        self.assertEqual(p.returncode,0,p.stderr.decode(errors="replace"))
+        plan=json.loads(p.stdout.decode("utf-8-sig"))
+        self.assertEqual(plan["weekdays"],["01:00","01:10","04:10","07:10"])
+        self.assertFalse(plan["duplicates_allowed"])
+
     def test_no_model_for_completed_gate_and_one_launch_for_incomplete_gate(self):
         import shutil,subprocess
         with tempfile.TemporaryDirectory() as tmp:
