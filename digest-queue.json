@@ -50189,6 +50189,289 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "5a7b106a5a1d6afa03539505",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59321",
+    "t": "e",
+    "n": "LEAP SOMNANG SECURITY CO., LTD.",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "00017567"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "ee78fa4e17cbe1b8aad8f356",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59323",
+    "t": "i",
+    "n": "SOPHAT, Ban",
+    "a": [],
+    "b": "1978-04-03",
+    "p": "CYBER4",
+    "x": [
+     "02977631",
+     "010855954"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "6662602b128e29382d79d8e1",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59327",
+    "t": "i",
+    "n": "KIMLEAP, Phat",
+    "a": [],
+    "b": "1993-11-04",
+    "p": "CYBER4",
+    "x": [
+     "02192729",
+     "011303657"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "106a0cf987d26fc0abede5bc",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59331",
+    "t": "e",
+    "n": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "00064265"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "fb74aca3000b80499ea9798c",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59336",
+    "t": "e",
+    "n": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "00015731"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "6e3e9b6cf808597a7d780152",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59362",
+    "t": "e",
+    "n": "ZD SECURITY CO., LTD.",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "00039788"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "c1739a9ed200ee6ef89e643a",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59363",
+    "t": "e",
+    "n": "DARA SECURITY SERVICE CO., LTD.",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "00044158"
+    ],
+    "c": "Cambodia",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "03e8b2811279cd1f5f5fca35",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59396",
+    "t": "e",
+    "n": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+    "a": [],
+    "b": "",
+    "p": "CYBER4",
+    "x": [
+     "347121065000",
+     "0100027433"
+    ],
+    "c": "Laos",
+    "l": "",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "af271ada1b22c87d969d31a8",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "SSU0014",
+    "t": "i",
+    "n": "Johnson OLONY",
+    "a": [
+     "Johnson OLONEY",
+     "Johnson Thabo OLONY",
+     "Johnson ULONY"
+    ],
+    "b": "",
+    "p": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+    "x": [],
+    "c": "",
+    "l": "2026-12-15",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "8484c51fb91d9c1c6921f1f1",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "SSU0015",
+    "t": "i",
+    "n": "Paul Nang MAJOK",
+    "a": [
+     "General Paul Nang MAJOK",
+     "Paul NANG"
+    ],
+    "b": "",
+    "p": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+    "x": [],
+    "c": "",
+    "l": "2026-12-15",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "4e0b6b9fa7556326395ffaec",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "SSU0016",
+    "t": "i",
+    "n": "Oyet Nathaniel PIERINO",
+    "a": [
+     "Nathaniel OYET",
+     "Nathaniel Oyet PERI"
+    ],
+    "b": "",
+    "p": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+    "x": [],
+    "c": "",
+    "l": "2026-12-15",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
+  },
+  {
+   "event_id": "f2d13d70e59b2f425a70ca6a",
+   "observed_at": "2026-12-16T00:23Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "SSU0017",
+    "t": "i",
+    "n": "Thomas CIRILLO",
+    "a": [
+     "Thomas Cirillo SWAKA"
+    ],
+    "b": "",
+    "p": "The South Sudan (Sanctions) (EU Exit) Regulations 2019",
+    "x": [],
+    "c": "",
+    "l": "2026-12-15",
+    "d": "2026-12-16",
+    "op": "add",
+    "f": "2026-12-16"
+   }
   }
  ]
 }
