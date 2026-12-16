@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-16T05:39:32+00:00",
+ "checked_at": "2026-12-16T05:59:33+00:00",
  "map": {
   "cut": "16.12.2026",
   "updated_at": "16.12.2026, 02:00 (CET, Амстердам)",
@@ -10824,68 +10824,67 @@
    {
     "event_id": "5a7b106a5a1d6afa03539505",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "ee78fa4e17cbe1b8aad8f356",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "6662602b128e29382d79d8e1",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "106a0cf987d26fc0abede5bc",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "fb74aca3000b80499ea9798c",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "6e3e9b6cf808597a7d780152",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "c1739a9ed200ee6ef89e643a",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "03e8b2811279cd1f5f5fca35",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "af271ada1b22c87d969d31a8",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "8484c51fb91d9c1c6921f1f1",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "4e0b6b9fa7556326395ffaec",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    },
    {
     "event_id": "f2d13d70e59b2f425a70ca6a",
     "observed_at": "2026-12-16T00:23Z",
-    "status": "needs_primary_review"
+    "status": "excluded"
    }
   ]
  },
  "issues": [
-  "Недоступны официальные списки: CA, CH",
-  "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
+  "Недоступны официальные списки: CA, CH"
  ],
  "health": "attention"
 }
