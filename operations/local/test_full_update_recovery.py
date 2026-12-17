@@ -72,14 +72,16 @@ class NativeLauncherTests(unittest.TestCase):
             p=subprocess.run([ps,"-NoProfile","-ExecutionPolicy","Bypass","-File",str(script),"-ProjectRoot",tmp,"-ProbeOnly"],capture_output=True,timeout=30)
         self.assertEqual(p.returncode,0,p.stderr.decode(errors="replace"))
         plan=json.loads(p.stdout.decode("utf-8-sig"))
-        self.assertEqual(plan["weekdays"],["01:00","01:10","04:10","07:10"])
+        self.assertEqual(plan["weekdays"],["01:00"])
+        self.assertEqual(plan["retry_interval_minutes"],5)
+        self.assertEqual(plan["retry_until"],"verified_remote_gate_complete")
         self.assertFalse(plan["duplicates_allowed"])
 
     def test_no_model_for_completed_gate_and_one_launch_for_incomplete_gate(self):
         import shutil,subprocess
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);base=root/".codex";base.mkdir()
-            shutil.copyfile(Path(__file__).with_name("full-update-recovery.ps1"),base/"full-update-recovery.ps1")
+            (base/"full-update-recovery.ps1").write_text(Path(__file__).with_name("full-update-recovery.ps1").read_text().replace("Local\\CM21DigestDispatcher","Local\\CM21Fixture-"+root.name),encoding="utf-8")
             (base/"runtime-paths.json").write_text(json.dumps({"python":__import__("sys").executable}))
             stub="""import json,pathlib,sys
 p=pathlib.Path(__file__).parent
@@ -102,5 +104,58 @@ print(json.dumps(r))
             self.assertEqual(state["phase"],"completed")
             before=(base/"full-update-native-state.json").read_bytes()
             launch();self.assertEqual(before,(base/"full-update-native-state.json").read_bytes())
+
+
+@unittest.skipUnless(os.name=="nt","Windows launcher regressions")
+class NativeFailureRegressionTests(unittest.TestCase):
+    def fixture(self):
+        import sys
+        temp=tempfile.TemporaryDirectory();self.addCleanup(temp.cleanup)
+        root=Path(temp.name);base=root/".codex";base.mkdir()
+        mutex=r"Local\CM21Regression-"+root.name
+        script=Path(__file__).with_name("full-update-recovery.ps1").read_text()
+        (base/"full-update-recovery.ps1").write_text(script.replace(r"Local\CM21DigestDispatcher",mutex),encoding="utf-8")
+        (base/"runtime-paths.json").write_text(json.dumps({"python":sys.executable}))
+        stub="""import json,pathlib,sys
+p=pathlib.Path(__file__).parent
+if '--desktop-activity' in sys.argv:r={'known':True,'active':False}
+elif '--run-worker' in sys.argv:
+ (p/'called').touch()
+ r={'exit_code':0,'timed_out':False,'activity_counts':{'turns_completed':1}}
+else:r={'ready':True,'reason':'incomplete_release_without_worker','gate_phase':'publication'}
+print(json.dumps(r))
+"""
+        (base/"full_update_recovery.py").write_text(stub)
+        return root,base,mutex
+    def launch(self,base):
+        import subprocess
+        ps=str(Path(os.environ["SystemRoot"])/"System32/WindowsPowerShell/v1.0/powershell.exe")
+        return subprocess.run([ps,"-NoProfile","-NonInteractive","-ExecutionPolicy","Bypass","-File",str(base/"full-update-recovery.ps1")],capture_output=True,timeout=30)
+    def test_exit_zero_worker_with_incomplete_gate_requires_retry(self):
+        root,base,mutex=self.fixture()
+        result=self.launch(base)
+        self.assertNotEqual(result.returncode,0)
+        self.assertTrue((base/"called").exists())
+        health=json.loads((base/"full-update-recovery-health.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(health["reason"],"worker_incomplete")
+        state=json.loads((base/"full-update-native-state.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(state["phase"],"pending_recovery")
+        self.assertTrue(state["checkpoint_preserved"])
+    def test_busy_dispatcher_is_visible_and_never_calls_worker(self):
+        import subprocess
+        root,base,mutex=self.fixture()
+        ps=str(Path(os.environ["SystemRoot"])/"System32/WindowsPowerShell/v1.0/powershell.exe")
+        cmd="$m=[Threading.Mutex]::new($false,'"+mutex+"');$null=$m.WaitOne();Write-Output held;[Console]::Out.Flush();Start-Sleep -Seconds 30"
+        holder=subprocess.Popen([ps,"-NoProfile","-Command",cmd],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True)
+        try:
+            self.assertEqual(holder.stdout.readline().strip(),"held")
+            result=self.launch(base)
+            self.assertNotEqual(result.returncode,0)
+            self.assertFalse((base/"called").exists())
+            health=json.loads((base/"full-update-recovery-health.json").read_text(encoding="utf-8-sig"))
+            self.assertEqual(health["reason"],"dispatcher_busy")
+            self.assertFalse(health["model_called"])
+        finally:
+            holder.terminate();holder.wait(timeout=10);holder.stdout.close()
 
 if __name__=="__main__":unittest.main()
