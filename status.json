@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-17T20:39:13+00:00",
+ "checked_at": "2026-12-17T21:39:03+00:00",
  "map": {
   "cut": "17.12.2026",
   "updated_at": "17.12.2026, 01:59 (CET, Амстердам)",
@@ -10,22 +10,24 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-17T20:37:59+00:00",
+  "checked_at": "2026-12-17T21:22:45+00:00",
   "unavailable": [
-   "EU"
+   "EU",
+   "CA",
+   "CH"
   ],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19617,
-    "fetched": "2026-12-17T20:37Z"
+    "fetched": "2026-12-17T21:22Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-17T20:37Z"
+    "fetched": "2026-12-17T21:22Z"
    },
    {
     "id": "EU",
@@ -37,17 +39,17 @@
     "id": "UK",
     "status": "ok",
     "count": 6479,
-    "fetched": "2026-12-17T20:37Z"
+    "fetched": "2026-12-17T21:22Z"
    },
    {
     "id": "CA",
-    "status": "ok",
+    "status": "stale",
     "count": 5830,
     "fetched": "2026-12-17T20:37Z"
    },
    {
     "id": "CH",
-    "status": "ok",
+    "status": "stale",
     "count": 9096,
     "fetched": "2026-12-17T20:37Z"
    }
@@ -18858,7 +18860,7 @@
   ]
  },
  "issues": [
-  "Недоступны официальные списки: EU"
+  "Недоступны официальные списки: EU, CA, CH"
  ],
  "health": "attention"
 }
