@@ -16,7 +16,7 @@ function Json-Python([string[]]$Arguments,[int]$TimeoutSeconds=120){
   $stdout=$p.StandardOutput.ReadToEndAsync();$stderr=$p.StandardError.ReadToEndAsync()
   if(-not $p.WaitForExit($TimeoutSeconds*1000)){
     # Only a read-only scanner/status helper has a short outer timeout. A model
-    # worker uses cli_worker.safe_stop and is never killed by this launcher.
+    # worker owns a bounded kernel job and its delegated leases; this launcher never kills another worker.
     if($TimeoutSeconds -lt 1000){$p.Kill();$p.WaitForExit()}
     else{$p.WaitForExit()}
   }
