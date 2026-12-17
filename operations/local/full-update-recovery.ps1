@@ -29,7 +29,7 @@ function Save-Health($Value){
   Move-Item -LiteralPath ($path+'.tmp') -Destination $path -Force
 }
 $mutex=[Threading.Mutex]::new($false,'Local\CM21DigestDispatcher')
-$held=$false;$awake=0;$started=$false;$previous=$env:CM21_NATIVE_FULL_WORKER
+$held=$false;$awake=0;$started=$false;$failureReason=$null;$previous=$env:CM21_NATIVE_FULL_WORKER
 try{
   $helper=Join-Path $PSScriptRoot 'full_update_recovery.py'
   $status=Json-Python -Arguments @($helper)
@@ -44,9 +44,9 @@ try{
   if($status.reason -eq 'writer_busy'){throw 'Writer remains busy; retry via scheduled task without overlapping it'}
   if(-not $status.ready){exit 0}
   try{$held=$mutex.WaitOne(0)}catch [Threading.AbandonedMutexException]{$held=$true}
-  if(-not $held){exit 0}
+  if(-not $held){$failureReason='dispatcher_busy';Save-Health @{status='pending_retry';reason='dispatcher_busy';gate_phase=$status.gate_phase;model_called=$false};throw 'Dispatcher reservation busy; retry on the next five-minute tick'}
   $status=Json-Python -Arguments @($helper)
-  if(-not $status.ready){exit 0}
+  if(-not $status.ready){Save-Health @{status='deferred';reason=$status.reason;gate_phase=$status.gate_phase;model_called=$false};exit 0}
   if(-not ('CM21FullAwake' -as [type])){Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public static class CM21FullAwake {[DllImport("kernel32.dll")]public static extern uint SetThreadExecutionState(uint flags);}'}
   $awake=[CM21FullAwake]::SetThreadExecutionState([uint32]2147483649)
   if($awake -eq 0){throw 'System awake request failed'}
@@ -54,7 +54,7 @@ try{
   Save-State $state;$started=$true
   # The desktop prompt reciprocally checks this reservation.
   $desktop=Json-Python -Arguments @($helper,'--desktop-activity')
-  if(-not $desktop.known -or $desktop.active){$state.phase='waiting_desktop';Save-State $state;exit 0}
+  if(-not $desktop.known -or $desktop.active){$state.phase='waiting_desktop';Save-State $state;Save-Health @{status='deferred';reason='desktop_full_active_or_unknown';gate_phase=$status.gate_phase;model_called=$false};exit 0}
   # Reservation is now visible to the desktop and critical guards.
   # Release the dispatcher mutex so hourly read-only checks and urgent mail continue.
   $mutex.ReleaseMutex();$held=$false
@@ -65,8 +65,11 @@ try{
   $state.finished_at=[DateTimeOffset]::UtcNow.ToString('o');$state.worker_exit_code=$worker.exit_code
   $state.timed_out=$worker.timed_out;$state.gate_phase=$after.gate_phase;$state.activity_counts=$worker.activity_counts
   Save-State $state
+  Save-Health @{status=$state.phase;reason=if($state.phase -eq 'completed'){'complete'}else{'worker_incomplete'};gate_phase=$after.gate_phase;model_called=$true;worker_exit_code=$worker.exit_code}
+  if($state.phase -ne 'completed'){throw 'Full release incomplete; preserve checkpoint and retry until remote gate is complete'}
 }catch{
   if($started){$state.phase='pending_recovery';$state.error_type=$_.Exception.GetType().Name;Save-State $state}
+  Save-Health @{status='pending_retry';reason=if($failureReason){$failureReason}elseif($started){'worker_incomplete'}elseif($status.reason){$status.reason}else{'launcher_failed'};gate_phase=$status.gate_phase;model_called=$started;error_type=$_.Exception.GetType().Name}
   throw
 }finally{
   $env:CM21_NATIVE_FULL_WORKER=$previous
