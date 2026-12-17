@@ -1,12 +1,12 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-17T03:22:51+00:00",
+ "checked_at": "2026-12-17T07:21:57+00:00",
  "map": {
   "cut": "17.12.2026",
   "updated_at": "17.12.2026, 01:59 (CET, Амстердам)",
-  "html_sha256": "bf962a4ca9ad6bd4062cd12deccb07d3386f164117881bccc6a13e251f5537c4",
-  "last_successful_run": "2026-12-17T01:03:49.5948312+00:00",
+  "html_sha256": "ab3e1c1db3c4f737ff2ba5b74a0d35831c64b3ed72acad03d2c1f9e2ccdb4a17",
+  "last_successful_run": "2026-12-17T07:20:48.0167650+00:00",
   "validation": "passed"
  },
  "lists": {
@@ -18846,6 +18846,7 @@
   ]
  },
  "issues": [
+  "Проверка официальных списков старше трёх часов",
   "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
  ],
  "health": "attention"
