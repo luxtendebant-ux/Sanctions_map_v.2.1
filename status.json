@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-17T01:05:28+00:00",
+ "checked_at": "2026-12-17T03:22:51+00:00",
  "map": {
   "cut": "17.12.2026",
   "updated_at": "17.12.2026, 01:59 (CET, Амстердам)",
@@ -10,44 +10,44 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-17T00:52:34+00:00",
+  "checked_at": "2026-12-17T03:19:47+00:00",
   "unavailable": [],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19618,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 8009,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    },
    {
     "id": "UK",
     "status": "ok",
     "count": 6479,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5830,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    },
    {
     "id": "CH",
     "status": "ok",
     "count": 9096,
-    "fetched": "2026-12-17T00:52Z"
+    "fetched": "2026-12-17T03:19Z"
    }
   ]
  },
@@ -18845,6 +18845,8 @@
    }
   ]
  },
- "issues": [],
- "health": "ok"
+ "issues": [
+  "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
+ ],
+ "health": "attention"
 }
