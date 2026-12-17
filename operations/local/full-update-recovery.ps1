@@ -63,7 +63,7 @@ try{
   $after=Json-Python -Arguments @($helper)
   $state.phase=if($after.gate_phase -eq 'complete'){'completed'}else{'pending_recovery'}
   $state.finished_at=[DateTimeOffset]::UtcNow.ToString('o');$state.worker_exit_code=$worker.exit_code
-  $state.timed_out=$worker.timed_out;$state.gate_phase=$after.gate_phase;$state.activity_counts=$worker.activity_counts
+  $state.timed_out=$worker.timed_out;$state.lease_cleanup=$worker.lease_cleanup;$state.failure_category=$worker.failure_category;$state.gate_phase=$after.gate_phase;$state.activity_counts=$worker.activity_counts
   Save-State $state
   Save-Health @{status=$state.phase;reason=if($state.phase -eq 'completed'){'complete'}else{'worker_incomplete'};gate_phase=$after.gate_phase;model_called=$true;worker_exit_code=$worker.exit_code}
   if($state.phase -ne 'completed'){throw 'Full release incomplete; preserve checkpoint and retry until remote gate is complete'}
