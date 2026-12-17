@@ -65,7 +65,7 @@ try {
   $after=Json-Python -Arguments @((Join-Path $PSScriptRoot 'critical_update.py'),'status')
   $state.phase=if($worker.exit_code -eq 0 -and -not $worker.timed_out -and $after.pending -eq 0){'completed'}else{'pending_retry'}
   $state.finished_at=[DateTimeOffset]::UtcNow.ToString('o');$state.pending=$after.pending
-  $state.worker_exit_code=$worker.exit_code;$state.timed_out=$worker.timed_out
+  $state.worker_exit_code=$worker.exit_code;$state.timed_out=$worker.timed_out;$state.lease_cleanup=$worker.lease_cleanup;$state.failure_category=$worker.failure_category
   if($state.phase -ne 'completed'){$state.next_attempt=Next-Attempt}
   Save-State $state
 }catch{

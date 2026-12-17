@@ -14,7 +14,7 @@ class LauncherTests(unittest.TestCase):
   self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
   self.root=Path(self.tmp.name);self.base=self.root/'.codex';self.base.mkdir()
   self.ps=Path(os.environ['SystemRoot'])/'System32/WindowsPowerShell/v1.0/powershell.exe'
-  shutil.copyfile(Path(__file__).with_name('critical-dispatcher.ps1'),self.base/'critical-dispatcher.ps1')
+  (self.base/'critical-dispatcher.ps1').write_text(Path(__file__).with_name('critical-dispatcher.ps1').read_text().replace(r'Local\CM21DigestDispatcher',r'Local\CM21CriticalFixture-'+self.root.name),encoding='utf-8')
   (self.base/'runtime-paths.json').write_text(json.dumps({'python':sys.executable,'codex':sys.executable}))
   (self.base/'critical_update.py').write_text("import json,pathlib\np=pathlib.Path(__file__).parent\nprint(json.dumps({'ready':not (p/'done').exists(),'pending':0 if (p/'done').exists() else 1,'event_ids':['fixture'],'full_agent':{'active':False}}))\n")
   (self.base/'cli_worker.py').write_text("import json,pathlib\np=pathlib.Path(__file__).parent\n(p/'done').write_text('one inert invocation')\nprint(json.dumps({'exit_code':0,'timed_out':False}))\n")

@@ -45,6 +45,12 @@ function Acquire-Lease {
     if(Test-Path -LiteralPath $LockPath){throw 'Project is locked. Use Status; do not reclaim by age or remove another run lease automatically.'}
     $newLease=@{schema='cm21-project-lease/2';owner=$Owner;lease_id=[Guid]::NewGuid().ToString('N');started_at=[DateTimeOffset]::UtcNow.ToString('o')}
     if($env:CODEX_THREAD_ID){$newLease.thread_id=$env:CODEX_THREAD_ID}
+    # The CLI custodian is explicitly delegated ownership of its child leases.
+    # No legacy or foreign lease is eligible for automatic custodian release.
+    if($env:CM21_WORKER_CUSTODY_ID -match '^[a-f0-9]{32}$' -and $env:CM21_WORKER_CUSTODIAN_PID -match '^[1-9][0-9]*$'){
+      $newLease.custody_id=$env:CM21_WORKER_CUSTODY_ID
+      $newLease.custodian_pid=[int]$env:CM21_WORKER_CUSTODIAN_PID
+    }
     # This PID identifies the acquisition command, not the lifetime of an agent turn.
     $newLease.acquired_by_process_id=$PID
     # Publish only a fully written lease. A crash while staging cannot leave
