@@ -20357,6 +20357,17 @@
    "event_id": "8e7dcdda5dee7d9c1d449413",
    "status": "excluded",
    "checked_at": "2026-12-17T07:26:13.128124+00:00"
+  },
+  {
+   "event_id": "373069cf5021b8fe894f5dc7",
+   "status": "sent",
+   "message_sha256": "5d3b18ed631ef7e5622752ee3ab2213f48605cd690ea0ea7124b595809e98501",
+   "sent_at": "2026-12-17T14:00:46.511885+01:00"
+  },
+  {
+   "event_id": "84cb0f9eb1899e32d02f0482",
+   "status": "excluded",
+   "checked_at": "2026-12-17T14:00:46.511885+01:00"
   }
  ]
 }
