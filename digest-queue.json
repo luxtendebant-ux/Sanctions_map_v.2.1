@@ -91065,6 +91065,59 @@
     "op": "add",
     "f": "2026-12-17"
    }
+  },
+  {
+   "event_id": "373069cf5021b8fe894f5dc7",
+   "observed_at": "2026-12-17T12:41Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "RUS3829",
+    "t": "v",
+    "n": "IMO 9299135",
+    "a": [
+     "MANDALA"
+    ],
+    "b": "",
+    "p": "The Russia (Sanctions) (EU Exit) Regulations 2019",
+    "x": [
+     "IMO9299135"
+    ],
+    "c": "",
+    "l": "2026-12-17",
+    "d": "2026-12-17",
+    "op": "add",
+    "f": "2026-12-17"
+   }
+  },
+  {
+   "event_id": "84cb0f9eb1899e32d02f0482",
+   "observed_at": "2026-12-17T12:41Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "UK",
+    "i": "GHR0179",
+    "t": "i",
+    "n": "Zhi Chen",
+    "a": [
+     "ចេន ហ្ស៊ី",
+     "陈志",
+     "Vincent"
+    ],
+    "b": "16/12/1987",
+    "p": "The Global Human Rights Sanctions Regulations 2020",
+    "x": [
+     "010868617",
+     "N00081108"
+    ],
+    "c": "Cambodia, China",
+    "l": "2025-10-14",
+    "d": "2026-12-17",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
