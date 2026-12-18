@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T06:37:43+00:00",
+ "checked_at": "2026-12-18T08:24:57+00:00",
  "unavailable": [
   "EU"
  ],
@@ -8,13 +8,13 @@
    "id": "OFAC",
    "status": "ok",
    "count": 19617,
-   "fetched": "2026-12-18T06:37Z"
+   "fetched": "2026-12-18T08:24Z"
   },
   {
    "id": "OFACNS",
    "status": "ok",
    "count": 486,
-   "fetched": "2026-12-18T06:37Z"
+   "fetched": "2026-12-18T08:24Z"
   },
   {
    "id": "EU",
@@ -26,19 +26,19 @@
    "id": "UK",
    "status": "ok",
    "count": 6479,
-   "fetched": "2026-12-18T06:37Z"
+   "fetched": "2026-12-18T08:24Z"
   },
   {
    "id": "CA",
    "status": "ok",
    "count": 5830,
-   "fetched": "2026-12-18T06:37Z"
+   "fetched": "2026-12-18T08:24Z"
   },
   {
    "id": "CH",
    "status": "ok",
    "count": 9096,
-   "fetched": "2026-12-18T06:37Z"
+   "fetched": "2026-12-18T08:24Z"
   }
  ]
 }
