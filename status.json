@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-18T15:53:34+00:00",
+ "checked_at": "2026-12-18T20:43:58+00:00",
  "map": {
   "cut": "18.12.2026",
   "updated_at": "18.12.2026, 01:23 (CET, Амстердам)",
@@ -10,7 +10,7 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-18T15:51:05+00:00",
+  "checked_at": "2026-12-18T20:37:01+00:00",
   "unavailable": [
    "EU"
   ],
@@ -18,14 +18,14 @@
    {
     "id": "OFAC",
     "status": "ok",
-    "count": 19617,
-    "fetched": "2026-12-18T15:51Z"
+    "count": 19635,
+    "fetched": "2026-12-18T20:37Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-18T15:51Z"
+    "fetched": "2026-12-18T20:37Z"
    },
    {
     "id": "EU",
@@ -37,19 +37,19 @@
     "id": "UK",
     "status": "ok",
     "count": 6479,
-    "fetched": "2026-12-18T15:51Z"
+    "fetched": "2026-12-18T20:37Z"
    },
    {
     "id": "CA",
     "status": "ok",
     "count": 5830,
-    "fetched": "2026-12-18T15:51Z"
+    "fetched": "2026-12-18T20:37Z"
    },
    {
     "id": "CH",
     "status": "ok",
     "count": 9096,
-    "fetched": "2026-12-18T15:51Z"
+    "fetched": "2026-12-18T20:37Z"
    }
   ]
  },
@@ -18854,6 +18854,176 @@
     "event_id": "84cb0f9eb1899e32d02f0482",
     "observed_at": "2026-12-17T12:41Z",
     "status": "excluded"
+   },
+   {
+    "event_id": "8b4bb32547fd421d489b2f92",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "54cebe1faf1f2bc75548103c",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "d71cefe988b7f7e95d30f399",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "abb8332eea4198209afab914",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e0561396890d4d1b984a4d3a",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "65745f701ddbc184784acec2",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "1ab2f076c8b992b47c008013",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "1a0f909c5beae5f97403ae9e",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "396442a34b43811d590a1da1",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e6ad1fc182af5cfb1c4e0088",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "d84eb8e96e0cc2fbba798cf3",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "14f13de3a14819b266725d75",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "0221a61be27809a8eb8d8e28",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "01e8ad44c56eed6c820c4be0",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "6ad05f95d5abaf4ef3e29b4e",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e3c4622894389ce46ec8ac75",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "49f3969614001c3ab226bba0",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "8e9a92499e01b5cd76c5c8df",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "220e6e25468420a9530dcda8",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "1e415f17556205d439a9ad03",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "e356bd05eb70789a07aa5409",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "bc509d3d54aed99e71d36a7f",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "1dfe9308fcc02cbc4d89b55b",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "3a3757371aba3eb659c54234",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "896de49f5687f28f4605e8fb",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "9805222d22b4eb9c95e59dbb",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "b6509f4e6e889a34536b5c8c",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "027bde8d2b84aa8a85b416ed",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "b0f51d6a3b8cfc5a35c94832",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "0317b0453087fdd347d7f7ea",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "1fca071683d9fc6ce70040d2",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "79b5fe44dae6d1dafde90a3d",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "b666a880bcc9fd48a3c76e45",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
+   },
+   {
+    "event_id": "233b6fe4bd4d9cdbfae2fbf1",
+    "observed_at": "2026-12-18T20:37Z",
+    "status": "needs_primary_review"
    }
   ]
  },

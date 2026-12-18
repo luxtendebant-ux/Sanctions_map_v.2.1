@@ -91118,6 +91118,792 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "8b4bb32547fd421d489b2f92",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59364",
+    "t": "i",
+    "n": "ROCA SANCHEZ, Gustavo Renan",
+    "a": [],
+    "b": "Dec 1940",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba, United Kingdom",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "54cebe1faf1f2bc75548103c",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59365",
+    "t": "i",
+    "n": "CORONA CHAVEZ, Yuri",
+    "a": [],
+    "b": "Aug 1976",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "d71cefe988b7f7e95d30f399",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59366",
+    "t": "i",
+    "n": "RECIO CARBAJAL, Roy Luis",
+    "a": [],
+    "b": "Mar 1984",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "United Kingdom, Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "abb8332eea4198209afab914",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59367",
+    "t": "i",
+    "n": "KHALIQ, Iltaph",
+    "a": [],
+    "b": "1967-11-09",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "United Kingdom",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "e0561396890d4d1b984a4d3a",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59368",
+    "t": "e",
+    "n": "SOCIEDAD DE RESPONSABILIDAD LIMITADA MULTISERF",
+    "a": [
+     "MULTISERF SRL"
+    ],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "65745f701ddbc184784acec2",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59369",
+    "t": "e",
+    "n": "MULTISERF TRADE SA",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Panama",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "1ab2f076c8b992b47c008013",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59370",
+    "t": "i",
+    "n": "ESTRADA JIMENEZ, Leonor de los Dolores",
+    "a": [],
+    "b": "1973-12-24",
+    "p": "CUBA-EO14404",
+    "x": [
+     "73122411491"
+    ],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "1a0f909c5beae5f97403ae9e",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59371",
+    "t": "e",
+    "n": "INTERAUDIT SA",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "396442a34b43811d590a1da1",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59372",
+    "t": "e",
+    "n": "CONSULTORIA ECONOMICA CANEC SA",
+    "a": [
+     "CONSULTORIA ECONOMICA CIENFUEGOS SA"
+    ],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "e6ad1fc182af5cfb1c4e0088",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59373",
+    "t": "e",
+    "n": "CENTRO INTERNACIONAL DE LA HABANA SA",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "d84eb8e96e0cc2fbba798cf3",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59374",
+    "t": "e",
+    "n": "EMPRESA MECANICA DE TRANSFORMADO DEL ACERO",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "14f13de3a14819b266725d75",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59375",
+    "t": "e",
+    "n": "EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA",
+    "a": [
+     "EMPRESA PLANTA MECANICA"
+    ],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "0221a61be27809a8eb8d8e28",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59376",
+    "t": "e",
+    "n": "SOCIEDAD MERCANTIL ALBUS SA",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "01e8ad44c56eed6c820c4be0",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59377",
+    "t": "e",
+    "n": "SUMAI SA",
+    "a": [],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "6ad05f95d5abaf4ef3e29b4e",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59390",
+    "t": "e",
+    "n": "SHANGHAI BREEZE SHIPPING CO LTD",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "6368551"
+    ],
+    "c": "China",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "e3c4622894389ce46ec8ac75",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59391",
+    "t": "e",
+    "n": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [],
+    "c": "India",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "49f3969614001c3ab226bba0",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59392",
+    "t": "i",
+    "n": "KRISHNAMURTHI, Gangaikondan Ramasubramaniyan",
+    "a": [],
+    "b": "1968-05-31",
+    "p": "IRAN-EO13846",
+    "x": [
+     "05209784"
+    ],
+    "c": "India",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "8e9a92499e01b5cd76c5c8df",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59397",
+    "t": "e",
+    "n": "MANIAC MURDER CULT",
+    "a": [
+     "MANIACS MURDER CULT",
+     "MANIACS: CULT OF KILLING"
+    ],
+    "b": "",
+    "p": "FTO, SDGT",
+    "x": [],
+    "c": "Russia, Ukraine",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "220e6e25468420a9530dcda8",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59403",
+    "t": "e",
+    "n": "U M KHONA AND CO",
+    "a": [
+     "U M KHONA AND COMPANY",
+     "U M KHONA & CO",
+     "UMERSHI MANSHI KHONA AND CO"
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "98450066436971"
+    ],
+    "c": "India",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "1e415f17556205d439a9ad03",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59404",
+    "t": "i",
+    "n": "LAPSIA, Harsh Jayant",
+    "a": [],
+    "b": "1988-02-29",
+    "p": "IRAN-EO13846",
+    "x": [
+     "1831701"
+    ],
+    "c": "India",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "e356bd05eb70789a07aa5409",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59405",
+    "t": "i",
+    "n": "LAPSIA, Jayant Laxmichand",
+    "a": [
+     "LAPSIAA, Jayyant",
+     "LAPSIA, Jayyant"
+    ],
+    "b": "1957-07-13",
+    "p": "IRAN-EO13846",
+    "x": [
+     "7802930"
+    ],
+    "c": "India",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "bc509d3d54aed99e71d36a7f",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59407",
+    "t": "e",
+    "n": "SARMAYEH BONYAN FARAD COMPANY",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "10103934180",
+     "411365845199"
+    ],
+    "c": "Iran",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "1dfe9308fcc02cbc4d89b55b",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59408",
+    "t": "e",
+    "n": "BHD DIS TICARET ANONIM SIRKETI",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "16811466450"
+    ],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "3a3757371aba3eb659c54234",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59409",
+    "t": "e",
+    "n": "ARYA POLIMER NIKAN MEHR CO",
+    "a": [
+     "ARYA POLYMER NIKAN MEHR CO."
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "14007839568",
+     "411615347965"
+    ],
+    "c": "Iran",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "896de49f5687f28f4605e8fb",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59410",
+    "t": "e",
+    "n": "EKONET TEKSTIL VE AMBALAJ SANAYI TICARET ANONIM SIRKETI",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "3300336210"
+    ],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "9805222d22b4eb9c95e59dbb",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59411",
+    "t": "i",
+    "n": "GULYUVA, Kadir Fikret",
+    "a": [],
+    "b": "1979-05-16",
+    "p": "IRAN-EO13846",
+    "x": [
+     "22760116",
+     "45592113998"
+    ],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "b6509f4e6e889a34536b5c8c",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59422",
+    "t": "e",
+    "n": "QAA ALBAHAR MARINE SERVICES",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "0110355",
+     "1010910"
+    ],
+    "c": "United Arab Emirates",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "027bde8d2b84aa8a85b416ed",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59423",
+    "t": "v",
+    "n": "GAS CONCEPT",
+    "a": [],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "9386299",
+     "314132000"
+    ],
+    "c": "",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "b0f51d6a3b8cfc5a35c94832",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59424",
+    "t": "e",
+    "n": "SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI",
+    "a": [
+     "SONIC PETROCHEMICAL PRODUCTS INDUSTRY AND FOREIGN TRADE LIMITED COMPANY"
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "0317b0453087fdd347d7f7ea",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59425",
+    "t": "e",
+    "n": "AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI",
+    "a": [
+     "AGS PARAFIN SAN VE TIC. A.S."
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "0080607245"
+    ],
+    "c": "Turkey",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "1fca071683d9fc6ce70040d2",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59426",
+    "t": "e",
+    "n": "BRIDGE ALNAHDAH UNITED INVESTMENT",
+    "a": [
+     "BRIDGE AL NAHDAH UNITED INVESTMENT LLC"
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "1275837"
+    ],
+    "c": "Oman",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "79b5fe44dae6d1dafde90a3d",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59427",
+    "t": "e",
+    "n": "SALAM AND CO",
+    "a": [
+     "SALAM & CO"
+    ],
+    "b": "",
+    "p": "IRAN-EO13846",
+    "x": [
+     "2920896",
+     "3277876165144"
+    ],
+    "c": "Pakistan",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "b666a880bcc9fd48a3c76e45",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "59430",
+    "t": "e",
+    "n": "EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE",
+    "a": [
+     "EMPRESA DE PERFORACION Y EXTRACCION DE PETROLEO DE OCCIDENTE CAPITAN JESUS SUAREZ GAYOL",
+     "EPEP OCCIDENTE",
+     "WESTERN OIL DRILLING AND EXTRACTION COMPANY"
+    ],
+    "b": "",
+    "p": "CUBA-EO14404",
+    "x": [],
+    "c": "Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "add",
+    "f": "2026-12-18"
+   }
+  },
+  {
+   "event_id": "233b6fe4bd4d9cdbfae2fbf1",
+   "observed_at": "2026-12-18T20:37Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "OFAC",
+    "i": "906",
+    "t": "e",
+    "n": "HAVIN BANK LIMITED",
+    "a": [
+     "HAVANA INTERNATIONAL BANK, LTD"
+    ],
+    "b": "",
+    "p": "CUBA, CUBA-EO14404",
+    "x": [
+     "01074897"
+    ],
+    "c": "United Kingdom, Cuba",
+    "l": "",
+    "d": "2026-12-18",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
