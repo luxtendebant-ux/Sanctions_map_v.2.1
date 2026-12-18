@@ -1,10 +1,10 @@
 {
-  "private_smoke": true,
-  "cut": "17.12.2026",
-  "visual": true,
-  "schema": "cm21-validation/1",
-  "risk_hmac": "75ed7d0f2e705c1ddddf10b946df8af483eabd2860539d84312ee61cc263692b",
-  "html_sha256": "eb3fedb19abed0f86f078e25bc39dec72e7e8170050119c19537d6b25e8114f6",
+  "cut": "18.12.2026",
+  "checked_at": "2026-12-18T00:28:29.3955515+00:00",
+  "html_sha256": "638d5b7ba67ff7c2509909a74cdf86802a0b1637852434c42bd46c754c681ddd",
   "secure_map": true,
-  "checked_at": "2026-12-17T18:11:19.0096422+00:00"
+  "schema": "cm21-validation/1",
+  "visual": true,
+  "risk_hmac": "75ed7d0f2e705c1ddddf10b946df8af483eabd2860539d84312ee61cc263692b",
+  "private_smoke": true
 }
