@@ -21934,6 +21934,178 @@
    "status": "sent",
    "message_sha256": "dee1e4f39be6cc8210adc1ee8ee3b043109fd1beff62a35b2989a6b257b7b054",
    "sent_at": "2026-12-18T00:42:26+00:00"
+  },
+  {
+   "event_id": "8b4bb32547fd421d489b2f92",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "54cebe1faf1f2bc75548103c",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "d71cefe988b7f7e95d30f399",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "abb8332eea4198209afab914",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "e0561396890d4d1b984a4d3a",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "65745f701ddbc184784acec2",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1ab2f076c8b992b47c008013",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1a0f909c5beae5f97403ae9e",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "396442a34b43811d590a1da1",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "e6ad1fc182af5cfb1c4e0088",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "d84eb8e96e0cc2fbba798cf3",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "14f13de3a14819b266725d75",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "0221a61be27809a8eb8d8e28",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "01e8ad44c56eed6c820c4be0",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "6ad05f95d5abaf4ef3e29b4e",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "e3c4622894389ce46ec8ac75",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "49f3969614001c3ab226bba0",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "8e9a92499e01b5cd76c5c8df",
+   "status": "sent",
+   "message_sha256": "127e55db75ae471c3c30cce342fb096bf59e8f6612a1d0f5027f5ccd84976ecb",
+   "sent_at": "2026-12-19T07:41:40+01:00"
+  },
+  {
+   "event_id": "220e6e25468420a9530dcda8",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1e415f17556205d439a9ad03",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "e356bd05eb70789a07aa5409",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "bc509d3d54aed99e71d36a7f",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1dfe9308fcc02cbc4d89b55b",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "3a3757371aba3eb659c54234",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "896de49f5687f28f4605e8fb",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "9805222d22b4eb9c95e59dbb",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "b6509f4e6e889a34536b5c8c",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "027bde8d2b84aa8a85b416ed",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "b0f51d6a3b8cfc5a35c94832",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "0317b0453087fdd347d7f7ea",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1fca071683d9fc6ce70040d2",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "79b5fe44dae6d1dafde90a3d",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "b666a880bcc9fd48a3c76e45",
+   "status": "sent",
+   "message_sha256": "127e55db75ae471c3c30cce342fb096bf59e8f6612a1d0f5027f5ccd84976ecb",
+   "sent_at": "2026-12-19T07:41:40+01:00"
+  },
+  {
+   "event_id": "233b6fe4bd4d9cdbfae2fbf1",
+   "status": "excluded",
+   "checked_at": "2026-12-19T06:47:50.938319+00:00"
   }
  ]
 }
