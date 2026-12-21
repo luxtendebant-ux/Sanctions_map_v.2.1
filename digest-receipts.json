@@ -22106,6 +22106,24 @@
    "event_id": "233b6fe4bd4d9cdbfae2fbf1",
    "status": "excluded",
    "checked_at": "2026-12-19T06:47:50.938319+00:00"
+  },
+  {
+   "event_id": "1d6b3b8e4418271bc2561441e9f34f9b3f7f964998f5e515d695a5dc762bf119",
+   "status": "sent",
+   "message_sha256": "097958cec0e54504aea71094cc847be732f5f6a58d1285d0b9cbe4fe97d91f50",
+   "sent_at": "2026-12-21T01:39:47.570031+01:00"
+  },
+  {
+   "event_id": "f8c8c446a5ac475d7324eb5245866df2223c2d2bdb5adaf4c506833d3e248678",
+   "status": "sent",
+   "message_sha256": "097958cec0e54504aea71094cc847be732f5f6a58d1285d0b9cbe4fe97d91f50",
+   "sent_at": "2026-12-21T01:39:47.570031+01:00"
+  },
+  {
+   "event_id": "839f925c1f79c6c451bd0fc8002b445c714702530e1f32e44badb2641a14252a",
+   "status": "sent",
+   "message_sha256": "097958cec0e54504aea71094cc847be732f5f6a58d1285d0b9cbe4fe97d91f50",
+   "sent_at": "2026-12-21T01:39:47.570031+01:00"
   }
  ]
 }
