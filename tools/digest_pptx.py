@@ -61,10 +61,18 @@ def height(text, width, size, bold=False):
     return lines * size * 1.24
 
 
-def package_check(parts):
+def package_check(parts, strict_text=True):
     for name, raw in parts.items():
         if name.endswith(('.xml', '.rels')):
             root = load_xml(raw)
+            if strict_text:
+                for para in root.findall('.//a:p', NS):
+                    children = list(para)
+                    for i, child in enumerate(children):
+                        if child.tag == A+'endParaRPr' and i != len(children)-1:
+                            raise ValueError(f'{name}: endParaRPr must be last; PowerPoint repair can discard text')
+                        if child.tag == A+'pPr' and i != 0:
+                            raise ValueError(f'{name}: pPr must be first')
             if name.endswith('.rels'):
                 base = posixpath.dirname(posixpath.dirname(name))
                 for rel in root:
@@ -78,18 +86,27 @@ def package_check(parts):
 
 def repair(source, output):
     source, output = Path(source), Path(output)
+    if output.suffix.lower() not in ('.pptx', '.pptm'):
+        raise ValueError('Output must be a PowerPoint package')
     if source.resolve() == output.resolve():
         raise ValueError('Use a distinct output; preserve the delivered original')
     with ZipFile(source) as z:
         if z.testzip():
             raise ValueError('Invalid ZIP CRC')
         parts = {n: z.read(n) for n in z.namelist()}
-    package_check(parts)
+    package_check(parts, strict_text=False)
     changes, errors = [], []
     for name in parts:
         if not re.fullmatch(r'ppt/slides/slide\d+\.xml', name):
             continue
         root = load_xml(parts[name])
+        # Older clone-and-replace builders appended runs AFTER endParaRPr.
+        # LibreOffice renders this invalid order; PowerPoint may remove the runs.
+        for para in root.findall('.//a:p', NS):
+            ends = para.findall('a:endParaRPr', NS)
+            if len(ends) > 1: raise ValueError(f'{name}: duplicate endParaRPr')
+            if ends:
+                para.remove(ends[0]); para.append(ends[0])
         cover = any('Санкционный дайджест' in t for t in texts(root))
         before = '\n'.join(texts(root)).replace('\r', '')
         for sp in root.findall('.//p:sp', NS):
@@ -202,6 +219,14 @@ def repair(source, output):
         parts[name] = E.tostring(root, encoding='UTF-8', xml_declaration=True, standalone=True)
     if errors:
         raise ValueError('\n'.join(errors))
+    if output.suffix.lower() == '.pptm':
+        types = load_xml(parts['[Content_Types].xml'])
+        for node in types:
+            if node.get('PartName') == '/ppt/presentation.xml':
+                node.set('ContentType', 'application/vnd.ms-powerpoint.presentation.macroEnabled.main+xml')
+        parts['[Content_Types].xml'] = E.tostring(types, encoding='UTF-8', xml_declaration=True, standalone=True)
+    elif any('vbaProject' in n for n in parts):
+        raise ValueError('Do not convert a macro-bearing package to pptx')
     package_check(parts)
     output.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(suffix='.pptx', dir=output.parent)
