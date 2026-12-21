@@ -8,6 +8,8 @@ import hashlib
 import json
 import os
 import tempfile
+import html
+import re
 from pathlib import Path
 from zipfile import ZipFile
 from email.message import EmailMessage
@@ -100,8 +102,22 @@ if __name__ == '__main__':
     sub = p.add_subparsers(dest='command', required=True)
     a = sub.add_parser('prepare'); a.add_argument('ready'); a.add_argument('--qa', required=True)
     a.add_argument('--visual-review', required=True); a.add_argument('--out', required=True)
+    a.add_argument('--editorial', required=True); a.add_argument('--mail-body', required=True)
     b = sub.add_parser('verify'); b.add_argument('manifest'); b.add_argument('attachment')
     args = p.parse_args()
-    if args.command == 'prepare': result = prepare(args.ready, args.qa, args.visual_review, args.out)
+    if args.command == 'prepare':
+        editorial=json.loads(Path(args.editorial).read_text(encoding='utf-8'))
+        sha=hashlib.sha256(Path(args.ready).read_bytes()).hexdigest()
+        if editorial.get('status')!='pass' or editorial.get('ready_sha256')!=sha:
+            raise ValueError('Editorial report missing or stale')
+        body=Path(args.mail_body).read_text(encoding='utf-8')
+        normalized=lambda s: re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]*>',' ',s))).strip()
+        for notice in editorial['mail_notices']:
+            if normalized(notice) not in normalized(body): raise ValueError('Cover email omits a verification limitation')
+        result = prepare(args.ready, args.qa, args.visual_review, args.out)
+        manifest=Path(result['manifest']); record=json.loads(manifest.read_text(encoding='utf-8'))
+        record.update(editorial_sha256=hashlib.sha256(Path(args.editorial).read_bytes()).hexdigest(),
+                      mail_body_sha256=hashlib.sha256(body.encode()).hexdigest(),mail_notices=editorial['mail_notices'])
+        manifest.write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
     else: result = verify(args.manifest, args.attachment)
     print(json.dumps(result, ensure_ascii=False))

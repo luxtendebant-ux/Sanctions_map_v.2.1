@@ -1,0 +1,6 @@
+lxml
+Pillow
+python-pptx
+PyMuPDF
+qrcode
+opencv-python-headless
