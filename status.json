@@ -1,7 +1,7 @@
 {
  "schema": "cm21-status/1",
  "timezone": "Europe/Amsterdam",
- "checked_at": "2026-12-22T11:47:47+00:00",
+ "checked_at": "2026-12-22T19:45:27+00:00",
  "map": {
   "cut": "21.12.2026",
   "updated_at": "21.12.2026, 01:15 (CET, Амстердам)",
@@ -10,42 +10,45 @@
   "validation": "passed"
  },
  "lists": {
-  "checked_at": "2026-12-22T11:45:34+00:00",
-  "unavailable": [],
+  "checked_at": "2026-12-22T19:27:59+00:00",
+  "unavailable": [
+   "CA",
+   "CH"
+  ],
   "sources": [
    {
     "id": "OFAC",
     "status": "ok",
     "count": 19635,
-    "fetched": "2026-12-22T11:45Z"
+    "fetched": "2026-12-22T19:27Z"
    },
    {
     "id": "OFACNS",
     "status": "ok",
     "count": 486,
-    "fetched": "2026-12-22T11:45Z"
+    "fetched": "2026-12-22T19:27Z"
    },
    {
     "id": "EU",
     "status": "ok",
     "count": 8009,
-    "fetched": "2026-12-22T11:45Z"
+    "fetched": "2026-12-22T19:27Z"
    },
    {
     "id": "UK",
     "status": "ok",
     "count": 6478,
-    "fetched": "2026-12-22T11:45Z"
+    "fetched": "2026-12-22T19:27Z"
    },
    {
     "id": "CA",
-    "status": "ok",
+    "status": "stale",
     "count": 5830,
     "fetched": "2026-12-22T11:45Z"
    },
    {
     "id": "CH",
-    "status": "ok",
+    "status": "stale",
     "count": 9236,
     "fetched": "2026-12-22T11:45Z"
    }
@@ -19777,6 +19780,7 @@
  },
  "issues": [
   "К 08:00 Europe/Amsterdam отсутствует сегодняшний срез карты",
+  "Недоступны официальные списки: CA, CH",
   "Санкционные кандидаты ожидают проверки или подтверждённой отправки более двух часов"
  ],
  "health": "attention"
