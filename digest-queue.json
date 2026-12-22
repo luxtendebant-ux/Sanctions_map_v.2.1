@@ -91904,6 +91904,3490 @@
     "op": "amend",
     "f": ""
    }
+  },
+  {
+   "event_id": "969f1ffd6bff39da549afcca",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138104",
+    "t": "e",
+    "n": "Joint Stock Company “Novoshakhtinsky Oil Refinery”",
+    "a": [
+     "Открытое акционерное общество “Новошахтинский завод нефтепродуктов”",
+     "JSC “NZNP”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "6be0593344b5476815dc99e5",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138047",
+    "t": "e",
+    "n": "Public Joint Stock Company “Orsknefteorgsintez”",
+    "a": [
+     "Открытое акционерное общество “Орскнефтеоргсинтез”",
+     "PJSC Orsknefteorgsintez"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f10b820a1d9a4125cb1482d0",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138060",
+    "t": "e",
+    "n": "LLC Ketovsky Commercial Bank",
+    "a": [
+     "ООО КБ “Кетовский”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "df00ee12cfcfc486f9125ccb",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138076",
+    "t": "e",
+    "n": "LLC “Kamkombank”",
+    "a": [
+     "LLC “Kama commercial bank”",
+     "ООО “Камкомбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "5159d2e402b7fa100185dd17",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138003",
+    "t": "e",
+    "n": "LLC Commercial Bank “Gaztransbank”",
+    "a": [
+     "OOO Коммерческий Банк “Газтрансбанк”",
+     "LLC CB “GT bank”",
+     "ООО КБ “ГТ банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "424a2667e62eb03a0e8d853b",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138019",
+    "t": "e",
+    "n": "LLC “Inbank”",
+    "a": [
+     "ООО “Инбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "36e05c9f736a57df9c1934d5",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138034",
+    "t": "e",
+    "n": "Joint Stock Company “Khabarovsk Oil Refinery”",
+    "a": [
+     "Открытое акционерное общество “Хабаровский нефтеперерабатывающий завод”",
+     "JSC “NNK-Khabarovsk Oil Refinery”",
+     "Khabarovsk Oil Refinery"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "d9b33371b99537e1902355f0",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138319",
+    "t": "i",
+    "n": "Dmitry Mikhailovich Chudovsky",
+    "a": [
+     "Дмитрий Михайлович ЧУДОВСКИЙ"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "c9bc752b1b8dc09736265c68",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137002",
+    "t": "e",
+    "n": "Nitara Carriers Ltd",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f8b48e4c1b5de76e1beb9ff0",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138330",
+    "t": "i",
+    "n": "Ivanna Aleksandrovna Savchuk",
+    "a": [
+     "Иванна Александровна САВЧУК"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "7635d9d0d7e80bff2f0dac00",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137014",
+    "t": "e",
+    "n": "Limited Liability Company “Legacy Marine”",
+    "a": [
+     "Oбщество с ограниченной ответственностью “Легаси Марин”",
+     "LLC “Legacy Marine”",
+     "LEGACY MARINE LLC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f2e34286169c6aa46f8f68b9",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138341",
+    "t": "i",
+    "n": "Svetlana Ivanovna Gumenyuk",
+    "a": [
+     "Светлана Ивановна ГУМЕНЮК"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "21d0dba158caafa8affcb226",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138351",
+    "t": "e",
+    "n": "Movers Group LLC",
+    "a": [
+     "ООО “МУВЕРС ГРУПП”",
+     "Movers Logistics LLC",
+     "ООО “Муверс Логистикс”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "5ec3ebabde5efa7d2826678a",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138295",
+    "t": "e",
+    "n": "Limited Liability Company “NNK-Sakhalinmorneftegaz”",
+    "a": [
+     "Общество с ограниченной ответственностью “ННК-Cахалинморнефтегаз”",
+     "LLC “NNK-Sakhalinmorneftegaz”",
+     "ООО “ННК-Cахалинморнефтегаз”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "0c55458218f7a093f76d2e65",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138255",
+    "t": "e",
+    "n": "Limited Liability Company “Ilsk Oil Refinery”",
+    "a": [
+     "Общество с ограниченной ответственностью “Ильский нефтеперерабатывающий завод”",
+     "LLC “Ilsk Oil Refinery”",
+     "KNGK-INPZ LLC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a9351ebf200d7c36438796e8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138277",
+    "t": "e",
+    "n": "Limited Liability Company “NNK – Severnaya Neft”",
+    "a": [
+     "Общество с ограниченной ответственностью “ННК-Северная Нефть”",
+     "LLC “NNK – Severnaya Neft”",
+     "LLC “NNK North Oil”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "5826af29f3f5f871cda67cc9",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138167",
+    "t": "e",
+    "n": "Prospect International Shipping Limited",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "4eb61c0724e7222ad827abdc",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138117",
+    "t": "e",
+    "n": "GURON TRADING LIMITED",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "eabf79d433a7f1a532f45b53",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138128",
+    "t": "e",
+    "n": "Limited Liability Company “Balchug-Petroleum”",
+    "a": [
+     "Общество с ограниченной ответственностью “БАЛЧУГ-ПЕТРОЛЕУМ”",
+     "LLC “Balchug-Petroleum”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "510f439b18ccfad90c093472",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138140",
+    "t": "e",
+    "n": "Public Joint Stock Company “Saratov Oil Refinery”",
+    "a": [
+     "Публичное акционерное общество “Саратовский Нефтеперерабатывающий Завод”",
+     "PJSC “Saratov Oil Refinery”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8766958e82be8fb957defc62",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138152",
+    "t": "e",
+    "n": "Limited Liability Company “Southern Mining and Metallurgical Complex Donetsk”",
+    "a": [
+     "Общество С Ограниченной Ответственностью “Южный Горно-Металлургический Комплекс Донецк”",
+     "LLC Ugkm Donetsk",
+     "Ооо “Югмк Донецк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "990cac1c3a21f9201d593eca",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135960",
+    "t": "e",
+    "n": "JSC Petersburg Oil Terminal",
+    "a": [
+     "AO “Петербургский нефтяной терминал”",
+     "JSC “POT”",
+     "АО “ПНТ”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "4090e13951e713f4307e53ed",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135975",
+    "t": "e",
+    "n": "ENEL LLC",
+    "a": [
+     "ООО “Энэл”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "953354a9b97211e9a156f61e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135986",
+    "t": "e",
+    "n": "LLC DRT Group",
+    "a": [
+     "ООО ДРТ Групп"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8f88bab3986fa8753fb35e05",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135996",
+    "t": "e",
+    "n": "LLC ELIT",
+    "a": [
+     "ООО Элит"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "161bc3edf41d26413a06af72",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135934",
+    "t": "e",
+    "n": "Limited Liability Company “Slavyansk ECO”",
+    "a": [
+     "Oбщество с ограниченной ответственностью “Славянск ЭКО”",
+     "LLC “Slavyansk ECO”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "3cb2db981a522cf921f94b83",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "135949",
+    "t": "e",
+    "n": "Limited Liability Company “Omega Energy”",
+    "a": [
+     "Oбщество с ограниченной ответственностью “Омега Энерджи”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8f760df341f8582b57d7ac13",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137988",
+    "t": "e",
+    "n": "LLC Bank “Saratov”",
+    "a": [
+     "ООО Банк “Саратов”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "1313ce879d8bc3aa96bf12ab",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137944",
+    "t": "e",
+    "n": "LLC Avtotorgbank",
+    "a": [
+     "ОOO “Автоторгбанк”",
+     "LLC “ATB” Bank",
+     "ООО “АТБ” Банк"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "3872ef30336e65874c5e5c5c",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137960",
+    "t": "e",
+    "n": "LLC Bank “Elita”",
+    "a": [
+     "ООО Банк “Элита”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f2505837c2ceeaf58952f6e4",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137974",
+    "t": "e",
+    "n": "LLC Bank “Paygine”",
+    "a": [
+     "Bank Paygine Ltd.",
+     "ООО Банк “Пэйджин”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "eb59390fd6d5ccc577088351",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137901",
+    "t": "e",
+    "n": "Joint-Stock Company Commercial Bank “Unistream”",
+    "a": [
+     "Акционерное Общество Коммерческий Банк “Юнистрим”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "4c7b5ebc240c910daa5605ce",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137914",
+    "t": "e",
+    "n": "JSC Vladbusinessbank",
+    "a": [
+     "АО “Владбизнесбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "00dbfb232c84eb879ec39dad",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137929",
+    "t": "e",
+    "n": "LLC Commercial Bank “Altaikapitalbank”",
+    "a": [
+     "LLC Commercial Bank “Altaykapitalbank”",
+     "ООО КБ “Алтайкапиталбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "c02114f9204e44c454975906",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136974",
+    "t": "e",
+    "n": "Grace Shipmanagement FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "fe5b58353144b4f573fc5147",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136983",
+    "t": "e",
+    "n": "Greenlight Shipmanagement FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e265b8f5afaacdd5951ad4c0",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136991",
+    "t": "e",
+    "n": "Cariba Carriers Ltd",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f6992155de2ee1eff88cecd7",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136938",
+    "t": "e",
+    "n": "Serpentine Marine SPC",
+    "a": [
+     "Serpentine Marine"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a904a508dbeaeebb99cf8687",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136951",
+    "t": "e",
+    "n": "Stalwart Shipmanagement FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "1199d1c1ccbe1db25a0b1bdf",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136960",
+    "t": "e",
+    "n": "JSC “Interprogressbank”",
+    "a": [
+     "AO “Интерпрогрессбанк”",
+     "JSC Bank IPB",
+     "АО Банк ИПБ"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "2b777bd6486c995e44da2409",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136906",
+    "t": "e",
+    "n": "JSC “GUTA-BANK”",
+    "a": [
+     "АО “ГУТА-БАНК”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "c1ee66c17c4c9f7765ff98ac",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136914",
+    "t": "e",
+    "n": "Lynx Ship Management FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "fac8b4db6bb4155e03a1dbde",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136924",
+    "t": "e",
+    "n": "JSC JSCB “International Financial Club”",
+    "a": [
+     "АО АКБ “Международный финансовый клуб”",
+     "JSC MFK Bank",
+     "АКБ “МФК”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8de38a0d274140784c359448",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136862",
+    "t": "e",
+    "n": "JSC CB “Dolinsk”",
+    "a": [
+     "АО КБ “Долинск”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "dc9facc22bef62d2730e2c5e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136876",
+    "t": "e",
+    "n": "“Lead Capital” LLC",
+    "a": [
+     "ООО “Лид Капитал”",
+     "Lid Capital LLC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "bca31c1c9401561c154acfe0",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136891",
+    "t": "e",
+    "n": "Joint Stock Investment Commercial Bank Eniseisk United Bank",
+    "a": [
+     "АО АИКБ “Енисейский объединенный банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "9ecec4a479360b6cfa3eceac",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136810",
+    "t": "e",
+    "n": "JSC Bank “Snezhinskiy”",
+    "a": [
+     "АO Банк “Снежинский”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "23b76f0ef0b473b09934c89c",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136822",
+    "t": "e",
+    "n": "JSC Bank “Zarechye”",
+    "a": [
+     "AO “Банк Заречье”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e0333e255b4c25bda261368c",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136835",
+    "t": "e",
+    "n": "JSC “Databank”",
+    "a": [
+     "АО “Датабанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "69fc27737f001ce13c1bd1f3",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136847",
+    "t": "e",
+    "n": "Tongoil DMCC",
+    "a": [
+     "Tongoil FZCO"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e9510d7df263cdb668c475e3",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137633",
+    "t": "e",
+    "n": "Joint-Stock Company “RusGazDobycha”",
+    "a": [
+     "Акционерное Общество “Русгаздобыча”",
+     "AO “RGD”",
+     "Ао “Ргд”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "47d1e8a7b2da6094f4c3b85d",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137649",
+    "t": "e",
+    "n": "PJSC “Bank Stavr”",
+    "a": [
+     "ПАО “Банк Ставр”",
+     "PJSC “Stavropolpromstroybank”",
+     "ПАО “Ставропольпромстройбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "5c8bc272b2aefaa35a82b9b2",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136330",
+    "t": "e",
+    "n": "JSC “Bank 131”",
+    "a": [
+     "АО “Банк 131”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "93a3d70c43d35e240a24e143",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137664",
+    "t": "e",
+    "n": "PJSC “Kontur.Bank”",
+    "a": [
+     "ПАО “Контур.Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "36714f98c00e32b54a88c507",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137607",
+    "t": "e",
+    "n": "RusKhimAlliance Limited Liability Company",
+    "a": [
+     "Общество С Ограниченной Ответственностью “Русхимальянс”",
+     "RusChemAlliance LLC",
+     "Ооо “Русхимальянс”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "d821b920c2f3892e15af7cd8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137620",
+    "t": "e",
+    "n": "PJSC Bank “Aleksandrovsky”",
+    "a": [
+     "PJSC Bank “Alexandrovsky”",
+     "ПАО Банк “Александровский”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "40cf3a8d3bea7880b4282c79",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136349",
+    "t": "e",
+    "n": "Joint Stock Commercial Bank “SLAVIA”",
+    "a": [
+     "Акционерное Общество Коммерческий Банк “СЛАВИЯ”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "75d3b9c7e20dd78ea17cf834",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137679",
+    "t": "e",
+    "n": "PJSC Yekaterinburg (Ekaterinburg) Non-Ferrous Metals Processing Plants (EZOCM)",
+    "a": [
+     "АО “Екатеринбургский завод по обработке цветных металлов”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "1842be670f6621997c5ba80e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137694",
+    "t": "e",
+    "n": "PJSC Bank Kuznetsky",
+    "a": [
+     "ПАО Банк “Кузнецкий”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "b7bc1ca8dcd8087de6dd81af",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137508",
+    "t": "e",
+    "n": "LLC Rusuniversalbank",
+    "a": [
+     "OOO “Русьуниверсалбанк”",
+     "LLC Russian Universal Bank",
+     "OOO “Русский Универсальный Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "03bfcbce25b93b0dace28e09",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137523",
+    "t": "e",
+    "n": "TRADE X MIDDLE EAST FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "cc6d37db4a9eda807150bf03",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136208",
+    "t": "i",
+    "n": "Sergey Mikhailovich Grib",
+    "a": [
+     "Сергей Михайлович Гриб"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "08a3372be82c05e4e3bc4211",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137533",
+    "t": "e",
+    "n": "LLC Commercial Bank “SINKO-BANK”",
+    "a": [
+     "ООО КБ “СИНКО-БАНК”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "bbe3493f24ba98a535610147",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136258",
+    "t": "i",
+    "n": "Sergey Vladimirovich Matvienko",
+    "a": [
+     "Сергей Владимирович Матвиенко"
+    ],
+    "b": "1973-05-05",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ac67ef4cbe8aacb4f5f9ee8f",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137593",
+    "t": "e",
+    "n": "Limited Liability Company “Management Company of the Ust-Luga Industrial-Production Special Economic Zone”",
+    "a": [
+     "Общество С Ограниченной Ответственностью “Управляющая Компания Особой Экономической Зоны Промышленно-Производственного Типа “Усть-Луга”",
+     "“MC ISEZ “UST-LUGA” LLC",
+     "Ооо “Ук Оэз Ппт “Усть-Луга”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "dfb2880ffabf4deb43a4446a",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136270",
+    "t": "e",
+    "n": "JSC “Alef-Bank”",
+    "a": [
+     "АО АКБ “Алеф-Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "19fae171d22a25bab9b6cac2",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136286",
+    "t": "e",
+    "n": "JSCB “Agropromcredit”",
+    "a": [
+     "АО КБ “Агропромкредит”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "afcc2f21812765788ae53fa8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137546",
+    "t": "e",
+    "n": "LLC CB “Stroylesbank”",
+    "a": [
+     "OOO КБ “Стройлесбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "d91dd53cf0b173f982b69f46",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136220",
+    "t": "i",
+    "n": "Tatyana Vladimirovna Kim",
+    "a": [
+     "Татьяна Владимировна Ким",
+     "Tatyana Vladimirovna Bakalchuk",
+     "Татьяна Владимировна Бакальчук"
+    ],
+    "b": "1975-10-16",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "98a0df062d31f69a5e634113",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136231",
+    "t": "i",
+    "n": "Ruslan Sulimovich Baysarov",
+    "a": [
+     "Руслан Сулимович Байсаров"
+    ],
+    "b": "1968-08-09",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8b52ed9f7db3597623918228",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137562",
+    "t": "e",
+    "n": "LLC “The Bank of Kazan”",
+    "a": [
+     "ООО КБЭР “Банк Казани”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e0bf39b7c1d47062baaad6ff",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136247",
+    "t": "i",
+    "n": "Alexander Anatolyevich Chachava",
+    "a": [
+     "Александр Анатольевич Чачавa"
+    ],
+    "b": "1979-10-27",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "d7b34643a53238b5174d6d4c",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137577",
+    "t": "e",
+    "n": "LLC “Unifondbank”",
+    "a": [
+     "ООО “Унифондбанк”",
+     "LLC Universal Stock Bank",
+     "ОOO “Универсальный Фондовый Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "2b343e02c163f0ae9992141a",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136180",
+    "t": "i",
+    "n": "Luiza Zavenovna Papazyan",
+    "a": [
+     "Луиза Завеновна Папазян",
+     "Louise Papzyan"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "78464be22a7d362e5307ad70",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136190",
+    "t": "i",
+    "n": "Robert Vasilyevich Paranyants",
+    "a": [
+     "Роберт Васильевич Паранянц"
+    ],
+    "b": "1972-07-19",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "113a5044f7492394524ee352",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136199",
+    "t": "i",
+    "n": "Valery Vasilyevich Paranyants",
+    "a": [
+     "Валерий Васильевич Паранянц"
+    ],
+    "b": "1967",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "898d9b9df58a281f9b8d6272",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136538",
+    "t": "e",
+    "n": "Spikoil DMCC",
+    "a": [
+     "Spikoil FZCO"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "66e7d7239502b1a6ee2ba2f8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137872",
+    "t": "e",
+    "n": "JSCB “Tender-Bank”",
+    "a": [
+     "АО АКБ “Тендер-Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a6742fa9ec8b9a2912b32b6b",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137886",
+    "t": "e",
+    "n": "JSC Timer Bank",
+    "a": [
+     "АО “Тимер Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "fc6713764e4d1fc51625d187",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137827",
+    "t": "e",
+    "n": "Joint Stock Company “Gazpromneft – Moscow Refinery”",
+    "a": [
+     "Aкционерное общество “Газпромнефть – Московский НПЗ”",
+     "JSC “Gazpromneft – MNPZ”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "969286a43ec652dee9f6f309",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137839",
+    "t": "e",
+    "n": "TAIF-NK Joint Stock Company",
+    "a": [
+     "Открытое акционерное общество “ТАИФ-НК”",
+     "JSC TAIF-NK"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "0b3373f5cf12b24828924542",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137851",
+    "t": "e",
+    "n": "Joint Stock Company Gazpromneft-Omsk Refinery",
+    "a": [
+     "Aкционерное общество “Газпромнефть-Омский НПЗ”",
+     "JSC Gazpromneft-ONPZ"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "0d9d8f3b4a742d9542316f96",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136527",
+    "t": "e",
+    "n": "Lidoil DMCC",
+    "a": [
+     "Lidoil FZCO"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "d7cd35f4579129e34afe2ed6",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137801",
+    "t": "e",
+    "n": "Limited Liability Company “Yenisei”",
+    "a": [
+     "Общество с ограниченной ответственностью “Енисей”",
+     "LLC “Yenisei”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "53044d45ddf8212eb086f87f",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137814",
+    "t": "e",
+    "n": "Limited Liability Company Production Association “Kirishinefteorgsintez”",
+    "a": [
+     "Общество с ограниченной ответственностью Производственное объединение “Киришинефтеоргсинтез”",
+     "LLC “KINEF”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "89f4f6d4b157f886442c8268",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137749",
+    "t": "e",
+    "n": "PJSC “Selmashbank”",
+    "a": [
+     "ПАО КБ “Сельмашбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ee0651b643e23867a8b27422",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136430",
+    "t": "i",
+    "n": "Olga Alekseevna Belyavtseva",
+    "a": [
+     "Ольга Алексеевна БЕЛЯВЦЕВА"
+    ],
+    "b": "1969-10-25",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f94e5aca98f7ba6848335571",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137764",
+    "t": "e",
+    "n": "Limited Liability Company “RUSINVEST”",
+    "a": [
+     "Общество с ограниченной ответственностью “РУСИНВЕСТ”",
+     "LLC “RI - INVEST”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a5fabc8efd4a7973104a0e05",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137776",
+    "t": "e",
+    "n": "Limited Liability Company “VOLKHOV-ECO”",
+    "a": [
+     "Общество с ограниченной ответственностью “ВОЛХОВ-ЭКО”",
+     "LLC “Volkhov-Eco”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "dd695d45561596d50f1b5555",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137709",
+    "t": "e",
+    "n": "NORTH FLEET LTD",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e42afc7953713d0aa9d73ca4",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137717",
+    "t": "e",
+    "n": "PJSC “NICO-BANK”",
+    "a": [
+     "PJSC “NIKO-BANK” PJSC “New Investment-Commercial Orenburg Bank of Industry Development”",
+     "ПАО “НИКО-БАНК” ПАО “Новый инвестиционно-коммерческий оренбургский банк развития промышленности”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "57d14413697b88f6e2ffa71f",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137788",
+    "t": "e",
+    "n": "Gazprom Neftekhim Salavat Open Joint Stock Company",
+    "a": [
+     "Открытое акционерное общество “Газпром нефтехим Салават”",
+     "Gazprom Neftekhim Salavat OJSC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "38a0c1244367701e93d3fd68",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137228",
+    "t": "e",
+    "n": "Joint Stock Company “Petersburg Settlement Centre”",
+    "a": [
+     "Небанковская Кредитная Организация Акционерное Общество “Петербургский Расчетный Центр”",
+     "НКО АО ПРЦ"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "744e3ab3cd3ded46216d8a3d",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137243",
+    "t": "e",
+    "n": "JSC “Rusnarbank”",
+    "a": [
+     "АО КБ “РУСНАРБАНК”",
+     "Акционерное Общество Коммерческий Банк “Русский Народный Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ccd3aa8cbd0191e442eae65d",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137200",
+    "t": "e",
+    "n": "JSC NS Bank",
+    "a": [
+     "АО “НС Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "224bbd6d2e01175f4fad8a60",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137214",
+    "t": "e",
+    "n": "JSC Pervouralskbank",
+    "a": [
+     "AO “Первоуральскбанк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "0a76a81324d9b6d879c1269e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137152",
+    "t": "e",
+    "n": "JSC KB Kubantorgbank",
+    "a": [
+     "JSC Kuban Trade Bank",
+     "АО КБ “Кубаньторгбанк”",
+     "Акционерное Общество Коммерческий Банк “Кубанский торговый банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "40b23fc55b0dac2aa7049998",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138483",
+    "t": "e",
+    "n": "Joint Stock Company “NNK-Khabarovsk Oil Refinery”",
+    "a": [
+     "Акционерное общество “ННК-Хабаровский Нефтеперерабатывающий Завод”",
+     "JSC “NNK-Khabarovsk Oil Refinery”",
+     "Khabarovsk Oil Refinery"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "67048a915e2c680575a12fac",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138496",
+    "t": "e",
+    "n": "AP International Petroleum Trading DMCC",
+    "a": [
+     "AP International Petroleum Trading FZCO"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "7e6ca00eb24eccb6277cc4f3",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137171",
+    "t": "e",
+    "n": "JSC “Maritime Bank”",
+    "a": [
+     "АО “Морской Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "e3ce8a64e36cce8b10e70cd9",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137186",
+    "t": "e",
+    "n": "JSC NK Bank",
+    "a": [
+     "JSC NC Bank",
+     "АО “НК Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "6b298897be780ebb94dd7b42",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138441",
+    "t": "e",
+    "n": "DIS Logistics DMCC",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "64571a662dc5b1952c888c06",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137110",
+    "t": "e",
+    "n": "Tatneft-NAO LLC",
+    "a": [
+     "ООО “Татнефть-НАО”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "16e5103c287a936dcbcdf2a8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137123",
+    "t": "e",
+    "n": "Amur Investments Limited",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "34f597354a719733791cf53e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138451",
+    "t": "e",
+    "n": "Vigor Marine Services LLP",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "0222b19fa29f01d7f289af78",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138461",
+    "t": "e",
+    "n": "Limited Liability Company “NNK-Oil”",
+    "a": [
+     "Общество с ограниченной ответственностью “ННК-Ойл”",
+     "LLC “NNK-Oil”",
+     "ООО “ННК-Ойл”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a61813a6e73b53049585b6f1",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138473",
+    "t": "e",
+    "n": "Shiva Shipping Ltd",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "6c755b9bf5e2ff9d84439f20",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138416",
+    "t": "e",
+    "n": "HURUS TRADE FZE",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ceb26e9c4134b85fc60551af",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138425",
+    "t": "e",
+    "n": "Medse Group LLC",
+    "a": [
+     "Medse Group Saglik Insaat Ithalat Ihracat Ve Ticaret Limited Şirketi (Ltd Sti)",
+     "ООО “Мэдсе Груп”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "cd69af76dbf8367b61ce22ad",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137082",
+    "t": "e",
+    "n": "CJSC “Yambuloil”",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "3782461f1171cf8df773ea2b",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137096",
+    "t": "e",
+    "n": "JSC “KALMTATNEFT”",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "00e260b9742438661d8aad7a",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138369",
+    "t": "e",
+    "n": "DT Inier LLC",
+    "a": [
+     "ООО “ДТ ИНЬЕР”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f7a134819a7142a95326512e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138385",
+    "t": "e",
+    "n": "Begler Tekstil Insaat Elektronik ve Dis Ticaret Ltd. Sti.",
+    "a": [
+     "Begler Tekstil İnşaat Elektronik ve Dış Ticaret Limited Şirketi (Ltd Şti)"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "eb77eb3cd968343c5f299522",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "138398",
+    "t": "e",
+    "n": "United Stream LLC",
+    "a": [
+     "ООО “Юнайтед Стрим”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "097892892832f013f42bee0f",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137475",
+    "t": "e",
+    "n": "Imperium Trading FZE",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "40bfc1d052615d551d551596",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136141",
+    "t": "i",
+    "n": "Igor Aleksandrovich Konfino",
+    "a": [
+     "Игорь Александрович Конфино"
+    ],
+    "b": "1980-07-09",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "302d66a52f892e276dbd49f7",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137486",
+    "t": "e",
+    "n": "LINGLONG TRADING GROUP FZE",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "68235eae9086d238542a7443",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136151",
+    "t": "i",
+    "n": "Daniil Yuryevich Mosin",
+    "a": [
+     "Даниил Юрьевич Мосин"
+    ],
+    "b": "1984-12-26",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a2939dff245482c94e36aa9e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136161",
+    "t": "i",
+    "n": "Artur Robertovich Paranyants",
+    "a": [
+     "Артур Робертович Паранянц"
+    ],
+    "b": "1998-08-23",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "376226cac656d1f282936cef",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137495",
+    "t": "e",
+    "n": "JSC “BALANCE INSURANCE”",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a97b93a5b11c6c0c2d122bf8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136171",
+    "t": "i",
+    "n": "Konstantin Rafikovich Agadzhanyan",
+    "a": [
+     "Константин Рафикович Агаджанян"
+    ],
+    "b": "1971",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "7f5d64ceb04e866400761fd8",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137434",
+    "t": "e",
+    "n": "LLC Commercial Bank “Kremlin”",
+    "a": [
+     "LLC Commercial Bank “Kremlyovskiy”",
+     "ООО “Банк Кремлевский”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "edc946378e4a9812bd19a92c",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136111",
+    "t": "e",
+    "n": "Promimport LLC",
+    "a": [
+     "ООО “Промимпорт”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "1c355eeee0ffb384f7a6f5ad",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136121",
+    "t": "e",
+    "n": "LLC Kolovrat",
+    "a": [
+     "ООО “Коловрат”",
+     "SIDERUS"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "3183607296f0e654e6c8c6b7",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137450",
+    "t": "e",
+    "n": "LLC NKO “YooMoney”",
+    "a": [
+     "ООО НКО “ЮМани”",
+     "Yandex.Money",
+     "LLC NKO “YuMoney”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "fc0ba1367d1b2f17a43cf792",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137465",
+    "t": "e",
+    "n": "BARRELION TRADING FZCO",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f36bf34129f7edc04254845e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136068",
+    "t": "e",
+    "n": "AMS Technika LLC",
+    "a": [
+     "“AMS Tehnika” LLC",
+     "ООО “АМС Техника”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "78b2f5860165bab2eb2f524f",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136079",
+    "t": "e",
+    "n": "JSC SVETLANA ELEKTRONPRIBOR",
+    "a": [
+     "АО Светлана-Электронприбор",
+     "ZAO SVETLANA EP",
+     "SVETLANA ELECTRONPRIBOR JSC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f09715221a9a4646b112faf5",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136089",
+    "t": "e",
+    "n": "JSC Scientific Research Institute of Electronic Devices",
+    "a": [
+     "JSC NIIEP",
+     "АО НИИЭП"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "eceb0fd7ba4f642576636911",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136098",
+    "t": "e",
+    "n": "JSC Research Technological Institute named after P.I. Snegirev",
+    "a": [
+     "АО НИТИ им. П.И. Снегирева",
+     "Joint Stock Company Snegireva Scientific Research Institute of Technology",
+     "JSC Research Institute of Electronic Devices named after P.I. Snegirev"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "2487ebcf75e6b2be2277c6b7",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136016",
+    "t": "e",
+    "n": "LLC Gran Group",
+    "a": [
+     "ООО Гран Груп"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ac380fd339a8f68a85ee6250",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136026",
+    "t": "e",
+    "n": "Polymer Company LLC",
+    "a": [
+     "ООО “Компания Полимер”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "c24e7068185e025be98d8322",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136036",
+    "t": "e",
+    "n": "Green-Chip LLC",
+    "a": [
+     "ООО “Грин-Чип”",
+     "Green Chip LLC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "8e3ef23880f07589eaec10fc",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137363",
+    "t": "e",
+    "n": "ALT CAPITAL PTE LTD.",
+    "a": [],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "f9b6567db99dc4ed0ffe7942",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136046",
+    "t": "e",
+    "n": "Intellectual Robot Systems LLC",
+    "a": [
+     "ООО “Интеллектуальные Робот Системы”",
+     "IRS"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "2b016386eb64e40bf5d404ac",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136057",
+    "t": "e",
+    "n": "STEERER LLC",
+    "a": [
+     "ООО “Стирер”",
+     "STIRER LCC"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "552ecb6e832c5d10d17e07ae",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137308",
+    "t": "e",
+    "n": "JSC Solid Bank",
+    "a": [
+     "АО “Солид Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "ec8e2d0922c4bf31b833a5ab",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137323",
+    "t": "e",
+    "n": "JSC SPB Bank",
+    "a": [
+     "АО СПБ Банк"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "a914b98c05d83aa5bddd8109",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137336",
+    "t": "e",
+    "n": "JSC “Svoi Bank” (formerly Gazneftbank)",
+    "a": [
+     "АО “Свой Банк”",
+     "JSC “Your Bank”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "86b385ca8c8a61d48ff7c500",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "136005",
+    "t": "e",
+    "n": "LLC Aviek",
+    "a": [
+     "ООО Авиэк"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "113626a40d27d970dc354c48",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": true,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "137278",
+    "t": "e",
+    "n": "JSC “Russian Financial Corporation Bank”",
+    "a": [
+     "Акционерное Общество Банк “Российская Финансовая Корпорация”",
+     "JSC RFK-Bank",
+     "АО “РФК-Банк”"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2026-12-22",
+    "d": "2026-12-22",
+    "op": "add",
+    "f": "2026-12-22"
+   }
+  },
+  {
+   "event_id": "bafa96ee1631333c110a0608",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "50599",
+    "t": "e",
+    "n": "Kamensk-Uralsky Metallurgical Works JSC",
+    "a": [
+     "KUMZ JSC",
+     "Открытое Акционерное Общество «Каменск-Уральский Металлургический Завод»",
+     "ОАО «КУМЗ»",
+     "Kamensk-Ural Metallurgical Plant"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2022-03-04",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "3701bd4e918b1dbf37def073",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "55831",
+    "t": "e",
+    "n": "Tactical Missile Corporation, Joint Stock Company “Krasny Gidropress”",
+    "a": [
+     "Aktsionernoe Obshchestvo “Krasny Gidropress”",
+     "Акционерное Общество «Красный Гидропресс»",
+     "АО «Красный Гидропресс»",
+     "JSC Red Hydraulic Press"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2022-06-10",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "ce65d8c0949f0323cd2f7bf3",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "59472",
+    "t": "e",
+    "n": "Federal State Budgetary Institution National Research Center Institute N.A.N.E. Zhukovsky (Zhukovsky National Research Institute)",
+    "a": [
+     "Федеральное Государственное Бюджетное Учреждение «Национальный Исследовательский Центр «Институт имени Н.Е. Жуковского»",
+     "ФГБУ «НИЦ «Институт имени Н.Е. Жуковского»",
+     "NRCZH"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2023-01-25",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "fb2bce5d794694ccba5d414d",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "61632",
+    "t": "e",
+    "n": "OOO “Unitek”",
+    "a": [
+     "Unitek LLC",
+     "Limited Liability Company “Unitech”",
+     "OOO Yunitek",
+     "Общество с Ограниченной Ответственностью «Юнитек»",
+     "ООО «Юнитек»"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2023-03-29",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "e96919eb4fef56ece86fba06",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "71470",
+    "t": "e",
+    "n": "Closed Joint Stock Company Klimovsk Specialised Cartridge Plant",
+    "a": [
+     "Закрытое Акционерное Общество Климовский Специализированный Патронный Завод",
+     "CJSC KSPZ",
+     "ЗАО КСПЗ",
+     "CJSC KSCP"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2024-03-01",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "d3094af8913bf1e852ecda85",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "75683",
+    "t": "i",
+    "n": "Anatoliy Valentinovich Solin",
+    "a": [
+     "Анатолий Валентинович СОЛИН"
+    ],
+    "b": "1968-01-10",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2024-07-09",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "cbd17d66e00f802ace96940e",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "86033",
+    "t": "e",
+    "n": "Joint Stock Company VNIIR-Progress",
+    "a": [
+     "Акционерное общество ВНИИР-Прогресс",
+     "JSC VNIIR-Progress"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2024-12-24",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
+  },
+  {
+   "event_id": "de0ce24c7342b1da949a7cbb",
+   "observed_at": "2026-12-22T03:58Z",
+   "russian_link": false,
+   "status": "needs_primary_review",
+   "record": {
+    "s": "CH",
+    "i": "88828",
+    "t": "e",
+    "n": "Autonomous non-profit organisation of additional professional education Center for Military Sports Training and patriotic education of youth “WARRIOR” (VOIN)",
+    "a": [
+     "Автономная некоммерческая организация дополнительного профессионального образования “Центр военно-спортивной подготовки и патриотического воспитания молодежи “ВОИН” a.k.a. WARRIOR Center",
+     "WARRIOR Center"
+    ],
+    "b": "",
+    "p": "Situation in Ukraine",
+    "x": [],
+    "c": "",
+    "l": "2025-03-04",
+    "d": "2026-12-22",
+    "op": "amend",
+    "f": ""
+   }
   }
  ]
 }
